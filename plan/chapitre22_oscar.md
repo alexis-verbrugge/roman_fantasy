@@ -1,0 +1,156 @@
+# Chapitre 22 — Oscar
+
+## 1. Fonction du chapitre
+
+- **Intrigue :** vérifier le premier dépôt rural indiqué par la quittance et le témoignage de Tomas au [chapitre 19](chapitre19_oscar.md), puis passer d’un pseudonyme à un interlocuteur : Walder, dit le Chétif.
+- **Évolution d’Oscar :** il maintient Draven à l’écart sans aborder le fond de leur conflit. Lui qui respire mieux loin du palais doit ensuite laisser Valorent parler pour lui et accepter d’être jugé sans son titre.
+- **Conséquence :** Oscar obtient une audience sous couverture, pas une admission dans le Syndicat, une preuve sur Aldren ou une piste confirmée sur Valarya.
+- **Question laissée au lecteur :** qu’est-ce que Walder attend de ces recrues, et jusqu’où connaît-il déjà la Flèche ?
+
+**Cadre de travail :** focalisation interne sur Oscar ; un court trajet à cheval depuis la capitale, puis le village du premier dépôt et une dépendance à sa lisière, le même jour. Le jour exact et le nom du village restent à fixer. Les nouvelles puces priment sur le [brouillon du voyage nordique](../roman_fantasy-main/chapitre22_oscar.txt) ; ne pas fusionner les deux expéditions.
+
+## 2. Colonne vertébrale
+
+- **Objectif :** confirmer que le dépôt est actif et trouver qui peut renseigner Oscar sur les remises liées au Chétif.
+- **Besoin ou désir profond :** reprendre l’initiative sans n’être que le prince qui donne des ordres ou le combattant qu’on envoie quand la parole échoue.
+- **Obstacle principal :** une référence commerciale ne suffit pas pour obtenir un entretien. Oscar doit composer avec Garran, accepter une couverture dont Valorent maîtrise mieux les usages et contenir les signes distinctifs de son Épée.
+- **Choix décisif :** avancer sous le rôle de recrue et accepter les conditions de l’entretien, au lieu de faire valoir son rang ou d’exiger des réponses après l’épreuve.
+- **Coût du choix :** il tait ses vraies questions, s’expose devant un témoin qui pourrait reconnaître l’Épée et laisse à Valorent le soin d’engager leur parole.
+- **Conséquence finale :** Oscar peut enfin associer le Chétif au nom de Walder, sans savoir ce que celui-ci lui révélera ni si le meurtre intéresse réellement le réseau.
+
+> Oscar veut vérifier la piste du Chétif, mais son titre lui fermerait l’accès au Syndicat. Il choisit de se présenter comme recrue et de poursuivre malgré une couverture fragilisée, ce qui lui ouvre une audience avec Walder sans résoudre l’affaire Aldren.
+
+## 3. Scène 1 développée — La route du premier dépôt
+
+- **Fonction :** faire découler l’expédition du recoupement du chapitre 19 et transformer les compagnons de route en contrainte politique et pratique.
+- **Lieu et moment :** route boueuse hors de la capitale, jusqu’au premier aperçu des toits ; bref retour en mémoire sur le départ, sans scène supplémentaire au palais.
+- **Point de vue :** Oscar. Le caractère de Garran est jugé à travers ce qu’il dit et fait ; les perceptions incertaines d’Oscar ne prouvent ni l’effet de la bague ni la présence de corruption.
+- **Personnages présents :** Oscar, Valorent, Garran Margath ; Draven dans le bref rappel du départ.
+- **Utilité de chaque personnage :** Oscar confirme la destination et choisit la couverture ; Valorent propose une autre manière d’approcher le dépôt ; Garran rend visible l’appui encombrant des Margath ; Draven donne un coût au départ.
+- **Objectif immédiat du personnage focal :** rejoindre le premier lieu corroboré sans annoncer au village que l’héritier enquête en personne.
+- **Obstacle ou conflit :** le nom royal peut fermer les portes ; l’Épée le rend reconnaissable ; Garran tolère mal l’idée de passer pour un subalterne.
+- **Action principale :** Oscar reprend le détail du dépôt qu’il tient de Tomas et de la quittance. À l’approche du village, Valorent lui donne une tenue ordinaire et présente la bague illusoire comme une aide à la couverture, pas comme une garantie.
+- **Choix effectué :** Oscar suit le premier recoupement plutôt que d’inspecter les villages apparemment vides. Il accepte de se faire présenter comme recrue et garde l’Épée hors de vue.
+- **Information révélée, cachée ou mal interprétée :** Draven a demandé à venir ; Oscar n’a pas cédé ni abordé avec lui ses omissions sur Thenros. L’appui de Lord et Lady Margath explique la présence de Garran sans leur transférer le mandat d’enquête. Le pouvoir précis de la bague reste à fixer.
+- **Évolution émotionnelle :** soulagement loin de la capitale, gêne au souvenir de Draven, dégoût devant les vantardises de Garran, puis concentration à la vue du village.
+- **Élément à décrire :** boue, ciel bas, odeur métallique ; un crépitement étouffé qu’Oscar attribue à l’Épée, une seule perception qu’il n’arrive pas à confirmer, une quinte de toux chez Garran.
+- **Conséquence qui lance la scène suivante :** les trois hommes arrivent sous une identité de circonstance qu’ils devront rendre crédible.
+- **Dernière image de la scène :** de la fumée s’élève au-dessus des toits ; Oscar ajuste la tenue de Valorent avant le porche.
+
+**Étapes observables**
+
+1. Ouvrir à cheval. En reprenant la quittance, Oscar se rappelle la demande pressante de Draven et son propre refus, sans rejouer la mise à l’écart du chapitre 16.
+2. Garran vante les châtiments infligés à des Xelaris qui tentaient de quitter le Fort. N’en retenir qu’une allusion : la désinvolture et la nausée d’Oscar importent plus que le récit des sévices. Oscar coupe court.
+3. Le trio aperçoit des maisons sans signe de vie, puis la fumée du village recherché. Oscar entend l’Épée sous son enveloppe et croit discerner un mouvement sur la route sans pouvoir le confirmer. Garran tousse et se plaint de l’air.
+4. Valorent propose de ne pas s’arrêter dans les hameaux traversés. Oscar maintient la destination faute d’indice vérifiable ailleurs et rappelle le signe à chercher sur le dépôt.
+5. À l’écart du porche, Valorent donne sa tenue à Oscar, expose le rôle des deux recrues et montre sa bague. Garran lui oppose le souvenir que son père garde de ses visites au Fort ; Valorent désamorce la pique en riant, sans confirmer ce récit.
+6. Oscar accepte de laisser Valorent les présenter, demande à Garran de s’en tenir au rôle convenu et franchit le porche avec eux.
+
+**Vérification :** Oscar choisit sa priorité et accepte une contrainte qui gouvernera les deux scènes suivantes. Sans cette scène, l’escorte et la couverture seraient improvisées au porche. Entrer en cours de trajet ; couper dès que le choix engage le trio.
+
+## 4. Scène 2 développée — Le prix du passage
+
+- **Fonction :** éprouver la couverture, confirmer le dépôt et faire de la visibilité de l’Épée un coût plutôt qu’une seconde démonstration de puissance.
+- **Lieu et moment :** du porche aux abords du dépôt, dans la continuité de la scène précédente.
+- **Point de vue :** Oscar. Il observe qui vaque à ses occupations et qui attend un signe du contact ; il n’en déduit pas que tous les habitants sont membres du Syndicat.
+- **Personnages présents :** Oscar, Valorent, Garran, le relais du village et quelques habitants en arrière-plan.
+- **Utilité de chaque personnage :** Valorent obtient l’écoute ; Garran menace de faire échouer la présentation puis se contient ; le relais décide de la mise en relation ; Oscar vérifie le lieu et choisit de ne pas pousser l’épreuve plus loin.
+- **Objectif immédiat du personnage focal :** reconnaître le signe décrit par Tomas et obtenir d’être conduit au Chétif sans révéler son identité.
+- **Obstacle ou conflit :** le relais connaît l’appellation de la Flèche mais veut juger les deux nouveaux. Valorent pique l’orgueil de Garran en le présentant ; l’épreuve d’Oscar tourne brièvement à l’affrontement.
+- **Action principale :** Valorent demande le Chétif au nom de la Flèche. Le relais met Oscar à l’épreuve ; Oscar y met fin sans blessure notable. Le relais aperçoit le crépitement de l’Épée avant qu’elle ne soit rangée.
+- **Choix effectué :** Oscar relâche la pression et laisse le relais choisir de les introduire. Forcer le passage ne lui donnerait ni le bon interlocuteur ni une couverture encore utilisable.
+- **Information révélée, cachée ou mal interprétée :** le signe du dépôt correspond au recoupement. Le relais a vu une arme singulière, mais son recul ne dit pas s’il en connaît le porteur. Le Chétif n’est pas à ce dépôt ; le relais dit pouvoir les conduire à lui.
+- **Évolution émotionnelle :** curiosité devant un village encore actif, tension à la réaction de Garran, assurance pendant l’épreuve, puis inquiétude quand le regard du relais s’attarde sur l’arme.
+- **Élément à décrire :** activité ordinaire du village, regard du relais vers l’Épée, puis regards qui suivent le trio. Ne pas répéter l’ensemble des sensations de la route.
+- **Conséquence qui lance la scène suivante :** le relais accepte de les accompagner à la dépendance où le Chétif reçoit ; il ne valide pas leur recrutement.
+- **Dernière image de la scène :** le relais passe devant eux et quitte la rue du dépôt ; Oscar n’a pas obtenu de réponse sur ce que l’homme a reconnu.
+
+**Étapes observables**
+
+1. Des habitants s’activent malgré l’ambiance morose. Oscar repère le signe décrit par Tomas sur la dépendance des remises. Un homme s’avance et leur demande ce qu’ils viennent chercher.
+2. Valorent se présente comme la Flèche, demande le Chétif et propose deux recrues. L’homme reprend le nom avec amusement mais ne les laisse pas passer pour autant.
+3. Valorent vante la force de Garran en termes qui le vexent. Garran serre le poing, demande qu’il se répète, puis se retient quand Oscar lui laisse l’occasion de reprendre son rôle.
+4. Interrogé sur la seconde recrue, Valorent met en avant ses aptitudes au combat. Le relais exige de les vérifier et provoque un affrontement bref. Oscar accepte l’épreuve pour garder l’accès ouvert.
+5. Oscar reprend l’avantage et interrompt l’échange dès que le relais cesse de le défier. Un bref crépitement trahit l’Épée ; Oscar la range sans mettre en scène une nouvelle manifestation de l’Artefact.
+6. Le relais précise que le Chétif n’est pas dans le bâtiment des remises. Il propose de les mener à son lieu d’entretien ; Oscar accepte, sans pouvoir savoir ce que l’homme fera de ce qu’il a vu.
+
+**Vérification :** Oscar vérifie un indice et choisit la retenue au moment où il reprend l’avantage. Sans cette scène, le dépôt ne serait pas confirmé et l’audience semblerait acquise par la seule réputation de Valorent. Couper sur le guidage, sans refaire une poursuite ou une arrestation comme à la Corne.
+
+## 5. Scène 3 développée — Le nom du Chétif
+
+- **Fonction :** payer la piste lancée aux chapitres précédents et montrer que l’accès gagné oblige Oscar à accepter un rapport de force qu’il ne règle pas avec son Épée.
+- **Lieu et moment :** bref déplacement hors de la rue du dépôt, puis seuil et salle de la dépendance où le Chétif reçoit, le même jour. Retenir deux bâtiments distincts comme hypothèse de mise en scène, non deux villages.
+- **Point de vue :** Oscar. La familiarité entre les deux hommes est observable ; ni leur histoire commune ni l’emploi exact de la bague ne le sont.
+- **Personnages présents :** Oscar, Valorent, Garran, le relais et Walder, l’homme cicatrisé dans cette version de travail.
+- **Utilité de chaque personnage :** le relais assure le raccord entre les lieux, Walder fixe les conditions de l’entretien, Valorent tient la couverture, Garran prouve qu’il peut attendre, Oscar choisit d’entrer sans exposer sa véritable enquête.
+- **Objectif immédiat du personnage focal :** vérifier que l’interlocuteur est bien le Chétif et obtenir le droit de lui parler.
+- **Obstacle ou conflit :** Walder veut examiner deux recrues, pas répondre à un enquêteur. Une question directe sur Aldren révélerait le vrai motif de la visite.
+- **Action principale :** le relais nomme Walder à l’arrivée et lui remet la présentation ; l’homme cicatrisé s’adresse à la Flèche comme à un interlocuteur connu et demande compte des deux recrues.
+- **Choix effectué :** Oscar prend la parole au titre de recrue pour accepter que l’entretien se déroule aux conditions de Walder ; il garde le nom d’Aldren pour lui et ne promet pas d’avance d’obéir à n’importe quel ordre.
+- **Information révélée, cachée ou mal interprétée :** le relais relie explicitement Walder au Chétif devant Oscar. La familiarité avec la Flèche suggère au plus des contacts antérieurs. Aucun nombre d’infiltrations, aucune illusion passée et aucun mobile secret de Valorent ne sont établis.
+- **Évolution émotionnelle :** satisfaction d’avoir vérifié une piste, malaise devant l’autorité calme de Walder, puis curiosité retenue devant l’aisance de son oncle.
+- **Élément à décrire :** les cicatrices et l’immobilité de Walder ; l’odeur métallique qui paraît plus forte dans la pièce, sans lui attribuer de cause.
+- **Conséquence qui lance la suite :** Oscar a désormais un nom et un entretien à poursuivre sous couverture. Il lui reste à distinguer ce que le Syndicat sait de ce qu’il a fait.
+- **Dernière image de la scène :** Walder délaisse la Flèche du regard et attend la première réponse d’Oscar.
+
+**Étapes observables**
+
+1. Le relais les mène jusqu’à un autre bâtiment, distinct du dépôt vérifié. Oscar observe les réactions à leur passage sans désigner chaque personne qui les regarde comme complice.
+2. Juste avant d’entrer, Valorent rappelle qu’ils seront reçus comme candidats et devront respecter les conditions de l’entretien. Il ne prononce pas Aldren à portée du relais.
+3. À l’entrée, le relais identifie le Chétif comme Walder, puis laisse l’homme cicatrisé mener l’échange. Oscar retient le nom sans l’assimiler à celui du Jongleur.
+4. Walder s’adresse à la Flèche et demande ce qu’il doit attendre des deux recrues. Valorent ne précise ni où ni quand ils se sont connus ; Garran le laisse finir cette fois.
+5. Quand Walder se tourne vers Oscar, celui-ci confirme qu’il est venu pour être entendu comme recrue, sans poser sa question sur Aldren. Couper lorsque Walder lui donne la parole, avant l’entretien de fond.
+
+**Vérification :** Oscar décide quel rôle endosser et quelle information taire. Sans cette scène, le chapitre ne paierait ni le nom réservé au chapitre 22 ni le passage du dépôt à l’interlocuteur. Commencer sur le déplacement utile ; terminer sur le début de l’audience, pas sur un aveu.
+
+## 6. Personnages
+
+| Personnage | Ce qu’il veut, ce qu’il fait, pourquoi il est nécessaire |
+| --- | --- |
+| **Oscar** | Veut vérifier une piste sans titre apparent. Il confirme le dépôt, choisit la retenue et accepte de répondre sous couverture. Son malaise devant Garran ne gomme pas ses propres préjugés. |
+| **Valorent** | Veut faire admettre les deux hommes à l’entretien. Il propose la tenue, porte le nom de la Flèche et maintient l’échange malgré les accrocs. Jouer son humour et sa compétence sans surligner de duplicité. |
+| **Garran Margath** | Veut être pris au sérieux et représenter sa maison. Ses vantardises et sa réaction à la présentation menacent la couverture ; sa retenue à l’audience montre qu’il peut suivre un accord. |
+| **Le relais** | Veut répondre de ceux qu’il introduit. Il teste la présentation, constate ce qu’Oscar vaut, puis conduit lui-même le trio. Inutile de lui donner un nom si le chapitre suivant ne le retrouve pas. |
+| **Walder, le Chétif** | Veut juger les recrues avant de leur faire confiance. Il reçoit plutôt qu’il ne se confie ; il donne une destination humaine à la piste commerciale. |
+| **Draven, au rappel** | Veut rester associé à l’enquête. Sa demande rend visible le coût du départ ; pas de dialogue complet ni d’aveu anticipé. |
+
+## 7. Descriptions et dialogues
+
+- **Route et village :** la boue et l’air métallique sur la route ; la fumée et un signe de vie ordinaire au village. Ni les hameaux vus de loin ni la toux ne suffisent à diagnostiquer la corruption.
+- **Pouvoir et objets :** quitter le palais soulage Oscar, mais son Épée emporte avec lui une part de sa visibilité royale. Distinguer la tenue, le nom emprunté et la bague : aucun des trois ne garantit seul l’anonymat. Ne pas confondre le crépitement de l’Épée avec les éclairs inhabituels observés près du Talisman.
+- **Dépôt et salle d’entretien :** faire reconnaître le signe grâce à la quittance, puis marquer un déplacement net. Dans la salle, l’autorité du Chétif passe par ceux qui attendent sa parole, pas par un effet magique confirmé.
+
+| Échange | Objectifs et sujet apparent | Information cachée, sous-texte et bascule |
+| --- | --- | --- |
+| **Oscar / Draven** | Demander une place dans l’expédition ; pour Oscar, maintenir la restriction. | Draven réclame aussi un signe de confiance. Oscar tait ce qu’il lui reproche sur Thenros et obtient son départ, pas une résolution. |
+| **Oscar / Valorent / Garran** | Convenir du rôle des deux recrues ; Valorent veut qu’ils acceptent sa présentation, Oscar veut préserver l’enquête, Garran veut conserver sa dignité. | La pique sur le Fort mesure leur autorité respective. Le rire de Valorent y met fin sans confirmer le passé que Garran lui prête. Au porche, c’est Valorent qui conduit l’échange. |
+| **La Flèche / relais / recrues** | Présenter les candidats ; le relais veut savoir s’il peut les introduire, Oscar veut atteindre le Chétif et Garran refuse d’être rabaissé. | La demande de recrutement couvre la recherche d’informations. La retenue d’Oscar permet au relais de reprendre son rôle, mais le crépitement de l’Épée fragilise l’anonymat. |
+| **Walder / la Flèche / Oscar** | Présenter les recrues et leur faire accepter le cadre de l’entretien. | Oscar cache Aldren ; la familiarité entre Walder et la Flèche suggère une histoire sans l’expliquer. Walder s’adresse enfin à Oscar : celui-ci gagne le droit de parler, pas celui de mener l’interrogatoire. |
+
+## 8. Cohérence et questions
+
+- **CRITIQUE — raccord d’enquête :** partir du premier dépôt corroboré au [chapitre 19](chapitre19_oscar.md), pas du second village rapporté par ouï-dire. Le relais du marché de la Corne reste distinct de celui du village. Le nom de Walder est neuf pour Oscar ; le Chétif, lui, ne l’est pas.
+- **CRITIQUE — incognito et magie :** au [chapitre 16](chapitre16_oscar.md), l’Épée a déjà été vue en public avec Oscar. Si le relais reconnaît le prince, son silence doit avoir une raison et une conséquence. S’il ne reconnaît que l’étrangeté de l’arme, ne pas expliquer après coup que la bague a automatiquement effacé le risque.
+- **CRITIQUE — raccord Valarya :** la [fiche du chapitre 21](chapitre21_valarya.md) s’arrête sur la note cachée, avant le départ du Refuge. Ces puces n’amènent Valarya ni au dépôt ni chez Walder. Si le sauvetage envisagé pour le chapitre 23 est maintenu, prévoir d’abord le départ et le trajet de Valarya, puis un point de rencontre ; ne pas réutiliser le fragment ni traiter le sauvetage comme acquis.
+- **IMPORTANT — continuité des personnages :** retenir **Valorent** et prendre **Garran** comme identification de travail, d’après la [fiche de Lorian](../intrigues/lorian.md#L3-L13). Le soutien de Lord et Lady Margath ne précise pas à lui seul qui peut donner des ordres à Oscar. Draven reste écarté de l’enquête de terrain, sans destitution. Ne pas transposer sa présence ni celle de Mylenne et de Kuthor depuis l’autre brouillon.
+- **IMPORTANT — secrets et fausses pistes :** la réputation de la Flèche est un indice sur la compétence de Valorent, pas une révélation de ses intentions. L’Épée, la bague, les perceptions d’Oscar et le pouvoir de substitution doivent rester distincts. Aucune preuve neuve contre Nutson ; l’implication du Syndicat dans le meurtre n’est pas établie.
+- **OPTIONNEL — symptômes de route :** garder une toux chez Garran et une perception incertaine chez Oscar, sans répéter la séquence des villages vidés du chapitre 3. Si l’air métallique doit devenir un indice, en fixer la cause côté auteur avant de multiplier les manifestations.
+
+**Décisions bloquantes**
+
+1. Quel statut la Flèche a-t-elle auprès du Syndicat : une identité déjà utilisée par Valorent ou une identité qu’il emprunte ici ? Pourquoi le relais est-il assez à l’aise avec ce nom pour offrir une présentation, mais pas pour écarter toute vérification ?
+2. Que peut la bague dans cette scène, sur qui et pendant combien de temps ? Confirmer ce que le relais reconnaît dans l’Épée et ce qu’il fait de cette information. La fiche ne fait pas dépendre l’accès d’un pouvoir illimité.
+3. Confirmer que l’homme cicatrisé est Walder et qu’il reçoit ailleurs que dans le premier dépôt. Si c’est un intermédiaire, donner une autre source au nom civil réservé à ce chapitre et revoir la chute.
+
+**Décisions importantes**
+
+1. Fixer la première condition posée par Walder aux recrues : elle doit expliquer leur silence sur Aldren et peser sur la prochaine scène, sans qu’Oscar ait à promettre une obéissance absolue.
+2. Fixer l’intervalle depuis les geôles et la distance depuis la capitale ; décider si et quand le sauvetage de Valarya doit rejoindre cette piste. Si Garran doit rendre compte à sa maison, préciser à qui et ce qu’Oscar en sait.
+
+**Détails secondaires**
+
+1. Nommer le village et choisir un seul signe de dépôt compatible avec la quittance et le souvenir de Tomas. Les deux recrues n’ont besoin de noms de code à l’écran que si le relais les demande.
+
+## 9. Verdict
+
+**PRÊT APRÈS DÉCISIONS.** Les trois scènes conduisent du recoupement commercial à une audience avec Walder. Avant rédaction, fixer les limites de la bague, ce qu’a reconnu le relais et le statut de la Flèche. Le meurtre d’Aldren reste irrésolu ; le raccord avec Valarya doit être décidé séparément.
