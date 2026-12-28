@@ -1,11 +1,13 @@
 # Structure du chapitre 7 — Oscar
 
+**Date :** Jour 7, de la journée au soir. Voir la [chronologie](chronologie.md).
+
 ## Étape 1 avant rédaction
 
 ### Cadre de travail
 
 - **Personnage focal / point de vue :** Oscar, focalisation interne stricte.
-- **Date, lieux et durée :** une seule journée, à situer au Jour 6 ou au Jour 7, après les funérailles et l’investiture du Jour 4. L’enquête se déroule pendant la journée ; Oscar découvre en soirée que Lorian partage une intimité avec une Xelari qu’il ne parvient pas à identifier, dans la chambre de Lorian.
+- **Date, lieux et durée :** une seule journée, le Jour 7, après les funérailles et l’investiture du Jour 4. L’enquête se déroule pendant la journée ; Oscar découvre en soirée que Lorian partage une intimité avec une Xelari qu’il ne parvient pas à identifier, dans la chambre de Lorian.
 - **Situation au début :** Oscar a reçu officiellement l’enquête sur le meurtre d’Aldren. Il n’a ni expérience d’enquêteur ni piste solide. Draven reste son proche et son principal appui. Avant le départ, Mylenne, qu’il connaît depuis l’enfance, demande à participer ; Oscar accepte qu’elle accompagne l’enquête et prenne les notes, convaincu que sa connaissance d’Aldren et du quartier sera utile.
 - **Situation attendue à la fin :** Oscar a établi le lien de Rendel avec le Syndicat, recueilli des indices sur le trafic de Xelaris et récupéré le Talisman. Au retour, la servante croisée avant les funérailles lui désigne la porte entrouverte de Lorian. Oscar y entre croyant pouvoir parler seul à son frère ; il surprend Lorian avec une autre Xelari qu’il n’identifie pas. Aucun rapport au roi n’est montré.
 - **Personnages imposés :** Oscar, Draven, Mylenne, Rendel, Lorian et Naelys. Les gardes, valets ou soigneurs ne sont utiles que s’ils accomplissent une action nécessaire.
@@ -35,7 +37,7 @@ Oscar passe de l’investiture symbolique à une première enquête réelle. Il 
 ## 3. Scène 1 développée — Revenir sur les lieux
 
 - **Fonction :** lancer l’enquête officielle par un acte concret et établir que Mylenne et Draven vont influencer la manière dont Oscar interprète les indices.
-- **Lieu et moment :** Haute ville, ruelle où Aldren a été tué ; pendant la journée retenue pour l’ensemble du chapitre, au Jour 6 ou au Jour 7.
+- **Lieu et moment :** Haute ville, ruelle où Aldren a été tué ; pendant la journée du Jour 7.
 - **Point de vue :** Oscar.
 - **Personnages présents :** Oscar, Draven et Mylenne ; Rendel est repéré comme voisin et témoin potentiel.
 - **Utilité de chaque personnage :** Oscar cherche des faits ; Draven sécurise les lieux mais envisage déjà le mobile idéologique ; Mylenne, qu’Oscar a accepté d’emmener après qu’elle a demandé à participer, connaît Aldren et le quartier et prend les notes ; Rendel, grand commerçant du même quartier qu’Aldren, est un témoin et une relation d’affaires de l’ancien trésorier.
@@ -43,7 +45,7 @@ Oscar passe de l’investiture symbolique à une première enquête réelle. Il 
 - **Obstacle ou conflit :** Oscar ne sait pas quelles questions poser ni comment distinguer une piste d’une rumeur. Draven ramène rapidement le meurtre aux positions d’Aldren sur les Xelaris et au risque de représailles.
 - **Action principale :** de sa propre initiative, Oscar retourne à la ruelle où Aldren a été tué. Il examine les lieux avec Draven et Mylenne, puis choisit d’interroger Rendel. Celui-ci vivait dans le même quartier qu’Aldren ; leurs fonctions les avaient déjà amenés à collaborer, Aldren comme trésorier et Rendel comme grand commerçant. Rendel a déjà été entendu par le guet.
 - **Choix effectué :** Oscar décide seul de repartir du point de départ, car les enquêteurs précédents n’ont rien établi de concluant et les quelques pistes relevées ne le convainquent pas. Il cherche des indices concrets pour commencer son enquête correctement et interroge celui qui a découvert le corps, plutôt que de retenir l’hypothèse politique de Draven.
-- **Information révélée, cachée ou mal interprétée :** le lieu ne permet pas de conclure qu’il s’agissait d’un vol ou d’un meurtre politique. Mylenne présente l’accès à Rendel comme une démarche raisonnable. La scène ne révèle pas qu’elle cherche à diriger l’enquête.
+- **Information révélée, cachée ou mal interprétée :** le lieu ne permet pas de conclure qu’il s’agissait d’un vol ou d’un meurtre politique. Mylenne présente l’accès à Rendel comme une démarche raisonnable. La scène ne révèle pas qu’elle cherche à diriger l’enquête. Oscar sait depuis les funérailles que le Talisman d’Aldren a disparu ; il peut envisager le vol, sans le tenir pour établi.
 - **Évolution émotionnelle :** Oscar essaie d’endosser son mandat, mais son hésitation contraste avec l’assurance de Draven et la familiarité de Mylenne avec le quartier. Il croit avoir fait un choix pragmatique en acceptant son aide.
 - **Élément à décrire :** pavés lavés par la pluie, espace étroit, traces désormais difficiles à lire ; l’Épée de l’Orage peut peser contre la hanche d’Oscar comme rappel de son nouveau statut, sans intervenir dans l’enquête.
 - **Conséquence qui lance la scène suivante :** Rendel accepte de les recevoir ou ne peut éviter la visite du prince ; le trio entre dans sa maison remplie d’objets rares.
@@ -51,9 +53,9 @@ Oscar passe de l’investiture symbolique à une première enquête réelle. Il 
 
 **Étapes d’action observables :**
 
-1. Avant le départ, Mylenne demande à participer ; Oscar accepte parce qu’elle connaissait Aldren et le quartier. Il lui confie la prise de notes, rôle utile et circonscrit qui justifie sa présence sans lui donner la conduite de l’enquête.
-2. De sa propre initiative, Oscar retourne à la ruelle avec Draven et Mylenne, l’Épée de l’Orage à la ceinture ; la pluie a effacé une partie des traces. Les enquêteurs précédents n’ont pas établi de conclusion solide et les quelques pistes relevées ne le convainquent pas.
-3. Il examine la scène et demande à Mylenne ce qu’elle sait du lieu et de la dernière journée d’Aldren, sans lui demander de conclure à sa place. Il retient lui-même de nombreux détails grâce à sa mémoire exceptionnelle.
+1. Avant le départ, au palais où le roi l’héberge avec sa mère depuis les funérailles, Mylenne demande à participer ; Oscar accepte parce qu’elle connaissait Aldren et le quartier. Il lui confie la prise de notes, rôle utile et circonscrit qui justifie sa présence sans lui donner la conduite de l’enquête. Au moment de partir, le cheval d’Oscar couche les oreilles et refuse d’avancer quand Mylenne s’approche. Oscar pose la main sur son encolure : lui-même dort mal, elle est en deuil, et les bêtes sentent ces choses-là. Il s’excuse auprès d’elle et n’y pense plus.
+2. De sa propre initiative, Oscar retourne à la ruelle avec Draven et Mylenne, l’Épée de l’Orage à la ceinture ; la pluie a effacé une partie des traces. Un chien maigre dort contre le mur où Aldren est tombé. Oscar lui laisse son pain sans rien dire et continue de chercher. Les enquêteurs précédents n’ont pas établi de conclusion solide et les quelques pistes relevées ne le convainquent pas.
+3. Il examine la scène et demande à Mylenne ce qu’elle sait du lieu et de la dernière journée d’Aldren, sans lui demander de conclure à sa place. Il retient lui-même de nombreux détails grâce à sa mémoire exceptionnelle. Il lui demande aussi, avec gêne, où elle se trouvait ce soir-là : chez elle, avec sa mère, ce que celle-ci a déjà confirmé au guet. Oscar tient la question pour réglée.
 4. Draven évoque brièvement le ressentiment que les positions d’Aldren auraient pu susciter ; Oscar l’entend, mais n’en fait pas une conclusion.
 5. Mylenne confirme que Rendel, voisin d’Aldren dans le même quartier et commerçant ayant déjà travaillé avec lui, a découvert le corps et témoigné auprès du guet.
 6. Oscar estime que le découvreur du cadavre est la source la plus utile à interroger ; son intuition le pousse à rencontrer Rendel plutôt qu’à se contenter d’une hypothèse politique.
@@ -118,7 +120,7 @@ Oscar passe de l’investiture symbolique à une première enquête réelle. Il 
 3. Pressé sur la chronologie, il précise qu’il observait de loin au moment où la nuit venait de tomber, depuis un endroit où il s’était rendu discret pour ne pas être repéré. L’obscurité ne lui a laissé voir ni visage ni détail fiable.
 4. Rendel décrit d’abord une forme de taille ordinaire qui aurait grandi brusquement ; il ne peut dire s’il s’agissait d’une seule personne qui changeait, de plusieurs silhouettes ou d’un effet de perspective. Les murmures entendus restent impossibles à distinguer.
 5. Oscar, Draven et Mylenne sont tous présents à l’interrogatoire ; Mylenne consigne ce récit. Draven avance plusieurs interprétations, tandis qu’Oscar les garde au rang d’hypothèses et distingue ce que Rendel a vu de ce qu’il suppose.
-6. Oscar envisage sans trancher plusieurs pistes : deux assaillants, un pouvoir magique, un Xelari ou un assassin d’élite. Ses préjugés peuvent infléchir ces hypothèses, mais aucune n’est confirmée.
+6. Oscar envisage sans trancher plusieurs pistes : deux assaillants, un Xelari, une magie utilisée par le meurtrier ou un assassin d’élite. Rendel n’a pas parlé d’un Xelari : l’hypothèse vient d’Oscar. Ses préjugés peuvent infléchir ces hypothèses, mais aucune n’est confirmée.
 7. Le récit de Rendel reste incomplet : il ne révèle pas qu’après s’être caché pendant de longues minutes, terrifié au point de s’uriner dessus, il s’est approché du corps et a pris le Talisman sur Aldren. Il ignore la corruption de l’objet et tait sa possession.
 8. Oscar note le témoignage comme une piste incertaine, sans autoriser Draven à agir sur la base d’une identification inexistante.
 9. Au moment où Oscar cherche à préciser la description, Rendel saigne du nez et se met à tousser violemment.
@@ -136,7 +138,7 @@ Oscar passe de l’investiture symbolique à une première enquête réelle. Il 
 - **Obstacle ou conflit :** l’état de Rendel se détériore rapidement ; une matière noire, visqueuse, sort de sa bouche et semble animée. Oscar est attiré par le Talisman sans connaître le risque.
 - **Action principale :** Oscar cherche de l’eau, remarque une faible lueur derrière les tissus et reconnaît le Talisman parmi les sept qu’il connaît par cœur. Il l’identifie par sa forme de losange tridimensionnel, son symbole et l’essence qui s’en dégage, reconnaissable malgré l’altération due à la corruption. La substance noire se répand ; le Talisman vibre et l’absorbe progressivement. Rendel s’effondre et meurt, vidé de son essence vitale.
 - **Choix effectué :** Oscar s’approche du Talisman reconnu et le touche. Le contact le frappe d’une faiblesse soudaine, comme si l’artefact lui aspirait quelque chose ; au même instant, l’Épée de l’Orage émet de faibles éclairs dont la couleur change de façon anormale. Ni Oscar ni les autres ne comprennent cette réaction. Lorsque Rendel s’effondre, Oscar tente un instant de s’avancer vers lui, mais Draven lui barre le passage de son bras, lui-même terrifié par la substance. Après la mort de Rendel, Oscar enveloppe le Talisman dans un morceau de tissu pour éviter le contact direct et le rapporte au palais. Les alchimistes du palais et les experts de la magie le prennent en charge ; après que certains sont tombés malades à force de l’approcher, les alchimistes décident de l’isoler sous verre pour limiter les risques de contamination.
-- **Information révélée, cachée ou mal interprétée :** Oscar voit un phénomène matériel, pas son explication. Ne pas l’appeler maladie, malédiction ou corruption connue de lui ; ne pas relier explicitement la substance au Talisman, aux villages vidés ou aux malédictions familiales. Il ne comprend ni pourquoi le Talisman est chez Rendel ni pourquoi il réagit.
+- **Information révélée, cachée ou mal interprétée :** Oscar voit un phénomène matériel, pas son explication. Ne pas l’appeler maladie, malédiction ou corruption connue de lui ; ne pas relier explicitement la substance au Talisman, aux villages vidés ou aux malédictions familiales. Il reconnaît l’objet disparu depuis la nuit du meurtre, ce qui fait aussitôt de Rendel un suspect, mais ne comprend ni comment le Talisman est arrivé chez lui ni pourquoi il réagit.
 - **Évolution émotionnelle :** le son de la toux rappelle à Oscar celui qu’il entend depuis l’atelier de Lorian ; face à la substance, il tente d’abord d’aider Rendel. Sa mort le choque peu : il le regarde un instant en silence, sans éprouver beaucoup de pitié, puis passe immédiatement à l’action.
 - **Élément à décrire :** goutte de sang, toux profonde, froid et lumière du Talisman, substance noire visqueuse marquée d’une pulsation mauve — première manifestation de corruption rencontrée par Oscar et Draven — puis absorption graduelle. Au toucher, faiblesse passagère d’Oscar et éclairs discrets de l’Épée de l’Orage dont les couleurs varient anormalement. Éviter la surenchère de tentacules ou de mouvements si elle ne sert pas le danger immédiat.
 - **Conséquence qui lance la scène suivante :** Rendel est mort, vidé de son essence vitale ; Oscar enveloppe le Talisman et le rapporte au palais, où les alchimistes et experts de la magie le prennent en charge. Les premiers contacts prolongés rendent certains alchimistes malades ; l’artefact est alors placé sous verre. L’enquête sur le Syndicat est concrète, mais celle sur le meurtre perd sa source principale.
@@ -179,7 +181,7 @@ Oscar passe de l’investiture symbolique à une première enquête réelle. Il 
 2. Il enveloppe le Talisman dans un tissu pour éviter le contact direct, quitte la maison et le remet aux alchimistes du palais ; les détails de ce transfert sont condensés dans l’ellipse.
 3. Les alchimistes et experts de la magie prennent l’artefact en charge. Après que certains sont tombés malades à force de rester trop près de lui, les alchimistes le placent sous verre pour limiter les risques de contamination.
 4. Oscar fait un rapport dont le destinataire et le contenu ne sont pas montrés et appelle des personnes pour nettoyer puis fouiller la scène ; les détails de l’intervention sont omis.
-5. Il garde à l’esprit qu’Aldren lui disait avoir des ennemis, peut-être au sein du Syndicat, mais cette hypothèse reste à vérifier dans les affaires et les registres de Rendel.
+5. Il se rappelle une confidence récente d’Aldren : un membre du Conseil n’était pas l’homme qu’il prétendait être. Aldren avait refusé de donner un nom avant d’être sûr. Il garde aussi à l’esprit qu’Aldren lui disait avoir des ennemis, peut-être au sein du Syndicat, mais cette hypothèse reste à vérifier dans les affaires et les registres de Rendel.
 6. Après une ellipse, Oscar repère la Xelari déjà croisée au chapitre 4. Elle attend son regard et lui désigne d’un mouvement du menton la porte de Lorian. Ce geste, visible mais inexpliqué, sera repris au chapitre 12.
 7. Oscar remarque que la porte est ouverte et entend du bruit à l’intérieur. Sa curiosité, mêlée aux questions qu’il garde en tête et à son désir possible de clarifier avec Lorian sa nomination comme prince héritier, le décide à entrer.
 8. Il surprend Lorian et une Xelari sous les draps dans une intimité qu’il interprète comme sexuelle. Elle se cache aussitôt ; Oscar ne la voit que de loin et ne peut pas l’identifier. Leurs regards se croisent : Lorian sait qu’Oscar les a vus.
@@ -250,12 +252,16 @@ Ne pas rédiger les dialogues intégralement. Garder les déclarations de Rendel
 
 ### CRITIQUE
 
-- **Chronologie :** le chapitre couvre une seule journée, avec l’enquête pendant la journée et la découverte de la relation en soirée. Il reste à choisir si cette journée est le Jour 6 ou le Jour 7 ; la découverte au soir doit rester compatible avec la scène du chapitre 8.
+- **Chronologie :** le chapitre couvre une seule journée, avec l’enquête pendant la journée et la découverte de la relation en soirée. C’est le Jour 7 ; la découverte au soir doit rester compatible avec la scène du chapitre 8.
 - **Jeune Xelari du couloir :** c’est la servante croisée au chapitre 4, pas Naelys. Oscar voit l’indication, pas la préparation. **Auteur seulement :** sur le créneau donné par sa commanditaire, la rivale a déverrouillé la porte avec une clé de service mise à sa disposition, puis l’a laissée entrouverte. C’est elle qui choisit de guider Oscar sans parler. Le chapitre 12 éclaire ce geste ; ni la clé ni la commanditaire ne sont révélées dans la scène d’Oscar.
 - **Témoin et découverte du corps :** Rendel est le voisin d’Aldren dans le même quartier, le grand commerçant qui avait déjà collaboré avec lui dans le cadre de ses fonctions de trésorier, et la personne qui a découvert son corps au matin. Il a déjà été interrogé par le guet.
 - **Identité du Talisman :** Oscar connaît par cœur les sept Talismans, étudiés à la capitale afin de réguler leur pouvoir ; il reconnaît donc celui qu’il trouve chez Rendel.
 - **Mort de Rendel :** Rendel meurt pendant l’événement, vidé de son essence vitale. Sa mort est explicite et ne doit pas rester incertaine ; le mécanisme de l’événement demeure inexpliqué.
-- **Secret de Mylenne :** le POV reste celui d’Oscar. Ne pas appeler Mylenne « fausse » dans le texte narratif, ne pas révéler sa mort ni expliquer le change-peau. Les incohérences éventuelles doivent être discrètes et non comprises par Oscar.
+- **Alibi de Mylenne :** la mère dit vrai. À l’heure du meurtre d’Aldren, la véritable Mylenne était avec elle ; le change-peau l’a tuée et remplacée plus tard dans la nuit. L’alibi couvre donc la vraie Mylenne, pas celle qui accompagne Oscar. **Auteur seulement :** ne pas souligner cette nuance en scène.
+- **Mylenne et le Talisman, auteur seulement :** elle cherche l’objet qu’elle a corrompu et que Rendel a fait disparaître. En aidant à fouiller la maison, elle le remet sur le chemin du palais, comme Valorent le voulait. La substance ne la surprend donc pas ; sa peur, à la fin, vient de la violence de la réaction.
+- **Soupçon d’Aldren :** il visait Valorent. Oscar ne doit retenir que ce qu’Aldren a dit : un membre du Conseil, sans nom ni indice de fonction.
+- **Secret de Mylenne :** le POV reste celui d’Oscar. Ne pas appeler Mylenne « fausse » dans le texte narratif, ne pas révéler sa mort ni expliquer le change-peau. Les incohérences éventuelles doivent être discrètes et non comprises par Oscar. Son corps ayant été absorbé, la preuve ne viendra jamais d’un cadavre : elle viendra des souvenirs qui manquent à l’imposteur. **DÉCIDÉ :** c’est Oscar qui la démasquera ([idées pour plus tard](idees_pour_plus_tard.md)).
+- **Le cheval, auteur seulement :** il essaie de prévenir Oscar qu’on le trompe. Rester à deux ou trois phrases, avec une explication naturelle immédiate. Ne pas rappeler que l’animal connaissait Mylenne, ne pas lui donner à elle de réaction étrange, et ne faire commenter la scène par personne.
 - **Meurtre d’Aldren :** ni les activités de Rendel, ni le Syndicat, ni la silhouette ne désignent le meurtrier. La piste reste ouverte ; aucun aveu ne doit résoudre le mystère.
 
 ### IMPORTANT
@@ -280,7 +286,7 @@ Ne pas rédiger les dialogues intégralement. Garder les déclarations de Rendel
 
 #### Décisions confirmées
 
-1. Le chapitre se déroule sur une seule journée : l’enquête a lieu pendant la journée, puis Oscar découvre en soirée l’intimité de Lorian avec une Xelari qu’il ne reconnaît pas. Le jour exact — Jour 6 ou Jour 7 — reste à fixer.
+1. Le chapitre se déroule sur une seule journée : l’enquête a lieu pendant la journée, puis Oscar découvre en soirée l’intimité de Lorian avec une Xelari qu’il ne reconnaît pas. C’est le Jour 7.
 2. Rendel est le voisin d’Aldren dans le même quartier, le grand commerçant qui avait déjà collaboré avec lui dans le cadre de ses fonctions de trésorier, et le découvreur de son corps au matin. Le guet l’a déjà interrogé.
 3. Oscar connaît par cœur les sept Talismans, étudiés à la capitale afin de réguler leur pouvoir ; il reconnaît celui qu’il trouve chez Rendel.
 4. Rendel meurt pendant l’événement, vidé de son essence vitale. Sa mort est manifeste ; le mécanisme reste inexpliqué.
@@ -304,7 +310,7 @@ Ne pas rédiger les dialogues intégralement. Garder les déclarations de Rendel
 
 ## 12. Verdict
 
-**PRÊT APRÈS DÉCISIONS** — les décisions confirmées sont intégrées. Avant rédaction, il reste surtout à fixer le jour exact ; le rôle de Mylenne, la méthode d’enquête d’Oscar, le Syndicat, la silhouette, la corruption, Draven et la découverte par Oscar de l’intimité de Lorian avec une Xelari sont précisés.
+**PRÊT APRÈS DÉCISIONS** — les décisions confirmées sont intégrées. Le jour est fixé au Jour 7 ; le rôle de Mylenne, la méthode d’enquête d’Oscar, le Syndicat, la silhouette, la corruption, Draven et la découverte par Oscar de l’intimité de Lorian avec une Xelari sont précisés.
 
 ## Questions complémentaires
 
@@ -336,7 +342,7 @@ Ne pas rédiger les dialogues intégralement. Garder les déclarations de Rendel
 34. Oscar, Draven et Mylenne sont tous trois présents pendant l’interrogatoire. Mylenne consigne le témoignage ; Oscar le traite comme une piste à vérifier, pas comme une preuve ni un motif d’arrestation.
 35. Oscar peut envisager plusieurs hypothèses — deux assaillants, un pouvoir magique, un Xelari ou un assassin d’élite — et ses préjugés envers les Xelaris peuvent l’orienter trop vite. Aucune piste n’est confirmée.
 
-**Secret de continuité :** après avoir attendu de longues minutes, terrifié au point de s’uriner dessus, Rendel s’est approché du corps d’Aldren et a pris le Talisman qu’il y a trouvé. Il ignore qu’il était corrompu et ne révèle pas à Oscar, Draven ou Mylenne qu’il le possède.
+**Secret de continuité :** après avoir attendu de longues minutes, terrifié au point de s’uriner dessus, Rendel s’est approché du corps d’Aldren et a pris le Talisman qu’il y a trouvé. Il ignore qu’il était corrompu et ne révèle pas à Oscar, Draven ou Mylenne qu’il le possède. Il compte le revendre très cher : dès le lendemain du meurtre, il écrit au Chétif pour lui proposer la pièce. Personne ne lui a commandé le vol et il n’a aucune part dans le meurtre. La fouille de sa maison livrera ses vêtements souillés (chapitre 10), puis le brouillon de cette lettre (chapitre 13).
 
 ### Décisions confirmées — crise et découverte du Talisman
 

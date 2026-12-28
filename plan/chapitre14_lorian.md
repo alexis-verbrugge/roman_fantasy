@@ -1,5 +1,7 @@
 # Chapitre 14 — Lorian
 
+**Date :** Jour 13, fin de journée puis soirée. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
 - **Rôle dans l’intrigue :** faire de l’offre du Conseil un premier résultat concret. Ism apporte un renseignement juste mais incomplet sur Thenros, écoute Lorian en artiste et lui laisse entrevoir un avenir politique. Au cours du même entretien, il montre qu’il en sait assez sur Naelys pour que sa discrétion compte.
@@ -7,7 +9,7 @@
 - **Conséquence qui prépare la suite :** Lorian devra revenir vers Ism pour poursuivre la piste de Thenros. L’intrusion nocturne de Valarya, préparée par sa propre surveillance, rouvre l’affaire sous un autre angle. Le chapitre s’arrête au couteau de Lorian sous la gorge de Valarya ; les explications et la trêve appartiennent au chapitre 15.
 - **Question laissée au lecteur :** qu’est-ce qu’Ism sait réellement sur Naelys, et combien de temps Lorian pourra-t-il accepter son aide sans lui abandonner le choix de ce qu’il doit croire ou défendre ?
 
-**Cadre retenu :** focalisation interne stricte sur Lorian. Après les événements du chapitre 13, Ism lui rend visite en fin de journée dans un petit salon du palais ; une courte ellipse mène à ses appartements la même nuit. Lorian reçoit assis et garde sa canne pour les déplacements. Le jour exact reste à raccorder au calendrier général. Oscar n’a ni dénoncé ni rassuré son frère ; Lorian l’ignore. Le nouveau plan prime sur le brouillon rédigé du chapitre 14 : ne pas reprendre ici la disparition puis le retour d’Oscar, la piste Walder ni l’entretien avec Margaux.
+**Cadre retenu :** focalisation interne stricte sur Lorian. Après les événements du chapitre 13, Ism lui rend visite en fin de journée dans un petit salon du palais ; une courte ellipse mène à ses appartements la même nuit. Lorian reçoit assis et garde sa canne pour les déplacements. C’est le Jour 13. Oscar n’a ni dénoncé ni rassuré son frère ; Lorian l’ignore. Le nouveau plan prime sur le brouillon rédigé du chapitre 14 : ne pas reprendre ici la disparition puis le retour d’Oscar, la piste Walder ni l’entretien avec Margaux. Quatre jours se sont écoulés depuis l’arrivée de Valarya au [chapitre 12](chapitre12_valarya.md) : elle connaît les rondes et vient d’obtenir le service du soir.
 
 ## 2. Colonne vertébrale
 
@@ -68,7 +70,7 @@
 **Étapes d’action observables :**
 
 1. Lorian demande qui a soutenu Oscar. Ism qualifie ce choix d’injuste, cite ses partisans présumés et se présente comme opposant. Lorian prend plaisir à se croire défendu et ne demande pas les arguments avancés contre lui.
-2. Ism lui demande ce qu’il ferait à la place du roi. Lorian veut que le nom de chaque Xelari reste inscrit lors d’un transfert et qu’un responsable soit tenu d’en répondre ; il ne livre ni programme complet ni opinion sur toute la cour.
+2. Ism lui demande ce qu’il ferait à la place du roi. Lorian veut que le nom de chaque Xelari reste inscrit lors d’un transfert et qu’un responsable soit tenu d’en répondre ; il ne livre ni programme complet ni opinion sur toute la cour. Pour la première fois, Ism met un instant à répondre. Lorian croit l’avoir surpris par son audace.
 3. Une servante xelari entre pour déposer ou desservir le plateau. Tous deux la regardent brièvement ; ils attendent son départ avant de reprendre. Elle ne sert ni de messagère ni de témoin compromettant.
 4. Ism signale que Naelys a quitté les appartements à une heure où elle n’était pas affectée auprès de Lorian. Il dit que cette proximité ne le choque pas et fait le signe de silence sans préciser ce qu’il en déduit.
 5. Lorian laisse passer un silence et demande pourquoi Ism s’intéresse autant à lui. Ism répond par l’humour, sans fournir de raison contrôlable. Lorian refuse de combler lui-même ce que l’autre a laissé implicite.
@@ -108,7 +110,7 @@
 ## 6. Personnages
 
 - **Lorian :** veut une piste vérifiable sur Thenros et une vérité qu’on lui refuse sur la succession. Il questionne Ism, s’engage sur un principe de justice et refuse de confirmer la liaison ; la nuit, il tranche de nouveau sous la pression d’une information incomplète.
-- **Ism Veyr :** veut obtenir un prochain entretien que Lorian demandera lui-même. Il rend un premier service, apprécie sincèrement son poème, ment sur sa position lors du vote et signale sa discrétion sans monnayer son silence. Il peut aimer ce que Lorian crée et se croire néanmoins autorisé à disposer de sa parole pour une cause qu’il juge juste.
+- **Ism Veyr :** veut obtenir un prochain entretien que Lorian demandera lui-même. Il rend un premier service, apprécie sincèrement son poème, ment sur sa position lors du vote et signale sa discrétion sans monnayer son silence. Il peut aimer ce que Lorian crée et se croire néanmoins autorisé à disposer de sa parole pour une cause qu’il juge juste. **Auteur seulement :** il est lui-même un Xelari change-peau sous une forme humaine. Son silence devant l’idée de Lorian sur les noms est sincère. Ne pas l’expliquer.
 - **La servante xelari :** vient accomplir une tâche ordinaire et repart. Son passage rend tangible la réforme évoquée et motive la transition vers les affectations ; ne pas lui attribuer une fonction d’espionne ni une identité supplémentaire.
 - **Valarya :** veut obtenir de Lorian des réponses sur Thenros. Elle utilise l’occasion issue de sa surveillance et le nom de Thenros rend son intrusion impossible à traiter comme un simple incident de service. Son interprétation complète reste hors du point de vue de Lorian.
 - **Naelys, Oscar, Korenna, le roi et le chef religieux :** évoqués, pas présents. Naelys pourra comprendre pourquoi Lorian a évité de la voir et lui reprocher néanmoins de l’avoir laissée poursuivre son service sans savoir qu’une visite avait été remarquée. Oscar ne vient pas rassurer son frère. Le soutien des autres à Oscar n’est rapporté ici que par Ism.
@@ -137,7 +139,7 @@
 
 - **CRITIQUE — savoir d’Ism et silence d’Oscar.** Ism ignorait la liaison au Conseil. Il apprend ensuite qu’un membre de son réseau a vu Naelys sortir hors service ; c’est le seul fait établi. Oscar ne dit rien à personne ni à Lorian. Ne pas attribuer à l’observateur la connaissance de la liaison, de l’identité de la rivale ou de sa commanditaire.
 - **Raccord du regard et de l’intrusion.** Lorian a aperçu Valarya sans l’identifier au chapitre 11 ; elle l’a reconnu d’après Thenros au même instant, relu brièvement au chapitre 12. Ici, Lorian reconnaît la femme du couloir : c’est leur première conversation, pas leur premier regard. Le service du soir explique la proximité de Valarya, sa surveillance explique le moment choisi, son changement d’affectation le lendemain explique le risque qu’elle prend.
-- **IMPORTANT — limites du renseignement.** Choisir une date compatible avec l’atelier, le transfert et la durée disponible pour l’enquête d’Ism. Un témoignage sur Thenros n’établit ni un réseau de disparitions ni un lien avec le meurtre d’Aldren, toujours irrésolu. La date ne peut conduire directement aux centres de pompage.
+- **IMPORTANT — limites du renseignement.** Choisir une date compatible avec l’atelier, le transfert et la durée disponible pour l’enquête d’Ism. Un témoignage sur Thenros n’établit ni un réseau de disparitions ni un lien avec le meurtre d’Aldren, toujours irrésolu. La date ne peut conduire directement aux centres de pompage. **Auteur seulement :** le témoin a vu Thenros quitter les geôles, pas le palais. Ism dit vrai, mais Lorian en conclut à tort qu’on l’a emmené au loin.
 - **IMPORTANT — statut du récit sur le vote.** La décision successorale est antérieure au début du récit ; Lorian n’apprend pas qu’Oscar est héritier. Ism ment au sujet de sa propre opposition. Le rôle du roi comme soutien et autorité finale n’exige pas de lui inventer un bulletin distinct. Ne pas traiter Korenna ou le religieux comme coupables par association avec le récit d’Ism.
 - **IMPORTANT — ancien brouillon et état physique.** Écarter les événements incompatibles de l’ancien chapitre rédigé. Ne reprendre un rituel d’Orethis, une amélioration ou l’abandon de la canne qu’après validation de la chronologie ; aucun effet de soin n’est attribué à Naelys.
 - **OPTIONNEL — écho entre les chapitres 13 et 14.** Korenna parle sans exiger d’aveu ; Ism semble lui aussi ne rien demander, mais montre qu’il dispose déjà d’un renseignement privé. Laisser apparaître ce contraste par les comportements, sans en faire un commentaire narratif ni invoquer Noa auprès de Lorian.
@@ -150,8 +152,8 @@
 
 ### Seul calage encore ouvert
 
-- Inscrire la date du transfert dans le calendrier après l’agression de l’atelier et avant la découverte de la cellule vide au chapitre 5. Placer l’entretien après les événements du chapitre 13 et assez tard après le Conseil pour permettre l’observation de Naelys et sa transmission à Ism. Ces repères relatifs permettent de rédiger sans annoncer un jour chiffré avant harmonisation.
+- **Date du transfert de Thenros :** nuit du Jour 3 au Jour 4, après l’agression du Jour 1 et avant la cellule vide du Jour 5. Placer l’entretien après les événements du chapitre 13 et assez tard après le Conseil pour permettre l’observation de Naelys et sa transmission à Ism. L’entretien a lieu au Jour 13, quatre jours après le Conseil.
 
 ## 9. Verdict
 
-**PRÊT À RÉDIGER** — le renseignement sur Thenros, l’observation de Naelys, le choix politique de Lorian et l’occasion nocturne de Valarya sont définis. Le jour chiffré reste à harmoniser et le premier regard à reporter dans les chapitres voisins. Ne pas révéler le mensonge sur le vote, la destination de Thenros ni les explications du chapitre 15.
+**PRÊT À RÉDIGER** — le renseignement sur Thenros, l’observation de Naelys, le choix politique de Lorian et l’occasion nocturne de Valarya sont définis. Le jour est fixé (Jour 13) ; reste le premier regard à reporter dans les chapitres voisins. Ne pas révéler le mensonge sur le vote, la destination de Thenros ni les explications du chapitre 15.

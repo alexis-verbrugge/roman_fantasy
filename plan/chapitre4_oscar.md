@@ -1,5 +1,7 @@
 # Structure du chapitre 4 — Oscar
 
+**Date :** Jour 4. Funérailles et investiture. Voir la [chronologie](chronologie.md).
+
 ## Étape 1 avant rédaction
 
 ## Fonction du chapitre
@@ -19,7 +21,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 - **Besoin profond :** trouver ce qui pourrait combler son vide intérieur et agir selon son propre jugement, plutôt que tenir seulement le rôle qu’on lui impose.
 - **Obstacle principal :** l’assemblée attend de lui qu’il endosse publiquement une charge qu’il n’a pas choisie. Être nommé à la place de Lorian rend soudain impossible le rêve d’Oscar de fuir un jour la capitale et la vie princière ; sa pensée revient à son frère, qu’il ne peut consulter.
 - **Choix décisif :** après l’annonce publique, mais avant d’accepter officiellement l’épée, Oscar demande au roi d’attendre qu’il ait pu parler à Lorian. Le roi refuse de suspendre l’investiture. Oscar n’ose pas contester davantage et poursuit par devoir et honneur ; il imagine à tort que Lorian sera soulagé.
-- **Coût du choix :** son avenir public se referme sur lui et son rêve de fuite disparaît. Il pense à Lorian, partagé entre la culpabilité d’être choisi à sa place et l’espoir incertain que son frère ne souffrira pas de cette décision. Son malaise reste physique ; l’épée ne lui procure ni émotion nette ni sourire.
+- **Coût du choix :** son avenir public se referme sur lui et son rêve de fuite disparaît : plus de ferme, plus d’animaux, plus de silence. Il pense à Lorian, partagé entre la culpabilité d’être choisi à sa place et l’espoir incertain que son frère ne souffrira pas de cette décision. Son malaise reste physique ; l’épée ne lui procure ni émotion nette ni sourire.
 - **Conséquence finale :** malgré les réactions d’abord contrastées à sa nomination, la salle se rassemble dans une acclamation commune lorsque l’Épée de l’Orage répond par une manifestation d’un bleu azur exceptionnel. Oscar est officiellement héritier et chargé de l’enquête, mais reste physiquement oppressé ; l’assassin d’Aldren demeure inconnu.
 
 > Oscar assiste aux funérailles d’Aldren, puis le roi lui impose le mandat d’enquête et annonce sa succession à la place de Lorian. Avant d’accepter l’épée, Oscar demande à parler à son frère ; le roi refuse et il n’ose pas insister. Son avenir de prince lui ferme l’échappatoire qu’il espérait, jusqu’à ce que la réaction de l’Épée de l’Orage rallie la cour dans une acclamation commune.
@@ -35,7 +37,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 - **Utilité de chaque personnage :** Oscar cherche à comprendre ce qui s’est passé en l’absence de Lorian ; Draven lui fournit une version qui le disculpe et affirme qu’il a bien agi.
 - **Situation d’ouverture :** Oscar sait que Lorian a subi un choc émotionnel important et a été retrouvé inconscient auprès d’un Xelari aveuglé puis immédiatement enfermé. Il ne connaît pas les détails de l’incident. Il se demande comment la situation a pu dégénérer et repense à leur rendez-vous, ainsi qu’à son incapacité à dire à son frère ce qu’il avait sur le cœur. Avant la cérémonie, il croise le regard d’une jeune Xelari du palais ; son comportement lui paraît déjà étrange, sans qu’il sache pourquoi.
 - **Jours précédents :** obligations, entraînement, isolement et démarches limitées ont occupé Oscar. Après le meurtre d’un membre du Conseil, la capitale a connu plusieurs jours de couvre-feu et d’interrogatoires forcés. Avant d’entrer à la cérémonie, Oscar et Draven parlent des hypothèses sur l’assassin ; les hypothèses précises restent à décider. Oscar ne dirige pas encore l’enquête.
-- **Rêve d’échappatoire :** avant cette cérémonie, Oscar s’autorise parfois à imaginer qu’il pourrait un jour quitter la capitale et la vie princière. Ce n’est ni un plan ni une décision ; c’est une issue rêvée qu’il perd soudainement lorsqu’il est nommé héritier.
+- **Rêve d’échappatoire :** avant cette cérémonie, Oscar s’autorise parfois à imaginer qu’il pourrait un jour quitter la capitale et la vie princière pour élever des animaux, loin de tout, sans avoir à parler à grand monde. Ce n’est ni un plan ni une décision ; c’est une issue rêvée qu’il perd soudainement lorsqu’il est nommé héritier. Il n’en a jamais parlé à Lorian, qui rêve lui aussi d’une vie à lui, hors du regard de la cour. Aucun des deux ne sait ce que l’autre espère.
 - **Absence de visite :** la récupération de Lorian depuis plusieurs jours empêche Oscar de le voir. Ne pas inventer une interdiction explicite ou un responsable de cette restriction sans décision.
 - **Objectif immédiat d’Oscar :** entendre la version de Draven et comprendre pourquoi sa mission a dégénéré, sans remettre en cause la confiance qu’il lui accorde.
 - **Obstacle ou conflit :** Oscar ne dispose pas de témoignage direct ; Draven est son compagnon de longue date et maîtrise la présentation des faits.
@@ -49,7 +51,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 
 #### Étapes d’action
 
-1. Oscar marche vers la cérémonie. Les jours de couvre-feu et d’interrogatoires ont marqué la capitale ; les traces concrètes à montrer restent à choisir. Il croise le regard d’une jeune Xelari du palais et trouve son comportement étrange, sans pouvoir expliquer cette impression.
+1. Oscar marche vers la cérémonie. Les jours de couvre-feu et d’interrogatoires ont marqué la capitale ; les traces concrètes à montrer restent à choisir. Il croise le regard d’une jeune Xelari du palais et trouve son comportement étrange, sans pouvoir expliquer cette impression. Avant d’entrer, il s’arrête devant les chevaux du convoi funèbre, qui attendent depuis l’aube, et fait apporter de l’eau. Personne ne le lui a demandé.
 2. Il repense au choc de Lorian, puis à leur rendez-vous manqué et aux paroles qu’il n’a pas su prononcer. Draven le rejoint et aborde le premier l’incident pour se justifier.
 3. Oscar lui demande sa version. Draven raconte que Thenros s’est montré violent et qu’il a agi en légitime défense.
 4. Draven invoque sa légère blessure et leur amitié, rappelant à Oscar qu’il peut toujours compter sur lui ; ses indications sur l’enfermement de Thenros restent vagues.
@@ -81,7 +83,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 #### Étapes d’action
 
 1. Oscar entre dans la salle et s’assied dans un fauteuil à côté d’Orethis. Draven rejoint les gardes royaux au loin ; Mylenne reste auprès de sa famille. Le corps d’Aldren est visible devant l’assemblée.
-2. La Voix de la Voie conduit les rites du Guerrier Sauveur et les hommages avant le roi ; le corps a été lavé et préparé rituellement. Le signe propre au rang de conseiller reste indéfini.
+2. La Voix de la Voie conduit les rites du Guerrier Sauveur et les hommages avant le roi ; le corps a été lavé et préparé rituellement. Le signe propre au rang de conseiller reste indéfini. Oscar constate que le Talisman dont Aldren avait la garde n’est pas auprès du corps ; Orethis lui apprend à voix basse que le guet ne l’a retrouvé ni sur lui ni dans sa maison, et que le roi veut taire cette disparition.
 3. Oscar remarque la Voix de la Voie, Nutson brièvement présenté comme nouvel argentier, le Premier Sceau froid et antipathique, ainsi que Korenne, actuelle Maître d’armes du Conseil. Ne pas détailler ici leurs intrigues.
 4. Oscar observe les marques de chagrin de la noblesse et croit distinguer les personnes sincères de celles qui jouent un rôle ; habitué depuis l’enfance à ces masques, il ne juge pas toute l’assemblée hypocrite.
 5. Il se remémore des moments heureux auprès d’Aldren et de Mylenne, sans éprouver le chagrin attendu. Mylenne lui paraît froide et semble lui en vouloir ; il attribue sa distance au deuil et, par lâcheté, l’ignore à son tour plutôt que tenter un signe ou chercher son regard. Le souvenir précis reste à choisir.
@@ -116,7 +118,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 1. Le roi prend la parole devant l’assemblée, évoque leur passé avec Aldren ; des larmes se dessinent sous ses yeux et Oscar le perçoit comme sincèrement attristé. Il mentionne brièvement Lorian et présente ses excuses à la famille d’Aldren pour son absence et l’incident de l’atelier.
 2. Le roi ne fait qu’évoquer brièvement les désaccords d’Aldren, afin de ne pas ternir aux yeux du peuple l’image du conseiller.
 3. Oscar comprend que son père s’entourait d’hommes qui le challengent ; Aldren apportait de la nouveauté et cherchait à faire progresser le royaume coûte que coûte, notamment par les finances.
-4. Le roi promet que le meurtre d’Aldren ne restera pas impuni.
+4. Le roi promet que le meurtre d’Aldren ne restera pas impuni. Par crainte que l’assassin s’en prenne à ses proches, il annonce que sa veuve et Mylenne seront logées au palais, sous sa protection.
 5. Le roi confie publiquement l’enquête à Oscar, qui ne s’y attendait pas. Il pourra demander des moyens, dont le roi décidera ; cette charge est à la fois un signe de confiance et une épreuve de coordination.
 6. Le roi annonce qu’Oscar succédera à Lorian, sans détailler les raisons devant la cour. Oscar pense à son frère et comprend qu’il perd le rêve de quitter un jour la capitale.
 7. Les réactions à la nomination sont contrastées : des regards se croisent, quelques murmures s’élèvent et certains conseillers restent silencieux. Orethis ne conteste pas le roi ; son regard passe brièvement vers la place vide de Lorian. Oscar ne sait pas ce que pense sa mère.
@@ -139,7 +141,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 - **Évolution émotionnelle :** la pression physique augmente à mesure qu’il comprend que la charge est réelle : souffle court, gorge serrée, doigts froids. La réaction de l’épée ne le délivre pas de ce malaise et ne lui arrache ni joie claire ni sourire ; il pense à Lorian et à l’échappatoire qu’il vient de perdre.
 - **Élément à décrire :** coffret sombre, poids de la lame, unique éclair bleu azur et passage des réactions individuelles à l’acclamation collective. Draven sourit avec une pointe de jalousie ; Orethis garde son visage impassible sous le voile noir, sans que le récit explique ce qu’elle pense.
 - **Conséquence qui lance la scène suivante :** aucune scène ne suit ; la cour s’est unie dans l’acclamation, mais Oscar n’éprouve aucun soulagement.
-- **Dernière image de la scène :** Oscar tient l’épée levée tandis que la salle l’acclame d’une seule voix. Il revoit les barreaux de la capitale qu’il rêvait de franchir ; désormais, ce sont aussi les attentes du royaume qui l’enferment.
+- **Dernière image de la scène :** Oscar tient l’épée levée tandis que la salle l’acclame d’une seule voix. Il pense aux bêtes qu’il n’élèvera pas et revoit les barreaux de la capitale qu’il rêvait de franchir ; désormais, ce sont aussi les attentes du royaume qui l’enferment.
 
 #### Étapes d’action
 
@@ -164,7 +166,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 | Orethis | Mère et reine ; ne conteste pas la décision du roi. Son regard passe brièvement vers la place vide de Lorian, puis elle garde les apparences. Le geste reste ambigu et n’est pas expliqué. |
 | Mylenne | Fille d’Aldren, auprès de sa famille ; paraît froide et semble en vouloir à Oscar. Il attribue cette distance au deuil et l’ignore à son tour, sans soupçonner la substitution. |
 | Aldren | Absent, mais au centre des rites, de l’éloge et des divergences politiques. |
-| La Voix de la Voie | Conduit les rites et les hommages avant le roi, selon les usages du Guerrier Sauveur. |
+| La Voix de la Voie | Père de Draven, chef de la religion du Guerrier Sauveur et membre du Conseil. Il conduit les rites et les hommages avant le roi. C’est le même homme que le « chef religieux » des chapitres 10 à 14. |
 | Nutson | Brièvement présenté comme nouvel argentier ; son développement est réservé à la suite. |
 | Le Premier Sceau | Second personnage de l’État ; première impression froide, antipathique et cynique, sans confirmation de sa moralité réelle. |
 | Korenne | Présente en tant qu’actuelle Maître d’armes du Conseil ; ne pas inventer d’intervention précise. |
@@ -184,7 +186,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 - Épée de l’Orage : coffret sombre et transfert comme sceau de la nouvelle charge ; au moment où Oscar la lève, un unique éclair bleu azur d’une intensité rare parcourt la lame. Ne pas ajouter de pulsation, de voix, de contact d’âme ou d’autre réaction surnaturelle.
 - Amulette : elle reste portée mais n’est ni touchée ni activée pendant la cérémonie. Ne pas en faire un signe surnaturel concurrent ni expliquer son mécanisme ou la malédiction.
 - Orethis : voile noir couvrant partiellement son visage ; posture impassible pendant l’investiture.
-- Atmosphère : la pluie, les tissus sombres et l’encens peuvent reprendre les éléments du chapitre 1 si cela sert le deuil, mais éviter de répéter toutes ses descriptions.
+- Atmosphère : la pluie, les tissus sombres et l’encens peuvent reprendre les éléments du chapitre 1 si cela sert le deuil, mais éviter de répéter toutes ses descriptions. La cérémonie est une **Mémoire du Sang** : le rite des héros et des porteurs d’Artefacts, où l’arme est montrée à tous puis transmise. L’encens est si épais qu’il pique les yeux. Oscar croit sentir dessous une pointe de métal, puis la perd.
 
 ### Dialogues importants
 
@@ -205,6 +207,12 @@ Ne pas écrire les discours en entier à cette étape. Le contenu déjà formul�
 - **Cérémonie continue :** même lieu, mêmes personnes ; l’investiture surprise vise à relever le moral du peuple. Oscar apprend qu’il est choisi à la place de Lorian, l’aîné et héritier naturel. Il savait qu’il pourrait un jour recevoir des responsabilités royales, mais ne s’attendait pas à ce que son père écarte son frère.
 - **Déplacement de contenu :** l’ancien chapitre 1 contient déjà l’arrivée à la cérémonie, le discours du roi, la nomination d’Oscar et la présentation de l’Épée de l’Orage. Ces éléments sont à déplacer et à réorganiser dans ce chapitre 4, pas à répéter dans les deux chapitres.
 - **Meurtre d’Aldren :** l’enquête commence officiellement avec Oscar, mais son meurtre reste irrésolu. Les hypothèses évoquées ne sont pas des conclusions.
+- **Talisman disparu :** sa disparition est signalée à Oscar dès les funérailles, en une réplique d’Orethis. Seuls la famille royale, le guet et quelques conseillers la connaissent ; le roi ne l’évoque pas dans son discours. Le vol devient un mobile possible, sans exclure un meurtre politique. Oscar ne sait pas que l’objet est corrompu.
+- **Mylenne — ordre des morts, auteur seulement :** le change-peau tue Aldren à la tombée de la nuit, puis Mylenne plus tard dans la même nuit, et prend sa place avant le matin. Son pouvoir absorbe le corps de sa victime : il n’existe aucun cadavre de Mylenne à découvrir, et la fausse Mylenne occupe en quelque sorte son vrai corps. Aucun examen physique ne peut donc la trahir, pas même le regard de sa mère. Seuls ses souvenirs incomplets et ses erreurs le peuvent.
+- **Commanditaire, auteur seulement :** Valorent a ordonné la mort d’Aldren, qui émettait des doutes et devenait un danger pour lui. La change-peau est l’une de ses meilleures assassins. Ne donner aucun indice appuyé. Aldren soupçonnait un membre du Conseil sans avoir encore donné de nom ; il s’agissait de Valorent. En vérifiant les comptes du Trésor, il avait remarqué des frais de voyage vers des villages du Nord, réglés pour un même conseiller. Les villages se vidaient ensuite. Aldren voyait la coïncidence, pas encore l’explication.
+- **Talisman corrompu exprès, auteur seulement :** la change-peau portait de la corruption en elle. Sur ordre de Valorent, elle l’a transmise au Talisman et l’a laissé sur le corps pour que le guet le rapporte au palais : c’est le début de ses machinations. Rendel a contrarié ce plan en volant l’objet.
+- **Pourquoi Mylenne et non Aldren, auteur seulement :** se faire passer pour un trésorier, savant et conseiller du roi, demandait des connaissances impossibles à imiter. Une fille en deuil trompe plus facilement : on excuse ses silences et ses oublis.
+- **Mylenne au palais :** le roi héberge Mylenne et sa mère depuis les funérailles pour les protéger. En croyant éloigner la famille du danger, il installe la meurtrière au palais ; cela rend possible le meurtre du témoin au chapitre 16.
 - **Mylenne :** elle est déjà remplacée par le change-peau ; préserver la révélation tardive. Oscar peut noter une attitude inhabituelle, mais ne doit pas identifier l’imposture.
 - **Draven :** il ment sur l’agression de Thenros en invoquant la légitime défense. Oscar n’a pas vu la scène et ne comprend pas encore la vérité ; ne pas glisser dans le point de vue d’un autre personnage.
 - **Jeune Xelari du palais :** Oscar croise son regard avant la cérémonie et trouve déjà son comportement étrange, sans savoir pourquoi. C’est la même Xelari qu’il suivra à distance au chapitre 7 et qu’il reconnaîtra alors comme Naelys ; ne pas expliquer sa présence ni ses intentions dans ce chapitre.

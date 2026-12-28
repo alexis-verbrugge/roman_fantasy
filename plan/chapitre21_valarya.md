@@ -1,5 +1,7 @@
 # Chapitre 21 — Valarya
 
+**Date :** Jour 16. Valarya se croit au Jour 14 : elle pense être rentrée la veille. **Auteur seulement :** Theron a raison, deux jours lui ont été effacés. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
 - **Intrigue :** reprendre l’espoir laissé par le [chapitre 18](chapitre18_valarya.md) et le mettre à l’épreuve. Valarya demande audience au Père pour Thenros et Liandro ; une rencontre avec Paul, suivie de deux démentis, l’oblige à chercher une trace qu’elle puisse vérifier sans dépendre d’une nouvelle audience.
@@ -7,7 +9,7 @@
 - **Conséquence :** l’audience de fond est prévue pour le lendemain. Dans l’intervalle, Valarya garde sur elle un relevé de ce qu’elle a vu et se fixe une condition pour quitter le Refuge. Elle n’a ni preuve d’un effacement ni réponse pour Thenros ou Liandro.
 - **Question laissée au lecteur :** pourquoi la rencontre avec Paul laisse-t-elle autant de détails à Valarya, mais aucune trace qu’un autre habitant accepte de confirmer ?
 
-**Cadre :** focalisation interne stricte sur Valarya. De la première partie de journée telle qu’elle la perçoit jusqu’à la nuit, à Melval : puits, Tour, fontaine du marché, maison d’Elara, échoppe de Marius, quartiers de Valarya. Elle situe son retour et sa rencontre avec Liandro **la veille au soir**, conformément au chapitre 18. Theron place son retour **trois jours plus tôt** : c’est sa version, pas un repère narratif objectif. Ne pas dater les deux versions par un jour chiffré commun.
+**Cadre :** focalisation interne stricte sur Valarya. De la première partie de journée telle qu’elle la perçoit jusqu’à la nuit, à Melval : puits, Tour, fontaine du marché, maison d’Elara, échoppe de Marius, quartiers de Valarya. Elle situe son retour et sa rencontre avec Liandro **la veille au soir**, conformément au chapitre 18. Theron place son retour **trois jours plus tôt** : c’est la vraie durée (**auteur seulement**) : on a effacé deux jours à Valarya. Dans le texte, sa parole reste un simple démenti, sans confirmation. Ne donner aucun jour chiffré dans le texte.
 
 ## 2. Colonne vertébrale
 
@@ -70,7 +72,7 @@
 1. Les gardes s’écartent à l’arrivée de Valarya. Merine rappelle le temps passé à attendre et conteste à voix haute qu’une chasseresse obtienne toujours la priorité.
 2. Valarya s’arrête sur l’escalier et oppose sa fonction à Merine. Déplacer le conflit sur l’accès et la valeur accordée à chaque Élue, plutôt que développer une série d’insultes personnelles.
 3. Le Père confirme publiquement la place particulière de Valarya et la fait entrer. Elle constate le recul de Merine et goûte un instant ce soutien.
-4. Au seuil, Valarya commence par Thenros. Le Père interrompt le rapport, lui propose de s’asseoir ou de boire et remet l’entretien au lendemain. Elle n’a pas le temps de formuler sa demande concernant Liandro.
+4. Au seuil, Valarya commence par Thenros. Le Père interrompt le rapport, lui propose de s’asseoir ou de boire et remet l’entretien au lendemain. Elle n’a pas le temps de formuler sa demande concernant Liandro. Elle ne peut donc pas non plus lui dire que son mal ressemble aux traces de Volem.
 5. Valarya reconnaît qu’elle se sent désorientée. Le Père lui propose du repos et confirme l’heure ; il ne valide ni ne réfute sa perception de Melval. Elle ne lui parle pas de Paul.
 6. Elle quitte la Tour et regagne ses quartiers. Après une ellipse, la lumière des lanternes signale le passage à la nuit et son choix de tenir le rendez-vous possible.
 
@@ -140,7 +142,7 @@
 - **Objectif immédiat :** conserver ce qu’elle se rappelle avant de dormir et se donner une marche à suivre si, le lendemain, elle ne reconnaît pas sa propre note.
 - **Obstacle ou conflit :** elle voudrait se rassurer en écrivant que Paul existe et que les autres mentent ; ce serait aller au-delà de ce qu’elle peut affirmer. Cacher la note ne garantit pas de la retrouver si son souvenir change.
 - **Action principale :** elle ferme la porte, écrit sur un parchemin de rapport et distingue observations, paroles rapportées et hypothèses. Elle glisse le pli dans la doublure de sa botte, en laissant un bord qu’elle sentira en l’enfilant. Le premier geste du matin lui redonnera la trace sans exiger qu’elle se souvienne de la cachette.
-- **Choix effectué :** si la note ne lui rappelle pas l’avoir écrite, elle quittera le Refuge ; si elle se souvient, elle décidera de la suite à partir de ce qu’elle peut vérifier et de l’entretien promis. Elle ne met personne en cause dans le pli.
+- **Choix effectué :** si la note ne lui rappelle pas l’avoir écrite, elle quittera le Refuge ; si elle se souvient, elle décidera de la suite à partir de ce qu’elle peut vérifier et de l’entretien promis. Elle ne met personne en cause dans le pli. Une crainte apparaît pourtant : si deux proches répètent les mêmes mots, quelqu’un les manipule peut-être de l’intérieur, et le Refuge est en danger. Elle ne soupçonne pas le Père ; elle veut au contraire le prévenir.
 - **Information révélée, cachée ou mal interprétée :** elle a rencontré quelqu’un qui s’est nommé Paul, entendu qu’il voulait lui parler d’une chose importante et compris une invitation à la fontaine ; plus tard **le même jour**, Theron et Elara ont contredit sa présence. Elle ne peut pas écrire que tous les habitants l’ont oublié, que Paul lui a explicitement dit que quelque chose n’allait pas, ni que les démentis ont eu lieu le lendemain.
 - **Évolution émotionnelle :** affolement, tentation de tirer une conclusion certaine, puis effort pour limiter ce qu’elle note et garder une décision à sa portée.
 - **Élément à décrire :** la chaise contre la porte, des formulations corrigées sur la page, le relief discret du pli dans la botte.
@@ -187,9 +189,9 @@
 
 ## 10. Cohérence et questions
 
-- **CRITIQUE — chronologie et point de vue :** le chapitre 18 situe le retour et le marché en fin de soirée. Ici, Valarya les place la veille ; Theron donne trois jours selon une information rapportée. Tous les démentis se produisent le soir de la rencontre avec Paul. Ne pas faire de « trois jours » une date vraie dans les titres ou la narration. Le passage du jour perçu à la même nuit doit rester lisible.
+- **CRITIQUE — chronologie et point de vue :** le chapitre 18 situe le retour et le marché en fin de soirée. Ici, Valarya les place la veille ; Theron donne trois jours selon une information rapportée. Tous les démentis se produisent le soir de la rencontre avec Paul. **Auteur seulement :** Theron a raison. Elle est rentrée au Jour 13, on est au Jour 16. Ne pas le confirmer dans les titres ou la narration. Le passage du jour perçu à la même nuit doit rester lisible.
 - **CRITIQUE — sortie du Refuge et raccord au chapitre 22 :** le plan général attend une fuite et un rapprochement avec l’enquête d’Oscar ; le passage fourni s’arrête sur la note cachée. Cette fiche privilégie cette chute. Le fragment a déjà été consommé ; ni seconde activation ni retour à la capitale hors champ sans repère de trajet ou de temps.
-- **IMPORTANT — ce qui reste ouvert :** aucune confirmation du statut de Paul, d’une mémoire réécrite, d’un changement matériel des rues ou d’une implication du Père. Ne pas relier par analogie le comportement de Paul, l’état de Liandro et les manifestations de corruption. Rien ne permet de promettre une guérison de Liandro.
+- **IMPORTANT — ce qui reste ouvert :** aucune confirmation du statut de Paul, d’une mémoire réécrite, d’un changement matériel des rues ou d’une implication du Père. Valarya envisage un manipulateur à l’intérieur du Refuge, sans jamais penser au Père ; seul le lecteur peut le faire. Ne pas relier le comportement de Paul aux manifestations de corruption. La ressemblance entre le mal de Liandro et les traces de Volem est une observation de Valarya, pas un fait établi. Rien ne permet de promettre une guérison de Liandro.
 - **IMPORTANT — état physique et passé :** garder la fatigue et la blessure de la fuite, mais ne pas répéter l’effondrement du chapitre 18 à chaque changement de scène. Le souvenir d’arbalète est attribué ici à Liandro, conformément au passage proposé ; le rattacher à un geste d’apprentissage, non à l’affirmation que l’arme est sur Valarya. Vérifier que l’origine de ce souvenir concorde avec le manuscrit.
 - **OPTIONNEL — motifs :** garder une seule répétition verbale forte, et au plus un rapprochement corporel incertain. Éviter la même pause, le même sourire et le même tic chez chaque habitant.
 

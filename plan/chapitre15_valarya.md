@@ -1,5 +1,7 @@
 # Chapitre 15 — Valarya
 
+**Date :** Jour 13, soirée. Suite immédiate du chapitre 14. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
 - **Rôle dans l’intrigue :** réunir pour la première fois Valarya, Lorian et Oscar. La recherche de Thenros oblige Lorian à raconter ce qu’il a découvert à l’atelier ; son récit oblige Oscar à réexaminer la version de Draven au moment même où il croit tenir une piste sur Aldren.
@@ -90,9 +92,9 @@
 
 1. Valarya suit le passage indiqué par Lorian. Des voix ou des pas lui font comprendre qu’elle n’atteindra pas la sortie normale sans être rejointe.
 2. Elle brise une fenêtre donnant sur un toit plus bas et s’y laisse tomber. Elle se blesse légèrement. Le fracas donne aux gardes une direction, pas la connaissance du rendez-vous.
-3. Elle atteint avant eux le local où elle et Tomas devaient se retrouver cette nuit. Il remarque sa blessure, demande si elle a réussi, puis serre le paquet contre lui. Il doit reprendre son souffle avant de réclamer l’antidote ; la main tremble comme au chapitre 6.
+3. Elle atteint avant eux le local où elle et Tomas devaient se retrouver cette nuit. Il remarque sa blessure, demande si elle a réussi, puis serre le paquet contre lui. Il doit reprendre son souffle avant de réclamer l’antidote ; la main tremble comme au chapitre 6. Il a compté les jours : « Tu avais dit lent. Ça fait des jours. »
 4. Valarya lui ordonne de se taire au lieu de lui répondre. Il lui rappelle sa promesse et se précipite lorsqu’il pense qu’elle va partir sans l’honorer. Elle le plaque brièvement au sol ; c’est la confrontation avec Tomas qui lui fait perdre son avance.
-5. Elle fouille le paquet. Le fragment s’y trouve toujours, mais la précipitation l’empêche de le trouver du premier coup. Le petit objet que Tomas a dérobé reste distinct.
+5. Elle fouille le paquet. Le fragment s’y trouve toujours, mais la précipitation l’empêche de le trouver du premier coup. Le petit objet que Tomas a dérobé reste distinct. L’objet contaminé de Volem y est encore, enveloppé dans son tissu ; elle l’emporte avec le reste.
 6. Les gardes arrivent à portée de vue. Valarya trouve le fragment et lance son activation. Tomas exige encore l’antidote ; elle lui révèle qu’il n’y a jamais eu de poison.
 7. Les gardes interpellent Tomas. Valarya le voit se tourner vers eux et commencer à répondre, mais le fragment l’emporte avant qu’elle puisse entendre ce qu’il leur dit. Pas de langue tirée : la révélation et le fait de lui laisser répondre de leur marché suffisent.
 

@@ -1,5 +1,7 @@
 # Chapitre 11 — Lorian
 
+**Date :** Jour 9, fin d’après-midi. Suite immédiate du Conseil. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
 - **Rôle dans l’intrigue :** reprendre sans répétition le Conseil du chapitre 10, cette fois à travers la perception de Lorian. Le chapitre met en collision les disparitions des Xelaris, la fragilité politique de Lorian et les alliances matrimoniales, sans révéler où Thenros a été transféré.
@@ -21,7 +23,7 @@
 ## 3. Scène 1 développée — Reprendre le Conseil
 
 - **Fonction :** reprendre exactement au regard échangé entre Lorian et Oscar à la fin du chapitre 10, sans rejouer le vote sur le Talisman, l’entrée de Lorian ni le rapport d’Oscar ; installer l’inquiétude de Lorian et le déplacement de pouvoir causé par le départ de son frère.
-- **Lieu et moment :** salle du Conseil, Jour 8, dans la continuité immédiate du chapitre 10. Le Conseil est toujours en séance après le vote qui maintient le Talisman sous confinement.
+- **Lieu et moment :** salle du Conseil, Jour 9, dans la continuité immédiate du chapitre 10. Le Conseil est toujours en séance après le vote qui maintient le Talisman sous confinement.
 - **Point de vue :** Lorian, focalisation interne stricte.
 - **Personnages présents :** Lorian, le roi, les conseillers encore présents ; Oscar prend congé immédiatement après le regard échangé. Ism Veyr et le conseiller religieux sont présents. Ne pas faire revenir Valorent dans la scène s’il n’a pas de raison d’y rester.
 - **Utilité de chaque personnage :** Lorian essaie de lire la réaction d’Oscar et de comprendre la convocation ; Oscar marque la tension fraternelle par son regard et son départ ; le roi a convoqué directement son fils et préside la séance ; le bras droit conduit les débats, assure les transitions entre les sujets et donne à Lorian l’occasion d’exposer ses préoccupations ; les conseillers représentent une cour dont Lorian ne sait pas encore qui lui est favorable.
@@ -48,7 +50,7 @@
 ## 4. Scène 2 développée — Les disparitions et l’offre d’Ism Veyr
 
 - **Fonction :** montrer que le Conseil esquive les disparitions, faire apparaître l’offre d’Ism Veyr comme une première ouverture, et confronter Lorian à la volonté du Conseil de l’éloigner des Xelaris.
-- **Lieu et moment :** salle du Conseil, même séance du Jour 8.
+- **Lieu et moment :** salle du Conseil, même séance du Jour 9.
 - **Point de vue :** Lorian.
 - **Personnages présents :** Lorian, Ism Veyr, le roi, le conseiller religieux et les autres conseillers dont la réaction est utile.
 - **Utilité de chaque personnage :** Lorian essaie de faire entendre le sort des Xelaris disparus et de Thenros ; le Conseil minimise ou esquive le sujet, présenté comme rumeur ou comme concernant des Xelaris jugés inutiles ; le conseiller religieux intervient avant Ism pour condamner l’amitié de Lorian avec les Xelaris et lui reprocher de nommer Thenros ; Ism répond ensuite par une proposition pratique de surveillance ; le roi décide de la suite politique.
@@ -90,7 +92,7 @@
 - **Choix effectué :** Lorian ne révèle pas sa relation avec Naelys et garde une façade maîtrisée pendant le vote. Il ne voit aucune échappatoire ni possibilité réelle de s’opposer au Conseil ; son épuisement, la peur des conséquences et le désir de protéger Naelys le poussent à subir l’obligation. Le mariage est une alliance politique, non une sanction ; l’interdiction des contacts avec les Xelaris constitue la sanction.
 - **Information révélée, cachée ou mal interprétée :** Lorian sait depuis le chapitre 5 qu’Oscar est héritier ; la nouveauté porte sur le vote antérieur et sur la manière unilatérale dont le roi a annoncé sa décision après la cérémonie d’Aldren. La cour condamne les rapports visibles de Lorian avec les Xelaris, mais ne connaît pas son lien avec Naelys. Le mariage est une alliance dynastique et militaire, non une sanction ; l’interdiction de fréquenter les Xelaris est la sanction. Le mariage n’est pas célébré dans cette scène : le Conseil vote sur l’alliance.
 - **Évolution émotionnelle :** l’espoir suscité par Ism se heurte à l’humiliation, à la colère et à l’impuissance. Lorian est convaincu qu’Oscar ne fera rien pour améliorer la condition des Xelaris. Il craint pour Naelys, redoute les conséquences d’un refus et se sent trop épuisé pour lutter efficacement ; il ressent aussi de la culpabilité envers Thenros et de la jalousie liée à la succession. Ce mélange déclenche sa toux, qu’il tente de contenir.
-- **Élément à décrire :** rapports de force dans la salle, positions d’Orethis et de Lady Margath, vulnérabilité physique de Lorian, toux et mécontentement contenu. Margaux est absente.
+- **Élément à décrire :** rapports de force dans la salle, positions d’Orethis et de Lady Margath, vulnérabilité physique de Lorian, toux et mécontentement contenu. Margaux est absente. Les Xelaris de Lady Margath se tiennent contre le mur. Lorian, en peintre, voit que leur peau et la pierre du palais ont le même gris et les mêmes veines sombres. Cette pierre, qu’on appelle « l’os du monde », vient des carrières des Margath. Il voudrait ne pas l’avoir remarqué.
 - **Conséquence qui lance la scène suivante :** le vote oblige Lorian à épouser Margaux et renforce l’alliance politique et militaire entre les Margath et la Couronne. L’audience se clôt sur cette obligation.
 - **Dernière image de la scène :** le Conseil est terminé ; le dernier beat du chapitre vient ensuite, lorsque Lorian croise le regard d’une Xelari inconnue à la peau qu’il ne reconnaît pas, en présence de Naelys. Ce regard le trouble et lui laisse des questions.
 
@@ -116,7 +118,7 @@
 
 ## 6. Valarya — un aperçu, pas une présentation
 
-- **Statut :** Valarya a été admise au Jour 7. Elle apparaît brièvement auprès de Naelys au Jour 8, sans être nommée dans le point de vue de Lorian.
+- **Statut :** Valarya a été admise au soir du Jour 8. Elle apparaît brièvement auprès de Naelys au Jour 9, sans être nommée dans le point de vue de Lorian.
 - La rencontre est déplacée au chapitre 14 ; son déroulement et ses conséquences seront développés dans les prochains chapitres, sans anticiper la révélation concernant Thenros ni répéter les étapes ultérieures.
 - Le premier aperçu de Valarya clôt le chapitre 11. Il ne s’agit pas d’une présentation : aucune parole ni identification de sa part avant le chapitre 14.
 
@@ -160,7 +162,7 @@ Ne pas rédiger les dialogues intégralement.
 
 ### CRITIQUE
 
-- **Chronologie de la journée :** le chapitre 11 commence immédiatement au regard croisé entre Lorian et Oscar à la fin du chapitre 10, au Jour 8. Lorian s’est réveillé au Jour 5 après plusieurs jours d’inconscience ; l’évolution précise de son état entre les deux dates sera fixée ultérieurement.
+- **Chronologie de la journée :** le chapitre 11 commence immédiatement au regard croisé entre Lorian et Oscar à la fin du chapitre 10, au Jour 9. Lorian s’est réveillé au Jour 5 après plusieurs jours d’inconscience ; l’évolution précise de son état entre les deux dates sera fixée ultérieurement.
 - **Fin sur Valarya :** le chapitre 12 montre le premier jour de son affectation et ne reprend que l’instant du regard. Il apporte ce que Lorian ignore : elle l’a reconnu et prend sa réserve envers Naelys pour du mépris. La confrontation reste au chapitre 14.
 - **Continuité avec le brouillon rédigé :** le brouillon actuel commence par le réveil de Lorian et l’arrivée d’un convoi Margath ; cette ouverture ne correspond pas au raccord direct avec le chapitre 10. Le chapitre 11 repart au regard croisé avec Oscar. Lady Margath rejoint seulement le Conseil au moment du débat matrimonial, escortée de Xelaris zombifiés ; ne pas conserver l’arrivée du convoi entier à l’ouverture.
 - **Décision successorale :** Lorian sait depuis le chapitre 5 qu’Oscar a été nommé héritier. Le vote du Conseil a eu lieu avant le début de l’histoire ; le roi a annoncé seul sa décision après la cérémonie d’Aldren, sans concertation. Rappeler ce contexte sans refaire la révélation déjà vécue par Lorian.
@@ -171,8 +173,8 @@ Ne pas rédiger les dialogues intégralement.
 
 - **Talisman et Conseil précédent :** le vote de Valorent a déjà maintenu le Talisman sous confinement au chapitre 10. Ne pas rouvrir ce vote ni refaire le rapport d’Oscar ; Lorian n’a pas assisté à la scène chez Rendel.
 - **Secret de Naelys :** Naelys est l’amante secrète de Lorian ; seul Oscar connaît leur relation. Le conseiller religieux et Ism ne la connaissent pas. Lorian peut craindre qu’Oscar l’ait dénoncée, mais cette peur demeure subjective. Le rituel qui soulage Lorian est accompli par Orethis, la reine, et n’a aucun lien avec Naelys.
-- **Ism Veyr :** il propose de surveiller les Xelaris qualifiés de « défectueux » afin de voir si cette piste est exploitable. Il dit aider avec plaisir un membre de la famille royale, sans demander de contrepartie notable. Lorian reste méfiant ; ne pas dévoiler les intentions véritables d’Ism ni la destination réelle des Xelaris. Cette piste conduira Lorian vers les centres de pompage dans les chapitres suivants, mais ceux-ci ne sont pas connus dans le chapitre 11.
-- **Conseiller religieux :** le désigner comme père de Draven sans inventer son nom ou son titre officiel tant que ces éléments ne sont pas établis.
+- **Ism Veyr :** il propose de surveiller les Xelaris qualifiés de « défectueux » afin de voir si cette piste est exploitable. Il dit aider avec plaisir un membre de la famille royale, sans demander de contrepartie notable. Lorian reste méfiant ; ne pas dévoiler les intentions véritables d’Ism ni la destination réelle des Xelaris. Cette piste conduira Lorian vers les centres de pompage dans les chapitres suivants, mais ceux-ci ne sont pas connus dans le chapitre 11. **Auteur seulement :** Ism est un Xelari change-peau qui vit sous une forme humaine. Personne au Conseil ne le sait et Lorian ne remarque rien ([idées pour plus tard](idees_pour_plus_tard.md)).
+- **Conseiller religieux :** père de Draven, il dirige la religion du Guerrier Sauveur sous le titre de Voix de la Voie. Son nom reste à choisir.
 - **Tournoi et calendrier :** le roi s’emporte et veut voir les choses en grand ; le tournoi et les célébrations sont seulement évoqués comme un teasing. Rien n’est fixé à ce stade : ni date, ni calendrier, ni lien arrêté avec le mariage.
 - **Fausses pistes et meurtre :** le roi est confiant parce que l’enquête a progressé grâce à la piste du Syndicat et à la mystérieuse substance. Le meurtre d’Aldren demeure irrésolu ; aucun coupable n’est identifié.
 

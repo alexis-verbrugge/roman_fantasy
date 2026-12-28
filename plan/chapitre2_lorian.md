@@ -1,5 +1,7 @@
 # Structure du chapitre 2 — Lorian
 
+**Date :** Jour 1, matin. Voir la [chronologie](chronologie.md).
+
 ## Étape 1 avant rédaction
 
 ## Fonction du chapitre
@@ -37,7 +39,7 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 - **Objectif de Lorian :** achever une partie du portrait de Thenros et maintenir l’atelier comme un espace libre.
 - **Obstacle :** toux, douleur dans les bronches et fatigue. Lorian ignore encore qu’il est atteint d’une malédiction et pense souffrir d’une maladie chronique.
 - **Action principale :** Lorian peint la fractale de l’eau de Thenros dans une œuvre personnelle, née de son imagination et de sa fascination pour sa beauté possible. Il imagine la lumière et le mouvement que l’eau pourrait prendre si le collier runique n’annulait pas le pouvoir de Thenros. Plutôt que de lui demander un exposé sur les flux, il remarque ses corrections précises du dessin, son attention aux sons derrière la porte et sa façon d’éviter certaines questions. Ces gestes révèlent un savoir et une vigilance que Thenros ne commente pas. La conversation touche brièvement à la perte et à l’attachement : Thenros laisse deviner son deuil sans en raconter les circonstances, puis évoque une femme sans la nommer, au teint singulier et aux cheveux argentés. Il se souvient qu’elle a assommé un homme qu’il jugeait détestable, sans expliquer leur histoire ni le rôle du Père de tous. En réponse, Lorian laisse paraître son ambition ancienne d’utiliser le pouvoir royal pour réformer le traitement des Xelaris et rendre la société plus égalitaire, tout en reconnaissant ne pas avoir encore de plan concret.
-- **Information révélée :** pour Lorian, la fractale exprime un pouvoir, une émotion, une forme de liberté et une relation sensible au monde vivant. Le collier runique annule complètement le pouvoir de Thenros. Le lecteur comprend que Thenros connaît les lieux et les usages du palais mieux qu’il ne le devrait, mais sa mission et ses objectifs ne sont pas formulés. Son deuil et son attachement présent apparaissent par fragments ; la femme qu’il évoque n’est pas nommée, et ni son passé ni le rôle du Père de tous ne sont expliqués.
+- **Information révélée :** pour Lorian, la fractale exprime un pouvoir, une émotion, une forme de liberté et une relation sensible au monde vivant. Le collier runique annule complètement le pouvoir de Thenros. Le lecteur comprend que Thenros connaît les lieux et les usages du palais mieux qu’il ne le devrait, mais sa mission et ses objectifs ne sont pas formulés. Son deuil et son attachement présent apparaissent par fragments ; la femme qu’il évoque n’est pas nommée, et ni son passé ni le rôle du Père de tous ne sont expliqués. **Repère d’auteur :** les Xelaris au service du palais n’ont pas de collier, car leurs dons sont utiles et sans danger. Thenros en porte un parce que son pouvoir sur l’eau est jugé dangereux.
 - **Évolution émotionnelle :** Lorian passe d’une concentration apaisée à une intimité prudente. Les deux hommes évoquent brièvement la personne à laquelle chacun se sent lié. Lorian se montre ensuite plus dur : il crie à l’injustice, expose sa vision de guerrier en montrant ses cicatrices et raconte les histoires liées à ces blessures. L’intimité devient une confiance fragile, interrompue lorsque Thenros sait qu’un individu viendra frapper à la porte quelques secondes plus tard.
 - **Élément à décrire :** huile, toile, eau trouble, taches de couleur, collier noir et lignes bleues de la fractale.
 - **Conséquence :** les cloches interrompent brièvement leur échange puis cessent. Thenros pressent qu’une personne va entrer ; Draven fait alors irruption, seul, et Lorian doit choisir entre le laisser inspecter l’atelier ou s’opposer à lui.
@@ -114,10 +116,10 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 #### Étapes d’action
 
 1. Lorian rejoint seul l’ancienne fontaine de la cour des Ormes ; la douleur dans ses bronches et la fatigue rendent sa marche pénible.
-2. Le souvenir des feuilles qu’ils faisaient flotter et des royaumes qu’ils inventaient se heurte à la fontaine presque sèche, désormais utilisée comme réservoir secondaire.
+2. Le souvenir des feuilles qu’ils faisaient flotter et des royaumes qu’ils inventaient se heurte à la fontaine presque sèche, désormais utilisée comme réservoir secondaire. Oscar peuplait ses royaumes de bêtes, Lorian les siens de gens libres. Lorian s’en souvient comme d’un jeu, sans y voir ce qu’ils désirent encore tous les deux.
 3. Oscar parle d’abord d’Aldren.
 4. Lorian répond avec une légère ironie et des pensées intérieures critiques, laissant paraître sa rancœur.
-5. Oscar hésite, semble vouloir demander pardon de son absence et de ne pas avoir su protéger Lorian, puis ravale ses mots.
+5. Oscar hésite, semble vouloir demander pardon de son absence et de ne pas avoir su protéger Lorian, puis ravale ses mots. Lorian remarque un brin de paille sur sa manche et se dit qu’il s’est encore caché aux écuries. Il ne lui demande pas pourquoi.
 6. Il ne nomme pas les exercices où il n’a pas défendu Lorian et ne formule pas son excuse.
 7. Trop gêné, Oscar préfère partir ; il baisse les yeux vers le sol comme s’il venait de subir une grande défaite.
 8. Lorian le laisse partir, toujours irrité et sans que les deux frères aient parlé de Thenros ou de l’atelier.

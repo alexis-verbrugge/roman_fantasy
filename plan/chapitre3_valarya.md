@@ -1,5 +1,7 @@
 # Structure du chapitre 3 — Valarya
 
+**Date :** du Jour 1 au soir du Jour 3. Commence en même temps que le chapitre 2, loin de la capitale. Voir la [chronologie](chronologie.md).
+
 ## Étape 1 avant rédaction
 
 ## Fonction du chapitre
@@ -54,7 +56,7 @@ La question laissée au lecteur est double : qu’a vidé les villages, et pourq
 1. Valarya atteint le village et remarque l’absence de fumée, d’animaux et de bruits ordinaires. L’odeur métallique lui soulève l’estomac ; elle met cette nausée sur le compte de la fatigue.
 2. Elle se lave le visage au puits ; son reflet se déforme et lui fait croire brièvement à une présence derrière elle. Elle ne comprend pas encore qu’il s’agit d’une hallucination liée à son exposition.
 3. Elle vérifie une maison laissée ouverte : repas interrompu, outil abandonné, vêtements abandonnés mais aucune trace de lutte ni aucun corps.
-4. Elle consulte la carte des Oracles et confirme qu’un fidèle devait vivre dans ce village.
+4. Elle consulte la carte des Oracles et confirme qu’un fidèle devait vivre dans ce village. Il s’appelait Sareth ; c’est ce nom qui lui reviendra plus tard.
 5. Elle relit le dernier rapport de Thenros sur Lorian et la famille royale, puis constate que les liens avec le Refuge sont coupés depuis plusieurs jours.
 6. Le Père la contacte par l’amulette, seul moyen de communication magique disponible une fois par jour, et lui demande de vérifier la situation sans chercher de responsable ni provoquer les humains.
 7. Valarya accepte en apparence, mais range le rapport de Thenros près d’elle et décide de poursuivre vers les communautés suivantes avant de rejoindre la capitale.
@@ -211,6 +213,7 @@ Ne pas révéler dans ce chapitre la mutilation de Thenros, le mensonge de Drave
 
 - **La désobéissance :** l’interdiction explicite du Père est définie ; préserver dans la rédaction le coût concret de sa décision — départ sans escorte, ravitaillement ni soutien opérationnel — tout en gardant l’amulette pour les rapports quotidiens.
 - **La corruption :** montrer ses effets sur l’environnement sans expliquer ses règles ni donner à Valarya une capacité de détection magique complète.
+- **Lien avec l’enquête d’Oscar, auteur seulement :** Valorent s’est rendu à Berg, Neileim et Volem aux frais du Trésor, et chaque village s’est vidé après son passage. C’est ce qu’Aldren avait découvert. Valarya ne trouve ici aucun indice sur un visiteur de la cour. Sa carte et ses notes permettront plus tard de confirmer les dates relevées par Aldren : les deux enquêtes se compléteront.
 - **Le lien avec le Refuge :** rappeler que les Oracles et les fidèles sont réellement importants pour Valarya, afin que son abandon ne ressemble pas à une simple commodité de scénario.
 
 ### OPTIONNEL

@@ -1,5 +1,7 @@
 # Chapitre 23 — Lorian
 
+**Date :** Jour 17, en journée. En même temps que le chapitre 22. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
 - **Intrigue :** donner à Margaux une position explicite sur le mariage. Au [chapitre 17](chapitre17_lorian.md), elle négociait les conditions de son installation sans contester l’union ; ici, elle demande à Lorian s’il la refuse autant qu’elle. Son refus personnel n’annule ni le vote ni les préparatifs.
@@ -7,7 +9,7 @@
 - **Conséquence :** Lorian ne peut plus chercher à défaire le mariage en supposant que Margaux le désire. Elle lui a posé une question dont elle n’a pas reçu la réponse.
 - **Question laissée au lecteur :** Lorian répondra-t-il à Margaux lorsqu’ils pourront parler sans témoins, ou laissera-t-il son silence tenir lieu de réponse ?
 
-**Cadre de travail :** une seule visite, après les retrouvailles avec Naelys du [chapitre 20](chapitre20_lorian.md). Domaine où loge Margaux et jardin intérieur ; date exacte, personne à l’initiative de la visite et position du domaine par rapport à Caelun à fixer. Focalisation interne stricte sur Lorian. Le chapitre ne présuppose aucune nouvelle d’Oscar ni de Valarya.
+**Cadre de travail :** une seule visite, après les retrouvailles avec Naelys du [chapitre 20](chapitre20_lorian.md). Domaine où loge Margaux et jardin intérieur ; Jour 17 ; personne à l’initiative de la visite et position du domaine par rapport à Caelun à fixer. Focalisation interne stricte sur Lorian. Le chapitre ne présuppose aucune nouvelle d’Oscar ni de Valarya.
 
 ## 2. Colonne vertébrale
 
@@ -39,7 +41,7 @@
 
 **Étapes observables**
 
-1. L’escorte mène Lorian au jardin. Il aperçoit une porte de galerie se refermer sans identifier qui que ce soit, puis repère la distance des gardes avant de saluer Margaux.
+1. En quittant le palais avec son escorte, Lorian demande d’un ton léger au garde de la porte à quelle heure arrivent les charrettes de linge. Le garde s’étonne : aucune n’entre jamais, tout se lave sur place. Les sacs de Naelys ne viennent donc pas de la ville. Lorian se retourne vers le palais. Il n’a pas le temps d’aller plus loin : l’escorte avance. Elle le mène ensuite au jardin. Il aperçoit une porte de galerie se refermer sans identifier qui que ce soit, puis repère la distance des gardes avant de saluer Margaux.
 2. Margaux évoque le mouchoir de la présentation. Lorian répond par l’ironie pour minimiser le saignement du nez. Elle ne rit pas et marque qu’elle a compris son besoin de discrétion.
 3. Margaux lui demande s’il peint. Lorian lui demande d’où vient cette question ; elle se reprend et s’excuse. Il l’invite à se redresser et lui laisse reprendre, plutôt que d’insister comme s’il l’interrogeait.
 4. Margaux oppose les teintes du Fort à une couleur précise qui l’a frappée en chemin, puis évoque le temps qu’elle passe enfermée dans sa chambre. Lorian l’écoute sans couper et sans prendre cette confidence pour la preuve qu’elle lui fait entièrement confiance.
@@ -74,9 +76,10 @@
 ## 6. Cohérence et questions
 
 - **CRITIQUE — ce que les gardes entendent :** faire coïncider distances, volume des voix et conséquence. Par défaut, Lorian ignore si la question a été entendue ; ne montrer aucun rapport comme un fait. Si un garde l’entend, décider à qui il répond et ce que cette parole change ensuite.
-- **IMPORTANT — trajet du mouchoir :** au [chapitre 17](chapitre17_lorian.md#L54-L68), Lorian l’accepte après un saignement du nez ; rien n’établit comment il revient à Margaux. Option de raccord : Lorian le lui a laissé au moment de quitter le salon. Si on ne veut pas poser ce retour, Margaux offre un autre mouchoir du même lot. Sa quinte actuelle ne doit pas remplacer rétroactivement le saignement de la présentation.
-- **IMPORTANT — mariage et Naelys :** l’engagement envers Naelys au [chapitre 20](chapitre20_lorian.md#L112-L130) reste en vigueur. Le baise-main et le sourire ne sont ni un revirement amoureux ni un accord avec les Margath. Margaux avait déjà su négocier pour sa suite ; sa nervosité ici dépend du sujet et des témoins, pas d’une incapacité générale à parler.
-- **IMPORTANT — raccord avec Oscar et Valarya :** le [chapitre 22](chapitre22_oscar.md) se termine chez Walder, sans sauvetage montré. Ne pas prêter à Lorian un compte rendu de cet événement ni lui faire réagir à une information qu’il n’a pas reçue. Le jardin suffit au chapitre tel qu’il est proposé.
+- **IMPORTANT — trajet du mouchoir :** au [chapitre 17](chapitre17_lorian.md#L56-L70), Lorian l’accepte après un saignement du nez ; rien n’établit comment il revient à Margaux. Option de raccord : Lorian le lui a laissé au moment de quitter le salon. Si on ne veut pas poser ce retour, Margaux offre un autre mouchoir du même lot. Sa quinte actuelle ne doit pas remplacer rétroactivement le saignement de la présentation.
+- **IMPORTANT — suite du mouchoir, auteur seulement :** Lorian le garde. Naelys le trouvera plus tard chez lui, et ce sera le début de sa jalousie ([idées pour plus tard](idees_pour_plus_tard.md)). Ne rien annoncer ici.
+- **IMPORTANT — mariage et Naelys :** l’engagement envers Naelys au [chapitre 20](chapitre20_lorian.md#L114-L132) reste en vigueur. Le baise-main et le sourire ne sont ni un revirement amoureux ni un accord avec les Margath. Margaux avait déjà su négocier pour sa suite ; sa nervosité ici dépend du sujet et des témoins, pas d’une incapacité générale à parler.
+- **IMPORTANT — raccord avec Oscar et Valarya :** le [chapitre 22](chapitre22_oscar.md) se termine chez un homme du Chétif, sans sauvetage montré. Ne pas prêter à Lorian un compte rendu de cet événement ni lui faire réagir à une information qu’il n’a pas reçue. Le jardin suffit au chapitre tel qu’il est proposé.
 - **OPTIONNEL — porte et souvenir :** la porte peut simplement rendre la surveillance sensible. Si elle annonce un témoin précis, ne pas le confirmer du point de vue de Lorian sans indice observable. Si le souvenir d’enfance détourne l’attention de la question de Margaux, le couper : le choix de se taire et la quinte suffisent à la bascule.
 
 **Décisions bloquantes**

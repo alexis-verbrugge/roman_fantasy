@@ -1,5 +1,7 @@
 # Structure du chapitre 1 — Oscar
 
+**Date :** Jour 0, du soir à la nuit, puis réveil au matin du Jour 1. Voir la [chronologie](chronologie.md).
+
 ## Étape 1 avant rédaction
 
 ## Fonction du chapitre
@@ -14,7 +16,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 
 - **Personnage focal :** Oscar.
 - **Objectif initial :** retarder son retour au palais et éviter l’entretien avec son père et plusieurs conseillers, où doit lui être révélée une décision importante concernant son rôle de prince.
-- **Désir profond :** trouver une vie qui lui appartienne, loin du trône, des intrigues et de la violence.
+- **Désir profond :** vivre loin de la capitale, libre du trône et de ses contraintes, et élever des animaux. Oscar est un solitaire qui parle peu et se fatigue vite des humains ; auprès des bêtes, il se sent bien, parce qu’elles sont bonnes et sans arrière-pensées.
 - **Obstacle :** son détour le confronte à la maltraitance d’un Xelari et aux conséquences de toute prise de position.
 - **Choix :** après avoir d’abord choisi de passer son chemin, Oscar revient lorsque Tomas menace Mylenne ; sa colère contre l’injustice déborde en violence incontrôlée. Il accepte ensuite de rentrer à la cour et demande à Draven d’aller voir Lorian le lendemain.
 - **Coût :** Oscar s’attire l’hostilité de Tomas, un marchand fortuné qui achemine des ressources au palais et possède le Xelari, et prend conscience de la violence qu’il n’a pas su maîtriser. Aldren met le Xelari à l’abri pour le soigner, mais Tomas promet des représailles.
@@ -36,11 +38,12 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 - **Relation Oscar / Draven :** amis depuis l’enfance, issus de deux familles nobles proches. Ils se sont entraînés ensemble et sont tous deux chevaliers de la garde royale. Draven est déjà un jeune capitaine ; Oscar possède également un titre particulier, dont l’intitulé exact reste à préciser.
 - **Objectif d’Oscar :** gagner quelques minutes et éviter l’entretien fixé par son père avec plusieurs conseillers. Son père lui a annoncé qu’une décision importante le concernant y serait abordée ; Oscar préfère ne pas découvrir ce qui l’attend.
 - **Obstacle :** Draven vient le chercher et lui rappelle ce rendez-vous. Sa façon de le taquiner tout en lui parlant avec respect contraste avec la manière dont il considère les Xelaris les plus faibles.
-- **Action :** Oscar reste près des chevaux, observe ses mains et range son équipement avec des gestes volontairement lents. Après les premières gouttes, lui et Draven activent un objet magique qui les protège de la pluie. Oscar prend ensuite un détour au lieu de suivre directement Draven.
+- **Action :** Oscar reste près des chevaux. L’un d’eux vient poser la tête contre lui sans qu’il l’appelle ; ses épaules se relâchent et il lui parle plus volontiers qu’à Draven. Il observe ses mains et range son équipement avec des gestes volontairement lents. Après les premières gouttes, lui et Draven activent un objet magique qui les protège de la pluie. Oscar prend ensuite un détour au lieu de suivre directement Draven.
 - **Malaise politique :** Oscar considère le Conseil comme un nid de vipères. Il sait que son père et plusieurs conseillers veulent lui annoncer quelque chose d’important, mais ignore qu’il s’agit de sa désignation comme héritier. Il évite l’entretien ; il l’apprendra publiquement lors de la cérémonie.
 - **Pendentif :** en un geste bref, il effleure sous sa chemise la pierre jaune montée sur une simple corde. Il sait qu’elle l’aide à canaliser sa colère ; elle reste un appui discret, sans signe magique ni description insistante.
 - **Pensée intérieure :** les responsabilités auprès de son père lui donnent l’impression d’entrer dans une prison dorée. Un souvenir du Sud affleure sans retrouver son émotion ; Oscar revient à ses mains, seul détail concret qu’il peut observer sans expliquer son vide.
 - **Présence d’Oscar :** grand, le visage fermé, peu bavard et non arrogant ; il paraît absent plutôt que sûr de lui.
+- **Rêve à faire entrevoir :** une ferme loin de Caelun, des bêtes à nourrir, personne à qui rendre des comptes. Une ou deux phrases suffisent, pendant qu’il s’occupe du cheval.
 - **Transition :** Oscar quitte finalement les écuries, mais choisit par habitude la rue basse qui longe la maison d’Aldren : il trouve ce quartier calme et reposant, ce dont il a besoin avant de retrouver le palais. Le passage près de la maison d’Aldren est un hasard ; Oscar ne sait pas qu’Aldren et Mylenne se trouvent habituellement dans cette rue.
 
 #### Étapes d’action
@@ -67,9 +70,9 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 - **Objectif d’Oscar :** continuer son détour sans s’impliquer et rentrer avant que la cour ne remarque son retard.
 - **Obstacle :** Tomas est le propriétaire direct du Xelari. En route pour livrer des ressources au palais, il lui fait tirer dans la boue une charge trop lourde et le maltraite lorsqu’il ralentit. Il n’y a pas de foule organisée : Oscar, Draven, Aldren, Mylenne, Tomas et le Xelari sont directement impliqués, avec quelques passants éloignés.
 - **Déclencheur :** Tomas s’emporte contre Mylenne et lève la main sur elle après avoir maltraité le Xelari.
-- **Flash déclenché par la maltraitance :** la scène rappelle à Oscar un souvenir enfoui, mais le lecteur n’en reçoit qu’une image brève et sans contexte — un bras qui s’abat, une silhouette au sol, la boue sombre. Aucun nom, lieu ni explication ne précise ce souvenir. Oscar se met en colère contre l’injustice et sent que le Xelari risque d’être battu à mort, mais son sort personnel lui importe peu et il poursuit d’abord son chemin.
+- **Flash déclenché par la maltraitance :** la scène rappelle à Oscar un souvenir enfoui, mais le lecteur n’en reçoit qu’une image brève et sans contexte — un bras qui s’abat, une silhouette au sol, la boue sombre. Aucun nom, lieu ni explication ne précise ce souvenir. Oscar se met en colère contre l’injustice et sent que le Xelari risque d’être battu à mort, mais son sort personnel lui importe peu et il poursuit d’abord son chemin. Contradiction à laisser visible : il aurait arrêté Tomas pour un cheval battu, mais il passe devant un Xelari. Il s’en aperçoit à peine ; le lecteur, si.
 - **Choix :** quand Tomas lève la main contre Mylenne, Oscar revient malgré le risque d’être reconnu comme prince et d’attirer des conséquences politiques. Il réagit au nom de son vœu de chevalier et à une colère déjà allumée par la scène ; il ne revient pas pour sauver directement le Xelari.
-- **Action d’Oscar :** sa main se referme sur le bras de Tomas avant qu’il ait pleinement identifié ce qui le pousse à intervenir. Il arrête la menace immédiate contre Mylenne, puis la colère afflue dans son sang : un bouillonnement pur, intense et incontrôlable lui donne envie de marteler Tomas de coups. Il continue bien après l’avoir neutralisé, lui laissant une pommette contusionnée et la lèvre fendue ; ne pas minimiser la violence d’Oscar ni le ressentiment durable de Tomas.
+- **Action d’Oscar :** sa main se referme sur le bras de Tomas avant qu’il ait pleinement identifié ce qui le pousse à intervenir. Il arrête la menace immédiate contre Mylenne, puis la colère afflue dans son sang : un bouillonnement pur, intense et incontrôlable lui donne envie de marteler Tomas de coups. Ses gestes ont quelque chose d’animal : plus de mots, plus de calcul. L’homme apaisé par les bêtes en devient une, sans la bonté qu’il leur prête. Il continue bien après l’avoir neutralisé, lui laissant une pommette contusionnée et la lèvre fendue ; ne pas minimiser la violence d’Oscar ni le ressentiment durable de Tomas.
 - **Geste de Draven :** Draven se place derrière Oscar, contrôle son bras et maintient son cou à l’aide d’une prise martiale pour l’immobiliser sans l’étrangler. La rage d’Oscar retombe alors d’un coup. Oscar touche son pendentif ; le contact l’apaise, sans signe magique.
 - **Geste d’Aldren :** trésorier du royaume, Aldren juge inadmissible qu’un marchand maltraite et détériore ce qu’il transporte. Il s’interpose, fait valoir son autorité et annonce qu’il veut faire bannir Tomas des fournisseurs et marchés royaux. Il prend le Xelari sous sa protection et le raccompagne au palais pour le faire soigner ; cela le met à l’abri immédiatement, sans régler la condition des Xelaris ni garantir la suite.
 - **Réaction de Tomas :** furieux, Tomas ne se soumet pas à la menace d’Aldren et promet que l’affrontement ne restera pas impuni : « J’ai des contacts, conseiller Aldren. Vous n’êtes pas si puissant que cela ! » Il ne peut toutefois empêcher Aldren d’emmener le Xelari ni poursuivre Oscar devant Draven et le prince.
@@ -87,7 +90,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 6. Draven immobilise Oscar par derrière en contrôlant son bras et son cou. La rage retombe d’un coup ; Oscar touche son pendentif et retrouve son calme.
 7. Aldren s’interpose, annonce qu’il fera bannir Tomas des fournisseurs royaux et prend le Xelari sous sa protection pour le conduire au palais et le faire soigner.
 8. Tomas, furieux, menace Aldren : « J’ai des contacts, conseiller Aldren. Vous n’êtes pas si puissant que cela ! » Il ne cède pas verbalement, mais ne peut empêcher Aldren d’emmener le Xelari.
-9. Aldren dit à Oscar, qui entend clairement la phrase : « Ce n’est pas parce que le plus puissant parle le premier qu’il dit vrai. » Oscar n’en comprend pas encore la portée, mais s’en souviendra plus tard.
+9. Aldren dit à Oscar, qui entend clairement la phrase : « Ce n’est pas parce que le plus puissant parle le premier qu’il dit vrai. » Oscar n’en comprend pas encore la portée, mais s’en souviendra plus tard. Mylenne est à côté et l’entend aussi ; le montrer d’un geste ou d’un regard, sans insister.
 10. Draven part avec Oscar vers le palais. Oscar garde la sensation de sa colère et la honte de ses coups, sans savoir ce qui a rendu sa rage si violente.
 
 **Conseil :** garder une progression continue — maltraitance et flash, choix de passer son chemin, menace contre Mylenne, intervention réflexe, déferlement de rage, immobilisation par Draven, puis prise en charge du Xelari par Aldren. Le flash doit intriguer sans expliquer le passé d’Oscar ; sa colère vise l’injustice, pas une compassion déjà construite pour le Xelari.
@@ -104,7 +107,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 - **Action :** Draven accompagne Oscar jusqu’au palais. Après s’être séparé de lui, Oscar veut s’isoler et s’endormir. Avant de disparaître dans sa chambre, il demande néanmoins à Draven d’aller chercher Lorian le lendemain et de le ramener à une heure précise dans un lieu convenu, lié à une anecdote de leur passé. Il ajoute simplement : « Il comprendra. »
 - **Friction :** Draven accepte avec réticence. Il connaît très bien Lorian, mais n’apprécie ni sa faiblesse, ni ce qu’il représente, ni son admiration pour les Xelaris. Il comprend toutefois qu’Oscar n’est pas prêt à aller lui-même chercher son frère. Il lui dit : « Je te comprends, mon frère. Tu n’es pas obligé. Je suis sûr que tu aurais été plus fier d’avoir un frère comme moi que lui. Mais les choses sont ainsi faites. »
 - **Motivation :** ce n’est pas une mission de crise ; Oscar tente de renouer le contact avec Lorian après avoir reconnu, sans le dire clairement, les erreurs qu’il a commises envers lui.
-- **Cour et Conseil :** Oscar observe les portes, les serviteurs et les signes de pouvoir avec le sentiment d’entrer dans un nid de vipères. En voyant son père agir, il se demande s’il devra un jour lui ressembler et redoute les responsabilités qui l’attendent.
+- **Cour et Conseil :** Oscar observe les portes, les serviteurs et les signes de pouvoir avec le sentiment d’entrer dans un nid de vipères. En voyant son père agir, il se demande s’il devra un jour lui ressembler et redoute les responsabilités qui l’attendent. **Décor :** pour rentrer, il traverse la place du Dernier Mot, son pilori noir et ses dalles tachées. Il ne tourne pas la tête ; tout le monde fait ainsi. Dehors, l’air sent la pierre mouillée. Passé la porte du palais, il fait chaud et sec, sans qu’on voie de feu. Oscar a grandi dans cette chaleur et n’y pense plus.
 - **Transition vers la nuit :** après avoir accompagné Oscar au palais, Draven part préparer sa visite du lendemain. Oscar regagne sa chambre et s’assoupit assez rapidement, après seulement quelques heures. Il garde en tête les coups qu’il a portés et la sensation d’être enfermé dans ce royaume, sans revenir volontairement au flash. La scène doit se clore sur son endormissement ou sur le passage de la nuit, pas sur l’annonce de la mort.
 
 #### Étapes d’action
@@ -183,6 +186,7 @@ Les transitions doivent être causées par une décision, un objet ou une consé
 - Les écuries comme espace où son corps obéit et où il peut retarder les obligations.
 - La pierre jaune éclatante, semblable à un éclat de soleil, montée sur une simple corde et cachée sous la chemise d’Oscar ; aucun effet magique avant l’activation de la malédiction.
 - Les rues proches de la maison d’Aldren, sous une pluie légère.
+- Les lampes sans flamme : dans les grandes rues et au palais, des cristaux donnent une lumière bleu pâle, froide et silencieuse. Oscar y est habitué et ne s’interroge pas. Une seule mention, au passage ; la charge de Tomas contient des cristaux destinés au palais.
 - Le collier runique, la fatigue du Xelari et le peu de témoins extérieurs à l’affrontement.
 - Le flash bref et sans contexte qui superpose une image ancienne à la maltraitance présente, sans révéler l’origine du souvenir.
 - La prise martiale de Draven, la rage d’Oscar qui retombe brusquement, puis sa main qui touche le pendentif.
@@ -208,8 +212,10 @@ Chaque dialogue important doit modifier une relation, une décision ou un rappor
 - Le change-peau et Valorent ne doivent pas être révélés.
 - Le meurtre d’Aldren reste irrésolu.
 - La malédiction d’Oscar ne produit aucun signe dans ce chapitre ; le pendentif n’est qu’un objet-tic jusqu’à son activation ultérieure.
+- **Lien entre les animaux et la malédiction, auteur seulement :** Oscar aime chez les bêtes une innocence qu’il craint de ne pas avoir, et la malédiction-bête fait surgir en lui leur part sauvage. Décrire sa rage par des gestes, sans nommer la bête ni montrer de transformation.
 - L’origine maternelle du pendentif doit rester secrète dans ce chapitre. Oscar sait toutefois qu’il l’aide à canaliser sa colère et à réduire son stress.
 - Le Talisman est encore en possession d’Aldren et ne doit pas être présenté comme disparu. Aldren ne l’utilise pas dans ce chapitre et aucun détail ne doit attirer inutilement l’attention sur lui.
+- **Énergie magique, auteur seulement :** la lumière des cristaux vient de l’énergie vitale de Xelaris vidés dans les centres de pompage. Rien ne doit le laisser deviner ici : pour Oscar, c’est une commodité de la capitale.
 - Les événements ultérieurs concernant l’identité de Mylenne et le meurtre ne doivent pas être anticipés dans ce chapitre.
 
 ## Questions pour clarifier le chapitre et l’introduction d’Oscar

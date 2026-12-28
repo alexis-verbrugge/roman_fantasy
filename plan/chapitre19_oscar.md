@@ -1,17 +1,19 @@
 # Chapitre 19 — Oscar
 
+**Date :** Jour 15. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
-- **Intrigue :** faire passer Oscar d’un point de remise en ville, identifié au Marché de la Corne, à des lieux de rendez-vous possibles dans les villages alentour. Nutson est suspect pour des raisons administratives réelles, mais constitue une fausse piste dans l’affaire Aldren.
+- **Intrigue :** faire passer Oscar d’un point de remise en ville, identifié au Marché de la Corne, à des lieux de rendez-vous possibles dans les villages alentour. Nutson est suspect pour des raisons administratives réelles, mais constitue une fausse piste dans l’affaire Aldren. Oscar poursuit le Chétif, qu’il tient pour le commanditaire du meurtre : il cherche désormais où le trouver.
 - **Évolution d’Oscar :** son rang lui donne accès aux dossiers et à Tomas ; il ne rend ni ses soupçons ni les déclarations du détenu plus fiables. Oscar commence par rejouer le rapport de force du chapitre 1, puis refuse que Valorent décide à sa place du sort de l’homme.
 - **Conséquence :** deux villages entrent dans le périmètre de l’enquête, dont un premier lieu à vérifier. Valarya reste introuvable ; ni le nom civil du Chétif ni l’identité du meurtrier d’Aldren ne sont établis.
 - **Question laissée au lecteur :** que vient réellement régler le Chétif dans ces villages, et pourquoi Nutson s’efforce-t-il de soustraire sa dispense à l’examen ?
 
-**Cadre :** focalisation interne sur Oscar. Une seule journée, après les premiers contrôles du [chapitre 17](chapitre17_lorian.md) : Conseil bref, dépouillement au palais, geôles. Le jour chiffré reste à caler. La « Margath » des notes est traitée ici comme **Lady Margath**, présente au palais pour l’alliance ; retenir **Valorent**, graphie déjà employée.
+**Cadre :** focalisation interne sur Oscar. Une seule journée, après les premiers contrôles du [chapitre 17](chapitre17_lorian.md) : Conseil bref, dépouillement au palais, geôles. C’est le Jour 15. La « Margath » des notes est traitée ici comme **Lady Margath**, présente au palais pour l’alliance ; retenir **Valorent**, graphie déjà employée.
 
 ## 2. Colonne vertébrale
 
-- **Objectif :** retrouver la trace de Valarya et vérifier où mènent les écritures de Rendel au-delà de la Corne.
+- **Objectif :** retrouver la trace de Valarya et vérifier où mènent les écritures de Rendel au-delà de la Corne. Oscar pense remonter ainsi jusqu’au commanditaire du meurtre d’Aldren.
 - **Besoin ou désir profond :** prouver que le mandat d’enquête fait de lui autre chose qu’un héritier capable d’obtenir l’obéissance.
 - **Obstacle principal :** le Conseil transforme une intrusion en danger collectif, Nutson présente des pièces incomplètes, et Tomas a des raisons de se défier de toute promesse.
 - **Choix décisif :** recouper les références commerciales sans les traiter comme un verdict, puis refuser l’exécution immédiate demandée par Valorent et maintenir une demande écrite de réexamen de la détention.
@@ -40,7 +42,7 @@
 **Étapes observables**
 
 1. Entrer pendant le point sur le palais : le premier compte rendu annonce la détention de Tomas et précise qu’aucun signalement n’a permis de retrouver Valarya.
-2. Lady Margath ironise sur les difficultés de service depuis les contrôles et propose qu’aucune servante Xelari ne circule sans escorte dans les ailes princières, même en tournée. Le coût pour l’intendance n’est pas sa priorité.
+2. Lady Margath ironise sur les difficultés de service depuis les contrôles et propose qu’aucune servante Xelari ne circule sans escorte dans les ailes princières, même en tournée. Elle invoque aussi le Xelari mort dans la salle de soins, qu’elle attribue à l’intruse. Oscar répond que rien ne l’établit, sans révéler que le témoin a été étouffé : il craint une fuite dans l’entourage du Conseil. Le coût pour l’intendance n’est pas sa priorité.
 3. Nutson dépose son relevé d’admissions et met en avant la case « latent ». Il ne transmet pas les annexes commerciales avec le reste ; il les présente comme étrangères à la discipline du personnel.
 4. Oscar reconnaît une référence de dispense déjà vue et demande la pièce portant son renouvellement. Il fait distinguer ce qu’on a constaté sur cette admission de ce qu’on suppose sur les autres servantes.
 5. Le Premier Sceau interrompt Oscar lorsqu’il prête une intention à Nutson ; il lui fait reformuler puis signer sa demande d’accès. Sa froideur passe par cette façon de corriger l’héritier devant les autres, non par une longue humiliation.
@@ -70,8 +72,8 @@
 1. Oscar compare le rapport des gardes avec le registre d’admission : la dernière observation utile de Valarya la situe près de Tomas ; la recherche n’a donné aucun itinéraire après cela.
 2. Le commis replace le feuillet de la Corne dans l’ordre des remises et le distingue d’un bon d’enlèvement. Oscar écarte l’idée que le lot l’attendait encore.
 3. Oscar retrouve la même famille de références dans les comptes de Rendel, dont les deux renvois villageois. Le commis extrait la quittance déjà recopiée et en précise la provenance.
-4. Mylenne fait glisser en tête la page où apparaît la dispense de Nutson. Oscar retient le rapprochement sans y voir une preuve de meurtre ; il n’examine pas encore les autres bénéficiaires.
-5. Oscar note le signe distinctif de la dépendance et emporte la quittance sans la montrer à Tomas à l’ouverture de l’entretien. Il laisse les originaux au commis et descend aux geôles.
+4. Mylenne fait glisser en tête la page où apparaît la dispense de Nutson. Oscar retient le rapprochement sans y voir une preuve de meurtre ; il n’examine pas encore les autres bénéficiaires. La phrase du carnet d’Aldren lui revient. Il envisage que Nutson soit, au Conseil, le protecteur du Chétif : ses deux fausses pistes semblent n’en faire qu’une.
+5. Oscar note le signe distinctif de la dépendance et emporte la quittance sans la montrer à Tomas à l’ouverture de l’entretien. Il rapproche ces lieux de la lettre de Rendel : le Chétif a dû y attendre le Talisman. Mylenne approuve cette lecture sans rien y ajouter. Il laisse les originaux au commis et descend aux geôles.
 
 **Vérification :** l’enquête change d’échelle et produit une vérification concrète avant l’interrogatoire. Sans cette scène, toute la fin dépendrait d’une déclaration sous pression. Ne pas transformer le travail sur les pièces en seconde séance du Conseil.
 
@@ -88,20 +90,20 @@
 - **Choix effectué :** quand Valorent appelle les gardes et demande à Oscar d’exécuter Tomas sur-le-champ, Oscar refuse et fait consigner la demande de réexamen. Il n’accorde ni immunité ni sortie immédiate. Sa surprise vient du contraste entre l’homme effacé au Conseil, l’interlocuteur méthodique et l’oncle qui exige soudain une sentence.
 - **Information révélée, cachée ou mal interprétée :** Tomas dit que Valarya a intercepté son convoi hors de la ville : il ne l’a ni recrutée ni conduite depuis un refuge dont il connaîtrait le nom. Pour le Syndicat, il décrit un dépôt où il s’est rendu lui-même et distingue un second village dont il ne connaît les rendez-vous que par ouï-dire. Le signe du premier dépôt concorde avec la quittance ; cette concordance autorise une vérification, pas une condamnation.
 - **Évolution émotionnelle :** colère d’Oscar, embarras en voyant ce qu’elle provoque, bref soulagement lorsque Valorent obtient des réponses, puis sidération et refus. Le malaise à la présence de l’oncle rappelle par son intensité celui qu’Oscar éprouve auprès de Lorian ; il ne produit ni signe magique ni conclusion.
-- **Élément à décrire :** le recul de Tomas avant même le coup sur les barreaux, puis l’arrêt des gardes lorsqu’Oscar les détrompe. Pas de violence graphique.
-- **Conséquence qui lance la suite :** Oscar dispose d’un premier dépôt à vérifier et d’un second lieu à ne pas traiter encore comme avéré. Sa démarche doit pouvoir mener au Chétif sans anticiper la découverte du nom de Walder au chapitre 22.
+- **Élément à décrire :** le recul de Tomas avant même le coup sur les barreaux, puis l’arrêt des gardes lorsqu’Oscar les détrompe. Pas de violence graphique. Oscar reconnaît ce recul : c’est celui d’une bête qu’on a trop frappée. Il sait rassurer un animal dans cet état ; cette fois, c’est lui qui fait peur.
+- **Conséquence qui lance la suite :** Oscar dispose d’un premier dépôt à vérifier et d’un second lieu à ne pas traiter encore comme avéré. Sa démarche doit pouvoir mener au Chétif sans donner le nom de Walder, qui n’apparaît pas avant la fin du chapitre 24.
 - **Dernière image :** au poste, Oscar rapproche le signe décrit par Tomas de celui de la quittance et reporte le premier village sur sa feuille de vérification. La grille de Tomas reste fermée.
 
 **Étapes observables**
 
-1. Oscar passe le poste et aperçoit Tomas dans l’ancienne citerne. Tomas se tasse contre le mur, protège sa pommette au mouvement de la main d’Oscar et lui rappelle les coups de leur première rencontre ; son regard donne à Oscar la mesure de la peur qu’il inspire.
+1. Dans la cour, la mule de Tomas est restée attachée depuis l’arrestation, sans que personne sache à qui la confier. Oscar la conduit à l’écurie et lui remplit une auge avant de descendre. Elle le suit sans crainte : il en est soulagé, après le chien du [chapitre 16](chapitre16_oscar.md). Il passe ensuite le poste et aperçoit Tomas dans l’ancienne citerne. Tomas se tasse contre le mur, protège sa pommette au mouvement de la main d’Oscar et lui rappelle les coups de leur première rencontre ; son regard donne à Oscar la mesure de la peur qu’il inspire.
 2. Oscar demande où Tomas a trouvé la Xelari. La colère monte devant son silence ; il frappe du poing sur les barreaux. Tomas se ferme au lieu de répondre.
 3. Des pas résonnent. Valorent rejoint la grille après avoir remis le pli du Conseil au poste, où un garde lui a indiqué l’aile. Il offre un coup de main avec une pointe d’ironie sur ses années au service du royaume ; Oscar retrouve son malaise familier sans savoir à quoi le rattacher.
 4. Valorent ramène Tomas à des faits séparés. Tomas situe l’interception de son convoi hors de la ville et dit ne pas savoir où Valarya est allée après l’alerte. Aucun de ces éléments ne confirme la silhouette décrite par Rendel.
-5. À la demande de Tomas sur sa sortie, Valorent évoque la libération ; Oscar distingue aussitôt cette perspective de ce qu’il peut garantir : la transmission d’une demande de réexamen. Tomas décrit alors un dépôt fréquenté, son signe distinctif et un second village dont on lui a parlé. Oscar n’a pas encore sorti la quittance.
+5. À la demande de Tomas sur sa sortie, Valorent évoque la libération ; Oscar distingue aussitôt cette perspective de ce qu’il peut garantir : la transmission d’une demande de réexamen. Tomas décrit alors un dépôt fréquenté, son signe distinctif et un second village dont on lui a parlé. Il ajoute que, d’après ce qu’on raconte, le Chétif examine lui-même les pièces de grande valeur. Oscar y entend la confirmation de sa théorie, alors que Tomas ne parle ni du Talisman ni d’Aldren. Oscar n’a pas encore sorti la quittance.
 6. Tomas refuse d’aller plus loin sur une parole, évoque la Xelari qui l’a manipulé et exige que l’engagement soit écrit. L’insulte relève de Tomas, pas de la narration. Son refus met en cause la valeur de la promesse, pas les renseignements qu’il vient de donner.
 7. Valorent fait venir les gardes et demande à Oscar de l’exécuter. Oscar reste un instant sans réponse, puis refuse devant eux. Valorent n’a donné aucun ordre valable et aucun garde ne tire son arme sur Tomas.
-8. Oscar fait consigner sa demande de réexamen, sans changer le statut immédiat du détenu. Au poste, il compare le signe décrit à la quittance : un premier village à vérifier, un second à corroborer. Couper sur cette décision, sans montrer de départ ni annoncer que le Syndicat a tué Aldren.
+8. Oscar fait consigner sa demande de réexamen, sans changer le statut du détenu. Avant de partir, il prévient Tomas que cet écrit lui évite la mort, pas la prison : il va continuer de croupir ici longtemps. Tomas comprend que la promesse ne lui ouvrira aucune porte. Au poste, il compare le signe décrit à la quittance : un premier village à vérifier, un second à corroborer. Il est persuadé de tenir le chemin qui mène au commanditaire. Couper sur cette décision, sans montrer de départ ni annoncer que le Syndicat a tué Aldren.
 
 **Vérification :** l’information décisive est obtenue avant la demande d’exécution et recoupée sans être transformée en aveu. Oscar ouvre l’entretien, le détériore, puis reprend l’initiative en refusant la sentence et en engageant sa parole par écrit. La brutalité soudaine de Valorent a une conséquence présente sans devenir l’annonce de son rôle futur.
 
@@ -137,21 +139,23 @@
 
 ## 8. Cohérence et questions
 
-- **CRITIQUE — pistes distinctes :** admission de Valarya, dispenses de Nutson, remises rurales du Chétif et meurtre d’Aldren ne constituent pas une seule chaîne de preuves. La dispense est une anomalie politique ; le meurtre reste irrésolu. Ne pas donner le nom de Walder avant le chapitre 22.
+- **CRITIQUE — pistes distinctes :** admission de Valarya, dispenses de Nutson, remises rurales du Chétif et meurtre d’Aldren ne constituent pas une seule chaîne de preuves. La dispense est une anomalie politique ; le meurtre reste irrésolu. Oscar, lui, relie à tort les remises du Chétif au meurtre à cause de la lettre de Rendel : présenter ce lien comme sa conviction, jamais comme un fait. Ne pas donner le nom de Walder : il n’est pas révélé non plus au chapitre 22.
 - **CRITIQUE — statut de Tomas :** Tomas n’est pas le porteur du feuillet retenu à la Corne. Sa détention découle de l’admission de Valarya et du constat des gardes. L’autorisation d’entretien ne couvre ni libération immédiate ni exécution. La promesse écrite porte sur une démarche, pas sur son résultat.
 - **CRITIQUE — secrets et focalisation :** Oscar ignore le Refuge et la nature du repli de Valarya. Le lecteur ne reçoit ni confirmation de l’imposture ni explication du malaise auprès de Valorent. Ne pas relier explicitement ce malaise à l’origine des malédictions.
+- **CRITIQUE — Valorent, auteur seulement :** il a ordonné le meurtre d’Aldren. En aidant Oscar à faire parler Tomas, il le pousse vers le Chétif et l’éloigne de lui-même. Sa demande d’exécution pourra se relire comme l’envie de faire taire un témoin devenu inutile. En scène, Oscar ne voit qu’une dureté inattendue.
+- **IMPORTANT — preuve dans les comptes du Trésor :** les originaux gardent la trace des voyages de Valorent vers le Nord. Nutson, nouvel argentier, bloque l’accès à ces pièces pour cacher ses propres dispenses, pas pour protéger Valorent. Oscar prend ce refus pour un aveu ; il est en réalité tout près de la preuve. Ne pas mentionner les voyages en scène.
 - **IMPORTANT — portée du témoignage :** corroborer le détail du premier dépôt par la quittance, qui précède l’entretien et n’a pas été montrée à Tomas. L’autre village reste un renseignement rapporté. La demande d’exécution ne produit aucun renseignement supplémentaire.
 - **IMPORTANT — reprises :** le Conseil ne recommence pas le contrôle des fractales du chapitre 17. Les geôles sont les mêmes que dans le chapitre 5, mais vues depuis une autre aile et pour un autre usage. L’état de Tomas ne permet pas de désigner ses geôliers comme auteurs de coups sans source.
 - **OPTIONNEL — noms et chronologie :** nommer les villages et fixer le jour seulement en accord avec la géographie et le trajet prévu au chapitre 22. Lady Margath est le choix de travail ; ne pas lui confondre les prérogatives du Porte-Lame.
 
 **Décisions bloquantes**
 
-1. Si la suite exige une **libération effectivement promise**, qui l’autorise et à quelle échéance ? Cette version retient un réexamen écrit, seul engagement pris par Oscar ; elle ne préjuge pas de l’issue.
+1. **DÉCIDÉ — sort de Tomas :** il reste prisonnier. La demande de réexamen le protège d’une exécution immédiate, sans conduire à sa libération. Oscar le lui dit sans détour.
 
 **Décisions importantes**
 
-1. Quel motif officiel sera inscrit pour prolonger ou lever la détention de Tomas après l’entretien, et qui signera ? Le chapitre se termine avant cette décision.
-2. Combien de temps sépare le Conseil des contrôles du chapitre 17 ? L’intervalle doit permettre l’ouverture du dossier de détention, sans sous-entendre une disparition de plusieurs jours non établie.
+1. Quel motif officiel sera inscrit pour prolonger la détention de Tomas après l’entretien, et qui signera ? Le chapitre se termine avant cette décision.
+2. **Décidé :** le Conseil a lieu au Jour 15, le lendemain des contrôles du chapitre 17. L’intervalle doit permettre l’ouverture du dossier de détention, sans sous-entendre une disparition de plusieurs jours non établie.
 3. Quel premier dépôt permet de poursuivre l’enquête au chapitre 22 sans obliger Oscar à découvrir Valarya ou le nom de Walder dès sa première vérification ?
 
 **Détails secondaires**
@@ -160,4 +164,4 @@
 
 ## 9. Verdict
 
-**PRÊT APRÈS DÉCISIONS.** Les trois scènes sont enchaînées et la piste rurale repose sur un recoupement indépendant. Avant la rédaction, confirmer la portée de l’engagement envers Tomas si sa libération doit devenir effective dans la suite. Aucun autre secret n’a besoin d’être levé dans ce chapitre.
+**PRÊT APRÈS DÉCISIONS.** Les trois scènes sont enchaînées et la piste rurale repose sur un recoupement indépendant. Tomas reste prisonnier : Oscar refuse de le tuer, mais ne lui pardonne rien. Aucun autre secret n’a besoin d’être levé dans ce chapitre.

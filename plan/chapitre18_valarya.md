@@ -1,5 +1,7 @@
 # Chapitre 18 — Valarya
 
+**Date :** Jour 13, fin de soirée. Retour en arrière : suite immédiate du chapitre 15. Voir la [chronologie](chronologie.md).
+
 ## 1. Fonction du chapitre
 
 - **Intrigue :** reprendre le même repli qu’à la fin du [chapitre 15](chapitre15_valarya.md). Valarya arrive seule à Melval, sans Thenros mais avec la date de son transfert à vérifier. Elle décide de solliciter le Père malgré la crainte de l’avoir contrarié.
@@ -35,7 +37,7 @@
 1. Valarya se retrouve seule dans le noir. Le fragment ne réagit plus dans sa paume ; sa blessure la gêne encore lorsqu’elle reprend appui. Le repli l’a déplacée, pas soignée, et ne lui offre pas de trajet retour.
 2. Le premier chandelier s’allume ; elle constate l’absence d’écho et reconnaît, un peu plus loin, l’odeur du Refuge.
 3. Devant un tableau du Père enseignant, elle se rappelle la sécurité qu’elle lui doit. Ne montrer aucun enfant dans le couloir, en personne ou dans un tableau, et ne pas évoquer de remise à Elara.
-4. Elle revient sur son échec : elle n’a pas trouvé Thenros. Elle reprend mentalement la date donnée par Lorian et distingue ce que les registres de Lorian pourraient confirmer de ce qu’un témoin retrouvé par le Refuge pourrait lui apprendre. En préparant son récit, elle bute sur le moment où elle a repris le couteau.
+4. Elle revient sur son échec : elle n’a pas trouvé Thenros. Elle reprend mentalement la date donnée par Lorian et distingue ce que les registres de Lorian pourraient confirmer de ce qu’un témoin retrouvé par le Refuge pourrait lui apprendre. En préparant son récit, elle bute sur le moment où elle a repris le couteau. À Thenros s’ajoutent ceux du Nord : elle se répète le nom de Sareth. Personne d’autre ne le dira ici si elle ne le fait pas. L’objet de Volem est toujours dans son paquet.
 5. Si le tableau du champ de bataille est conservé, elle s’arrête sur la lumière dorée des mains du Père. Cette image prépare un geste qu’elle verra réellement à la fin, sans confirmer le récit peint.
 6. Elle pousse la porte de bois et débouche seule dans la lumière de Melval.
 
@@ -56,7 +58,7 @@
 **Étapes observables**
 
 1. Valarya retrouve la lumière de Melval, les façades de bois vivant et les cloches. Elle prend la Tour pour repère et traverse la place plutôt que de s’attarder dans les rues.
-2. Elle reconnaît Liandro près de la fontaine, avant qu’il ne gagne un étal. Elle remarque son amaigrissement et sa difficulté à sortir les pièces de son sac.
+2. Elle reconnaît Liandro près de la fontaine, avant qu’il ne gagne un étal. Elle remarque son amaigrissement et sa difficulté à sortir les pièces de son sac. Les veines sombres sous sa peau lui rappellent le noir qui courait dans la végétation de Volem.
 3. La marchande avance son rangement pendant que Liandro cherche sa monnaie. Valarya veut tout payer ; il accepte seulement le complément, choisit ses légumes et l’invite à goûter son ragoût. Son sourire lui fait croire un instant qu’il la reconnaît, mais il la remercie comme une inconnue.
 4. Une quinte le force à s’appuyer au comptoir. Valarya lui laisse le temps de reprendre souffle ; ce geste peut rappeler en creux le chapitre 15, sans rapprocher médicalement Liandro et Lorian.
 5. Liandro remarque son trouble et fredonne trois notes pour l’apaiser. Valarya lui demande de recommencer, puis s’arrête en le voyant attendre son approbation. Les notes révèlent ce qu’il sait encore faire pour consoler, pas ce dont il se souvient.
@@ -73,8 +75,8 @@
 - **Objectif immédiat :** comprendre ce qui se passe et trouver le courage de se faire voir du Père.
 - **Obstacle :** elle vient de perdre contenance et n’a rien de réglé à lui annoncer. Le Père est occupé et la place écoute ; ce n’est pas l’endroit où lui parler de Thenros ou de Liandro.
 - **Action et choix :** Valarya se relève assez pour voir au centre du cercle. Elle reste lorsqu’elle peut reculer, mais ne transforme pas le sauvetage en occasion d’exposer son affaire devant tous.
-- **Information et émotion :** le garçon respire à nouveau plus librement et s’adresse à sa mère. Valarya constate ce rétablissement, pas le diagnostic ni les limites du pouvoir du Père. Elle voudrait lui demander s’il a déjà examiné Liandro ; elle ne suppose pas qu’il puisse lui rendre la mémoire. **Repère pour l’entretien ultérieur :** elle parlera d’abord de Thenros, mais doit désormais se rappeler pourquoi elle en avait fait sa priorité.
-- **Éléments à décrire :** blanc et or de la tenue, voix calme, Père qui s’agenouille au niveau de l’enfant, lumière dorée qui accompagne le retour du souffle. Écarter le liseré mauve ici. Les veines sombres de Liandro ne permettent ni à Valarya ni au lecteur de conclure à une cause commune avec le Talisman.
+- **Information et émotion :** le garçon respire à nouveau plus librement et s’adresse à sa mère. Valarya constate ce rétablissement, pas le diagnostic ni les limites du pouvoir du Père. Elle voudrait lui demander s’il a déjà examiné Liandro ; elle ne suppose pas qu’il puisse lui rendre la mémoire. **Repère pour l’entretien ultérieur :** elle parlera d’abord de Thenros, mais doit désormais se rappeler pourquoi elle en avait fait sa priorité. Sauver Liandro devient son second objectif : trouver un remède à ce qui le ronge. Elle fera part au Père de la ressemblance avec Volem au [chapitre 24](chapitre24_valarya.md).
+- **Éléments à décrire :** blanc et or de la tenue, voix calme, Père qui s’agenouille au niveau de l’enfant, lumière dorée qui accompagne le retour du souffle. Écarter le liseré mauve ici. Les veines sombres de Liandro ne permettent ni à Valarya ni au lecteur de conclure à une cause commune avec le Talisman. Elle peut en revanche les rapprocher des traces de Volem : c’est une ressemblance, pas une preuve, et une raison de chercher un remède.
 - **Conséquence et dernière image :** le Père croise le regard de Valarya, puis se tourne vers la mère qui le rappelle. Valarya espérait un signe ; elle se sent laissée de côté alors que le geste a une raison visible. Couper là : il l’a vue, mais ne l’a pas appelée.
 
 **Étapes observables**
@@ -110,7 +112,7 @@
 
 - **CRITIQUE — ordre et continuité :** un seul retour depuis le chapitre 15. Couloir seule → découverte de Melval → place et Liandro → effondrement → sauvetage et regard du Père. Le garçon apparaît au dernier mouvement ; pas de fille de Berg, de rôle de « clé », de nuit chez Elara ni de lecture du carnet dans cet enchaînement. Cela ne décide pas du sort de ces fils ailleurs dans le roman.
 - **CRITIQUE — chronologie de la suite :** le [plan général](../brouillon/nouvelle_liste_chapitres.txt#L491-L501) prévoyait un départ vers la capitale en fin de chapitre 18 ; la nouvelle chute le reporte. Le [chapitre 21 dans le plan général](../brouillon/nouvelle_liste_chapitres.txt#L526-L536) ne pourra plus introduire Liandro pour la première fois. S’il revient, prévoir une évolution de leur relation plutôt qu’une seconde scène de non-reconnaissance. Ne rien modifier à ces chapitres ici.
-- **IMPORTANT — connaissances :** Valarya n’a pas entendu ce que Tomas a dit aux gardes et n’a pas vu les contrôles du [chapitre 17](chapitre17_lorian.md). Elle peut craindre des représailles contre le personnel, pas donner le nombre de placements ni les présenter comme un fait qu’elle connaît. La date de Thenros reste une piste, pas une localisation actuelle.
+- **IMPORTANT — connaissances :** Valarya n’a pas entendu ce que Tomas a dit aux gardes et n’a pas vu les contrôles du [chapitre 17](chapitre17_lorian.md). Elle peut craindre des représailles contre le personnel, pas donner le nombre de placements ni les présenter comme un fait qu’elle connaît. La date de Thenros reste une piste, pas une localisation actuelle. Elle ignore que son inscription comme « latente » a fait emmener des servantes ; elle pourra l’apprendre plus tard ([idées](idees_pour_plus_tard.md)).
 - **IMPORTANT — durée et lumière :** arrivée en fin de soirée, sans décalage temporel. La lumière propre à Melval ne fait pas du marché un marché de jour : la place se vide et un seul étal termine son service.
 - **OPTIONNEL — magie :** les trois notes et Perce-neige ont des fonctions distinctes et sont conservés. Écarter le liseré mauve par défaut pour privilégier la première impression du Père.
 
