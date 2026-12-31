@@ -1,6 +1,6 @@
 # Structure du chapitre 2 — Lorian
 
-**Date :** Jour 1, matin. Voir la [chronologie](chronologie.md).
+**Date :** Jour 1, matin. Voir la [chronologie](../ideas/chronologie.md).
 
 ## Étape 1 avant rédaction
 
@@ -8,7 +8,7 @@
 
 Introduire Lorian par son atelier, sa maladie, son regard d’artiste et sa relation avec Thenros. Le chapitre doit montrer une forme de puissance différente de celle d’Oscar et de Draven : Lorian comprend, observe et répond, mais son corps et le statut de Thenros limitent sa capacité d’agir.
 
-Le chapitre se déroule au **matin du Jour 1**, après l’annonce de la mort d’Aldren à Oscar. Les cloches retentissent brièvement au début ; leur arrêt marque une rupture dans la conversation de Lorian et Thenros juste avant l’arrivée de Draven. Elles ne restent pas en arrière-plan tout au long du chapitre. Lorian ne se rend pas aux funérailles : après avoir reçu la missive d’Oscar par Draven, il part seul rejoindre son frère, curieux de savoir ce qu’il veut lui dire. Cette rencontre gênée n’aboutit pas à des excuses ; Lorian retourne ensuite à l’atelier.
+Le chapitre se déroule au **matin du Jour 1**, après l’annonce de la mort d’Aldren à Oscar. Les cloches retentissent brièvement au début ; leur arrêt marque une rupture dans la conversation de Lorian et Thenros juste avant l’arrivée de Draven. Elles ne restent pas en arrière-plan tout au long du chapitre. Lorian ne se rend pas aux funérailles : après avoir reçu la missive d’Oscar par Draven, il part seul rejoindre son frère, parce que rester ferait arrêter Thenros. Cette rencontre gênée n’aboutit pas à des excuses ; Lorian retourne ensuite à l’atelier.
 
 La conséquence centrale est la découverte de Thenros aveuglé ; l’agression reste hors champ. Lorian a entendu la promesse de Draven et constate la blessure à son retour. Il en déduit que Draven est responsable, sans avoir vu le geste ni pouvoir attester l’usage du collier pendant l’agression. Le départ des geôles ne sera connu que plus tard, par un témoignage rapporté.
 
@@ -18,11 +18,11 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 - **Objectif initial :** terminer son travail, préserver l’atelier et pouvoir rêver librement auprès de Thenros.
 - **Besoin profond :** croire qu’il peut protéger les autres par l’intelligence, l’art et la parole malgré son corps malade.
 - **Obstacle principal :** Draven transforme une convocation officielle et un contrôle administratif en prise de pouvoir sur l’atelier et sur Thenros.
-- **Choix décisif :** Lorian accepte de quitter l’atelier après que Draven lui a juré de laisser Thenros tranquille ; à son retour, il choisit de secourir Thenros et de ne pas se détourner de la violence qu’il subit.
+- **Choix décisif :** Lorian tente d’abord d’emmener Thenros, puis de rester. Les deux issues lui sont fermées. Il quitte l’atelier quand Thenros le lui demande et que Draven a juré de le raccompagner sans lui faire de mal ; à son retour, il choisit de secourir Thenros et de ne pas se détourner de la violence qu’il subit.
 - **Coût du choix :** Draven rompt sa parole et mutile Thenros ; Lorian porte la culpabilité d’avoir cru cette garantie, laisse une trace sanglante sur sa toile et aggrave son état en cédant à sa rage.
 - **Conséquence finale :** Lorian perd connaissance après avoir renouvelé son refus de laisser Draven exercer sa violence en toute impunité ; il ne connaît pas encore le contenu du rapport de Draven.
 
-> Lorian veut protéger son atelier et Thenros. Il accepte de partir sur la parole de Draven, qui rompt ensuite sa promesse et transforme leur refuge en lieu de violence. L’agression reste hors champ ; le retour de Lorian et sa tentative de secours condensent le choc, la culpabilité et la naissance de son engagement.
+> Lorian veut protéger son atelier et Thenros. Le palais est bouclé : Thenros ne peut sortir qu’escorté, et Draven est le seul officier présent. Menacé de voir la garde entrer, Lorian part à la demande de Thenros, sur la parole de Draven. Celui-ci rompt sa promesse et transforme leur refuge en lieu de violence. L’agression reste hors champ ; le retour de Lorian et sa tentative de secours condensent le choc, la culpabilité et la naissance de son engagement.
 
 ## Découpage des scènes
 
@@ -72,14 +72,18 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 - **Moment :** juste après la scène 1.
 - **Personnages :** Lorian, Thenros et Draven, qui arrive seul.
 - **Objectif de Lorian :** empêcher Draven d’inspecter l’atelier et obtenir une garantie concrète pour que Thenros puisse partir sans être inquiété.
-- **Obstacle :** Draven arrive au nom d’Oscar avec une mission limitée à Lorian : lui transmettre la missive d’Oscar et le ramener auprès de lui après la mort d’Aldren. Il n’a reçu aucune instruction concernant Thenros ou l’atelier.
+- **Obstacle :** Draven arrive au nom d’Oscar avec une mission limitée à Lorian : lui transmettre la missive d’Oscar et le ramener auprès de lui après la mort d’Aldren. Il n’a reçu aucune instruction concernant Thenros ou l’atelier. **Le palais bouclé :** depuis l’aube, à cause du meurtre, tout Xelari trouvé hors de son poste sans escorte d’un officier est arrêté. Thenros était déjà à l’atelier quand l’ordre est tombé. Draven est capitaine : il est le seul, ici, à pouvoir le raccompagner.
 - **Objectif de Draven :** transmettre sèchement la missive d’Oscar et ramener Lorian. Profondément attaché à la religion du Guerrier Sauveur, il méprise les Xelaris ; la présence de Thenros et les représentations de son espèce le mettent en colère. Son inspection des toiles et ses reproches transforment de sa propre initiative cette visite en prise de pouvoir.
 - **Conflit verbal :** Draven reproche à Lorian de parler en privé à une créature qu’il juge vile et de la représenter dans ses œuvres, alors que la doctrine interdit ces deux choses. Il le traite de honte, lui dit qu’Oscar aurait mieux fait d’avoir Draven pour frère et affirme que Lorian ne mérite pas son titre princier. Lorian lui répond avec mépris. Plus tard, Draven ne supporte pas le regard rebelle de Thenros et le punit en lui crevant le second œil ; cette agression reste hors champ.
 - **Doctrine de Draven :** les chaînes, les colliers et les registres protègent les humains contre ce qu’ils ne contrôlent pas. Il cite le *Livre du Guerrier Sauveur*, **Chant de la Garde, verset 7** — « Celui qui porte la Fractale ne s’appartient pas ; il incline sa nuque devant la Main qui le garde » — pour rappeler à Lorian ce qu’il considère comme la vérité sacrée et lui signifier que son comportement fait de lui un pécheur. Il exige ensuite de Thenros le **Signe de la Main gardienne** : un genou au sol et la nuque inclinée sous la paume de l’autorité. Draven croit sincèrement à la doctrine des chevaliers, au mérite et aux versets du Guerrier Sauveur ; il ne se perçoit donc pas comme cruel lorsqu’il condamne Lorian.
 - **Mépris de Lorian :** Draven voit la maladie, la faiblesse au combat et l’absence de titre de chevalier de Lorian comme des preuves de son indignité. Il lui reproche d’avoir échoué à devenir chevalier malgré l’enseignement de la fine fleur des combattants. Il ne comprend pas qu’un homme qu’il juge si faible puisse porter un titre plus élevé que le sien.
-- **Réponse de Lorian :** Lorian répond avec mépris plutôt que de débattre longuement de la doctrine. Cette réaction exacerbe Draven et fait monter leur affrontement jusqu’au moment où Lorian décide d’y mettre fin et de partir rejoindre Oscar, curieux de savoir ce que son frère a à lui dire.
-- **Marché et décision intermédiaire :** après avoir attisé Draven par son mépris, Lorian exige que Thenros soit laissé tranquille et raccompagné sans être inquiété. Draven jure sur son honneur de chevalier qu’il ne lui fera aucun mal, puis lance : « Maintenant que tu as décidé d’aller voir ton frère, je vais raccompagner ton ami dans ses quartiers. À plus tard, prince indigne. » Lorian se fie à cette promesse, dit à Thenros de rentrer chez lui et part seul rejoindre Oscar. Thenros reste à l’atelier en attendant l’escorte annoncée.
-- **Rupture de la promesse :** après le départ de Lorian, Draven ne raccompagne pas Thenros ; il l’agresse hors champ, ne supportant pas son regard rebelle. Pour Draven, il s’agit d’une punition dictée par la doctrine plutôt que d’une cruauté personnelle ; cette conviction n’excuse ni le mensonge ni la violence. Lorian se reprochera d’avoir confié Thenros à Draven.
+- **Réponse de Lorian :** Lorian répond avec mépris plutôt que de débattre longuement de la doctrine. Cette réaction exacerbe Draven et fait monter leur affrontement. Quand Lorian comprend que Thenros en paiera le prix, il cesse de répondre et cherche une issue.
+- **Le piège se ferme en trois temps :**
+  1. **L’escorte.** Lorian accepte de voir Oscar à condition d’emmener Thenros. Draven refuse : l’ordre exige un officier, et un prince sans charge n’en est pas un.
+  2. **La menace.** Lorian décide alors de rester. Draven pose la main sur la porte : si Lorian ne part pas, il appelle la garde. Elle trouvera un Xelari hors de son poste et des toiles interdites. Le palais ferme les yeux sur l’atelier tant que rien n’est écrit ; un rapport de la garde l’obligerait à les ouvrir.
+  3. **Thenros tranche.** Il dit à Lorian de partir. Lorian y voit du courage et de l’amitié. **Auteur seulement :** Thenros craint surtout une fouille, qui mettrait sa mission en danger. Son regard s’attarde sur la porte au lieu de Lorian ; celui-ci le remarque sans comprendre.
+- **Marché et décision :** Lorian exige que Thenros soit laissé tranquille et raccompagné sans être inquiété. Draven jure sur son honneur de chevalier qu’il ne lui fera aucun mal, puis lance : « Maintenant que tu as décidé d’aller voir ton frère, je vais raccompagner ton ami dans ses quartiers. À plus tard, prince indigne. » Lorian part seul rejoindre Oscar. Thenros reste à l’atelier avec Draven, qui doit l’escorter.
+- **Rupture de la promesse :** après le départ de Lorian, Draven ne raccompagne pas Thenros ; il l’agresse hors champ, ne supportant pas son regard rebelle. Pour Draven, il s’agit d’une punition dictée par la doctrine plutôt que d’une cruauté personnelle ; cette conviction n’excuse ni le mensonge ni la violence. Draven a obtenu son tête-à-tête, mais il ne l’avait pas prémédité : il voulait humilier Lorian, puis le regard de Thenros a suffi. Lorian se reprochera d’avoir confié Thenros à Draven, même s’il n’avait pas de bonne issue.
 
 #### Étapes d’action
 
@@ -92,10 +96,13 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 7. Il cite le *Chant de la Garde*, verset 7, pour rappeler à Lorian la vérité sacrée selon lui et le déclarer pécheur ; sa foi dans la doctrine et le mérite est sincère.
 8. Lorian répond avec mépris, ce qui met Draven davantage en colère.
 9. Draven exige que Thenros accomplisse le Signe de la Main gardienne ; Thenros refuse de mettre un genou à terre ou d’incliner la nuque.
-10. Lorian exige que Draven laisse Thenros partir sans lui faire de mal. Draven le jure sur son honneur de chevalier, puis promet de le raccompagner dans ses quartiers et lance : « Maintenant que tu as décidé d’aller voir ton frère, je vais raccompagner ton ami dans ses quartiers. À plus tard, prince indigne. » Lorian accepte cette garantie malgré son malaise.
-11. Lorian dit à Thenros de rentrer chez lui et part seul rejoindre Oscar. Thenros attend l’escorte à l’atelier ; Draven rompt sa promesse et l’agresse hors champ.
+10. Lorian accepte de suivre l’appel d’Oscar, mais avec Thenros. Draven refuse : depuis l’aube, un Xelari hors de son poste ne circule qu’avec un officier.
+11. Lorian annonce qu’il reste. Draven pose la main sur la porte et menace d’appeler la garde, qui trouvera Thenros et les toiles.
+12. Thenros dit à Lorian de partir. Son regard va à la porte, pas à lui. Lorian prend cela pour du courage.
+13. Lorian exige une garantie. Draven jure sur son honneur de chevalier de ne faire aucun mal à Thenros, puis promet de le raccompagner et lance : « Maintenant que tu as décidé d’aller voir ton frère, je vais raccompagner ton ami dans ses quartiers. À plus tard, prince indigne. »
+14. Lorian part seul rejoindre Oscar. Draven rompt sa promesse et agresse Thenros hors champ.
 
-**Conseil :** garder le contrôle administratif bref, sans développer une longue procédure. Lorian ne cherche pas à gagner le débat doctrinal : son mépris attise Draven, puis il obtient une promesse pour Thenros et choisit de partir seul rejoindre Oscar. Draven reste à l’atelier et conserve le pouvoir institutionnel ; sa rupture de parole doit rester un choix dont il est responsable.
+**Conseil :** garder le contrôle administratif bref, sans développer une longue procédure. Lorian ne cherche pas à gagner le débat doctrinal : son mépris attise Draven, puis les trois issues se ferment vite, en quelques répliques. Ne pas en faire une négociation : le lecteur doit sentir le piège avant Lorian. Draven reste à l’atelier et conserve le pouvoir institutionnel ; sa rupture de parole doit rester un choix dont il est responsable.
 
 ### Scène 3 — Le rendez-vous dehors
 
@@ -104,13 +111,13 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 - **Lieu :** l’ancienne fontaine de la cour des Ormes, non loin de l’atelier. Enfants, les frères y faisaient flotter des feuilles et inventaient des royaumes autour de l’eau. La fontaine est aujourd’hui presque sèche et sert de réservoir secondaire ; ce changement fait écho à leur lien distendu.
 - **Moment :** peu après la scène 2, dans la matinée du Jour 1.
 - **Personnages :** Lorian et Oscar. Lorian rejoint seul le point de rendez-vous ; Draven ne l’accompagne pas.
-- **Objectif de Lorian :** comprendre pourquoi Oscar a demandé à le voir ; il reste curieux de ce que son frère veut lui dire.
+- **Objectif de Lorian :** comprendre pourquoi Oscar a demandé à le voir ; il veut en finir vite pour retourner à l’atelier.
 - **Obstacle :** les deux frères ne savent plus comment se parler. Lorian éprouve une rancœur envers Oscar et la laisse affleurer par un sarcasme léger, à voix haute ou dans ses pensées intérieures critiques.
 - **Action principale :** les deux frères commencent par parler d’Aldren, auquel ils étaient tous deux légèrement attachés. Oscar hésite ensuite à dire autre chose, semble vouloir s’excuser de son absence et de ne pas avoir su protéger Lorian, puis se rétracte.
 - **Ce qui reste tu :** Oscar ne reconnaît pas explicitement qu’il n’a pas défendu Lorian pendant les exercices. Il ne formule pas son désir de pardon.
 - **Échec d’Oscar :** trop gêné pour poursuivre la conversation, Oscar préfère rentrer. Il regarde le sol et s’éloigne comme s’il venait de subir une grande défaite.
-- **Évolution émotionnelle :** Lorian arrive curieux, puis se montre sarcastique et laisse paraître sa rancœur. La tentative avortée d’Oscar ne résout rien et ravive leur distance.
-- **Conséquence :** Lorian repart seul vers l’atelier. La conversation ne porte pas sur Thenros ni sur une protection de l’atelier ; pendant ce rendez-vous, Lorian ne pense pas nécessairement à lui.
+- **Évolution émotionnelle :** Lorian arrive pressé et inquiet, puis se montre sarcastique et laisse paraître sa rancœur. La tentative avortée d’Oscar ne résout rien et ravive leur distance.
+- **Conséquence :** Lorian repart seul vers l’atelier. La conversation ne porte pas sur Thenros ni sur une protection de l’atelier ; Lorian y pense, mais n’en dit rien : avouer la présence de Thenros reviendrait à le dénoncer.
 - **Dernière image :** Lorian reste irrité, tandis qu’Oscar baisse les yeux vers le sol comme s’il venait de subir une grande défaite ; la fontaine et leur lien semblent avoir changé depuis l’enfance.
 
 #### Étapes d’action
@@ -122,7 +129,7 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 5. Oscar hésite, semble vouloir demander pardon de son absence et de ne pas avoir su protéger Lorian, puis ravale ses mots. Lorian remarque un brin de paille sur sa manche et se dit qu’il s’est encore caché aux écuries. Il ne lui demande pas pourquoi.
 6. Il ne nomme pas les exercices où il n’a pas défendu Lorian et ne formule pas son excuse.
 7. Trop gêné, Oscar préfère partir ; il baisse les yeux vers le sol comme s’il venait de subir une grande défaite.
-8. Lorian le laisse partir, toujours irrité et sans que les deux frères aient parlé de Thenros ou de l’atelier.
+8. Lorian le laisse partir, toujours irrité et sans avoir osé parler de Thenros. Oscar aurait pu envoyer un autre officier ; Lorian ne le comprendra qu’en chemin.
 
 **Conseil :** raccourcir cette scène. Sa force vient des silences, des regards évités et des phrases inachevées, pas d’un nouvel affrontement verbal.
 
@@ -190,7 +197,7 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 - Thenros laisse entrevoir un deuil sans le raconter. Il évoque une femme sans la nommer, décrite par son teint singulier et ses cheveux argentés ; il raconte brièvement qu’elle a assommé un homme qu’il jugeait détestable. Son histoire et le rôle du Père de tous restent tus.
 - Lorian aspire à réformer le traitement des Xelaris par le pouvoir royal, sans plan concret ; ses cicatrices et ses récits montrent qu’il ne les considère pas comme fragiles.
 - Draven n’a reçu d’Oscar qu’une mission concernant Lorian. Il inspecte l’atelier de sa propre initiative, cite le *Chant de la Garde*, verset 7, et exige le Signe de la Main gardienne.
-- Lorian exige que Draven laisse Thenros tranquille. Draven promet de le raccompagner et dit : « Maintenant que tu as décidé d’aller voir ton frère, je vais raccompagner ton ami dans ses quartiers. À plus tard, prince indigne. » Lorian part, confiant Thenros à cette escorte.
+- Le palais est bouclé depuis l’aube : un Xelari hors de son poste ne circule qu’escorté par un officier. Draven refuse que Lorian emmène Thenros, puis menace d’appeler la garde s’il reste. Thenros dit à Lorian de partir ; il craint une fouille à cause de sa mission, ce que Lorian ignore. Draven jure de ne pas lui faire de mal et dit : « Maintenant que tu as décidé d’aller voir ton frère, je vais raccompagner ton ami dans ses quartiers. À plus tard, prince indigne. » Lorian part.
 - Thenros attend à l’atelier l’escorte promise. Draven l’agresse à la place, seul et hors champ, puis lui détruit le second œil. Draven considère cette violence comme une punition imposée par sa doctrine, non comme une cruauté personnelle ; sa foi ne l’excuse pas.
 - Oscar et Lorian se retrouvent à l’ancienne fontaine de la cour des Ormes. Enfants, ils y faisaient flotter des feuilles et inventaient des royaumes ; la fontaine, presque sèche et devenue un réservoir secondaire, reflète leur lien distendu. Oscar semble vouloir s’excuser mais se rétracte.
 - Lorian revient et découvre Thenros aveugle. Il tente de le secourir, mais son état physique l’en empêche. Il n’appelle pas le palais, faute de témoin et parce qu’il sait que Thenros ne serait pas cru face à Draven.
@@ -202,4 +209,4 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 
 **PRÊTE POUR LE PREMIER JET**
 
-Les points de continuité initialement en suspens sont fixés : Thenros attend l’escorte annoncée, la femme évoquée par Thenros reste anonyme mais brièvement caractérisée, et le souvenir de la fontaine est établi. Le marché donne à Lorian une raison crédible de partir et rend la trahison de Draven douloureuse sans l’excuser. Les détails de l’agression restent volontairement hors champ. La réaction du palais et la diffusion du rapport peuvent être développées dans les chapitres suivants.
+Les points de continuité initialement en suspens sont fixés : Thenros attend l’escorte annoncée, la femme évoquée par Thenros reste anonyme mais brièvement caractérisée, et le souvenir de la fontaine est établi. Le palais bouclé, la menace de Draven et la demande de Thenros rendent le départ de Lorian inévitable et rend la trahison de Draven douloureuse sans l’excuser. Les détails de l’agression restent volontairement hors champ. La réaction du palais et la diffusion du rapport peuvent être développées dans les chapitres suivants.

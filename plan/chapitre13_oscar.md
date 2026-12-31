@@ -1,6 +1,6 @@
 # Chapitre 13 — Oscar
 
-**Date :** Jour 12, en journée. Jour de pause d’Oscar, cinquième anniversaire de la mort de Noa. Voir la [chronologie](chronologie.md).
+**Date :** Jour 12, en journée. Jour de pause d’Oscar, cinquième anniversaire de la mort de Noa. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
@@ -49,7 +49,7 @@
 
 **Étapes d’action observables :**
 
-1. Après l’avoir cherchée en vain dans le palais, Oscar entre dans les jardins en se demandant si la servante y est affectée. C’est son jour de pause, mais le Boucher et le Chétif, récurrents dans les registres, lui restent en tête. Les experts poursuivent les recoupements pour dégager notamment des lieux récurrents ; aucune identité civile ou destination précise n’est encore établie. Il trouve un hérisson pris dans le filet qui protège les plates-bandes. Il s’accroupit, coupe les mailles une à une, puis le pose sous une haie. Il lui faut plus de temps que la tâche n’en mérite.
+1. Après l’avoir cherchée en vain dans le palais, Oscar entre dans les jardins en se demandant si la servante y est affectée. C’est son jour de pause, mais le Boucher et le Chétif, récurrents dans les registres, lui restent en tête. Les experts poursuivent les recoupements pour dégager notamment des lieux récurrents ; aucune identité civile ou destination précise n’est encore établie. Il trouve un hérisson pris dans le filet qui protège les plates-bandes. Il s’accroupit, coupe les mailles une à une, puis le pose sous une haie. Il lui faut plus de temps que la tâche n’en mérite. En se relevant, il sent un regard. À une fenêtre de la galerie, le Premier Sceau l’observe : le couteau, la haie, ses mains. Il ne salue pas. Oscar ne baisse pas les yeux. Quand un nuage passe sur la vitre, il n’y a plus personne.
 2. Il parcourt les allées et ne la reconnaît parmi aucune des personnes présentes. Il renonce à consulter la personne responsable des affectations ou à lancer une recherche officielle : il préfère agir seul et éviter que ses questions attirent l’attention sur Lorian. Les questions qu’il voudrait poser à la servante restent sans réponse.
 3. Le travail d’un Xelari attire brièvement son attention. Aucun collier n’est décrit. Dans ses préoccupations d’ouverture, Oscar envisage de « se débarrasser de Naelys » pour que Lorian passe à autre chose, mais écarte cette issue : elle briserait définitivement leur lien fraternel et, selon lui, Lorian trouverait certainement une nouvelle amante. Cette pensée révèle son indifférence à Naelys, pas une solution mise en œuvre ; aucun moyen concret ni sort précis ne sont décidés. Le motif reste bref et ne transforme pas le jardinier en déclencheur obligatoire de cette pensée.
 4. Il aperçoit Korenna sur le banc de pierre en retrait et la rejoint. Elle relève sa distraction persistante et sa tendance à tout garder pour lui, sans prétendre en connaître la cause. Seuls des Xelaris sont dans les parages ; la distance, et non leur statut, permet un échange discret.
@@ -93,7 +93,7 @@
 - **Fonction :** faire porter le tournant sur un choix et ses conséquences, puis donner à Oscar une décision propre, limitée et compatible avec la suite.
 - **Lieu et moment :** même entretien sur le banc de pierre, puis sortie des jardins vers une démarche liée à l’enquête. Pas d’ellipse imposant une visite à Lorian.
 - **Point de vue :** Oscar. Les regrets de Korenna lui parviennent par son témoignage, non par une narration omnisciente.
-- **Personnages présents :** Oscar et Korenna ; aucun expert ne doit apparaître uniquement pour livrer une piste providentielle à la fin.
+- **Personnages présents :** Oscar et Korenna ; puis le guérisseur et le Xelari sauvé par Aldren ; aucun expert ne doit apparaître uniquement pour livrer une piste providentielle à la fin.
 - **Utilité de chaque personnage :** Korenna assume ou précise ce qu’elle n’a pas fait ; Oscar éprouve la portée de son récit, puis prend une décision dont elle ne connaît pas l’application exacte.
 - **Objectif immédiat du personnage focal :** déterminer si le respect de la règle suffirait à le dégager de sa responsabilité envers le proche qu’il pourrait dénoncer.
 - **Obstacle ou conflit :** Oscar défend la priorité du royaume et du dogme sur les attachements personnels. Comment rester légitime comme héritier s’il s’autorise lui-même à y déroger ? Cette conviction, et non une simple différence entre les deux affaires, fonde sa résistance. Il continue à désapprouver la relation et ne se soucie pas de Naelys.
@@ -103,7 +103,7 @@
 - **Évolution émotionnelle :** recherche d’une justification dans son devoir d’héritier, défense du royaume et du dogme, puis ébranlement cumulatif. Ce n’est pas un argument isolé qui le retourne : toute l’histoire prend un poids particulier parce que Korenna, son modèle de force et de maîtrise, regrette ce choix d’obéissance. Ce n’est ni une conversion égalitaire ni une réconciliation fraternelle ; la résolution exacte n’est pas explicitée au lecteur.
 - **Élément à décrire :** le silence après la question d’Oscar, la retenue de Korenna et le geste final qui transforme sa décision en conduite. Son pendentif est l’objet habituel ; il n’est ni neuf ni doté d’une réaction magique ajoutée pour souligner l’émotion.
 - **Conséquence qui lance la suite :** Oscar protège Lorian par son silence et retrouve une disponibilité mentale pour l’enquête. Sa confiance en Korenna s’accroît ; ce déblocage favorisera sa concentration et ses performances lors des entraînements ultérieurs, sans gain technique instantané. Il ne prévient pas son frère par gêne et par peur de lui parler directement ; l’inquiétude de Lorian reste justifiée, comme l’incertitude du lecteur.
-- **Dernière image de la scène :** Oscar quitte les jardins et recentre son attention sur le Boucher, le Chétif et les recoupements attendus pour préparer le terrain. Il déplie la copie de la lettre de Rendel et la relit : c’est le support concret de son retour au travail. Aucun aveu ni bilan intérieur ne révèle s’il dénoncera Lorian. Il n’effectue pas encore de sortie improvisée dans les marchés.
+- **Dernière image de la scène :** Oscar au chevet du Xelari, avec sa question restée sans réponse. Juste avant, il quitte les jardins et recentre son attention sur le Boucher, le Chétif et les recoupements attendus pour préparer le terrain. Il déplie la copie de la lettre de Rendel et la relit : c’est le support concret de son retour au travail. Aucun aveu ni bilan intérieur ne révèle s’il dénoncera Lorian. Il n’effectue pas encore de sortie improvisée dans les marchés.
 
 **Étapes d’action observables :**
 
@@ -114,9 +114,13 @@
 5. Korenna formule l’avertissement lié aux siens, sans exiger d’aveu, de nom ou de promesse. Son conseil demeure celui d’une personne endeuillée, pas une vérité morale validée sans réserve par le récit.
 6. Oscar clôt l’échange sans révéler le secret ni annoncer ce qu’il fera. Pour l’auteur, il choisit de ne rien dévoiler à personne ; pour Korenna et pour le lecteur, son application du récit reste inconnue. Ne pas formuler sa décision définitive dans sa pensée à cet endroit.
 7. Oscar quitte les jardins, l’esprit plus disponible, et revient aux éléments connus de l’enquête : le Boucher et le Chétif apparaissent souvent dans les registres. Il attend des lieux récurrents et des recoupements avant de retourner sur le terrain ; les marchés populaires où circulent les transactions clandestines sont une possibilité à explorer méthodiquement, pas une destination confirmée. Il relit la copie de la lettre de Rendel, datée du lendemain du meurtre : le marchand y propose au Chétif « une pièce unique, en losange », pour une somme énorme, et attend sa réponse à l’emplacement habituel. Oscar comprend que Rendel, simple opportuniste, voulait revendre le Talisman. Il en tire une conclusion logique mais fausse : le Chétif convoitait l’objet et a pu faire tuer Aldren pour l’obtenir.
-8. Oscar fait demander au guérisseur quand il pourra interroger le Xelari. On lui répond d’attendre encore un peu de repos ; il fixe l’entretien au premier jour autorisé, le Jour 14. Aucune identification de Walder ni aucune visite à Lorian ne sont ajoutées.
+8. Oscar se rend à la salle de soins pour savoir quand il pourra interroger le Xelari. Le guérisseur l’autorise au Jour 14 et lui laisse un instant, sans question sur le meurtre. Aucune identification de Walder ni aucune visite à Lorian ne sont ajoutées.
+   - **Le chevet, quelques lignes presque muettes :** l’homme est éveillé. En voyant Oscar, il cherche à se lever pour le servir et pousse vers lui son propre bol d’eau. Oscar repousse doucement le bol. Il s’assied. Il ne sait pas quoi dire à un Xelari qui ne travaille pas.
+   - **La question :** il se souvient de Mylenne dans la rue basse, et répète sa question : « Comment t’appelles-tu ? » L’homme le regarde longtemps. Ses lèvres bougent, sans un son. Oscar attend, puis dit qu’il reviendra. L’homme incline la tête, comme s’il en prenait note.
+   - **Fin du chapitre :** Oscar sort sans le nom. Il se surprend à vouloir le connaître.
+   - **Auteur seulement :** cet homme meurt la nuit suivante ([chapitre 16](chapitre16_oscar.md)). Ne rien annoncer.
 
-**Vérification :** Oscar argumente, interroge et tranche dans la logique d’auteur ; la confidence n’agit pas comme une leçon automatique. Le lecteur perçoit l’ébranlement de sa conviction et l’approfondissement de leur confiance sans connaître son verdict. La scène s’achève sur une reprise d’action, non sur la répétition du doute ni sur une annonce qui supprimerait le suspense.
+**Vérification :** Oscar argumente, interroge et tranche dans la logique d’auteur ; la confidence n’agit pas comme une leçon automatique. Le lecteur perçoit l’ébranlement de sa conviction et l’approfondissement de leur confiance sans connaître son verdict. La scène s’achève au chevet du témoin, sur une reprise d’action, non sur la répétition du doute ni sur une annonce qui supprimerait le suspense.
 
 ## 6. Personnages
 
@@ -249,7 +253,7 @@
 - **IMPORTANT — témoignage désormais fixé :** les yeux baissés concernent sa soumission à la décision royale, pas un refus de regarder son fils à l’exécution. Elle a croisé son regard avant sa mort et est restée une heure sous la pluie malgré les lieutenants. Ne plus lui attribuer un départ précoce ou un regret fondé sur l’ignorance de ces derniers instants ; elle ignore toutefois ses dernières pensées. Sa présence ne résout pas son regret d’absence de soutien affectif.
 - **IMPORTANT — confiance et défense :** connaître la réserve d’Oscar motive sa tentative de l’aider, sans prouver qu’il lui a déjà gardé un secret. Sa détresse déclenche le récit ; le besoin de Korenna d’être entendue le soutient. Sa fierté subsiste : ne pas lui faire nommer avec une parfaite lucidité chaque contradiction que le lecteur peut relever.
 - **IMPORTANT — progression entre chapitres :** au chapitre 10 Korenna remarquait le trouble ; ici, Oscar en donne le principe et elle se confie ; ensuite, il choisit. Ne pas rejouer le reproche d’entraînement ni répéter seulement l’hésitation. Au chapitre 14, Lorian peut continuer à craindre une dénonciation puisqu’il ignore la décision d’Oscar.
-- **IMPORTANT — secrets d’intrigue :** Oscar ne connaît pas l’échange entre la rivale et Naelys au chapitre 12. Il ignore la commanditaire ; l’identité réelle de Mylenne, la destination de Thenros et les causes des malédictions ne sont ni révélées ni déduites. Aucun lien entre le mouvement de Noa et le Syndicat n’est établi.
+- **IMPORTANT — secrets d’intrigue :** Oscar ne connaît pas l’échange entre Sélis et Naelys au chapitre 12. Il ignore la commanditaire ; l’identité réelle de Mylenne, la destination de Thenros et les causes des malédictions ne sont ni révélées ni déduites. Aucun lien entre le mouvement de Noa et le Syndicat n’est établi.
 
 ### Questions à trancher avant rédaction
 

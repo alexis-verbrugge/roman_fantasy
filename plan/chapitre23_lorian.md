@@ -1,13 +1,13 @@
 # Chapitre 23 — Lorian
 
-**Date :** Jour 17, en journée. En même temps que le chapitre 22. Voir la [chronologie](chronologie.md).
+**Date :** Jour 17, en journée. En même temps que le chapitre 22. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
 - **Intrigue :** donner à Margaux une position explicite sur le mariage. Au [chapitre 17](chapitre17_lorian.md), elle négociait les conditions de son installation sans contester l’union ; ici, elle demande à Lorian s’il la refuse autant qu’elle. Son refus personnel n’annule ni le vote ni les préparatifs.
 - **Évolution de Lorian :** il arrive prêt à traiter son interlocutrice comme une représentante des Margath. Il repart capable de recevoir un geste de sa part sans y voir une manœuvre, mais sans lui accorder une confiance entière ni lui parler de Naelys.
 - **Conséquence :** Lorian ne peut plus chercher à défaire le mariage en supposant que Margaux le désire. Elle lui a posé une question dont elle n’a pas reçu la réponse.
-- **Question laissée au lecteur :** Lorian répondra-t-il à Margaux lorsqu’ils pourront parler sans témoins, ou laissera-t-il son silence tenir lieu de réponse ?
+- **Question laissée au lecteur :** qui a recopié le billet, et que veut cette personne ? Lorian répondra-t-il à Margaux lorsqu’ils pourront parler sans témoins, ou laissera-t-il son silence tenir lieu de réponse ?
 
 **Cadre de travail :** une seule visite, après les retrouvailles avec Naelys du [chapitre 20](chapitre20_lorian.md). Domaine où loge Margaux et jardin intérieur ; Jour 17 ; personne à l’initiative de la visite et position du domaine par rapport à Caelun à fixer. Focalisation interne stricte sur Lorian. Le chapitre ne présuppose aucune nouvelle d’Oscar ni de Valarya.
 
@@ -18,7 +18,7 @@
 - **Obstacle principal :** le jardin offre une intimité de façade. Lorian ne sait pas ce qui peut être entendu ni jusqu’où Margaux parle en son nom.
 - **Choix décisif :** après s’être défendu par l’ironie, Lorian lui laisse poursuivre sa confidence ; lorsqu’elle l’interroge sur le mariage, il nomme le risque de parler ici sans lui donner l’assentiment ni le démenti qu’elle attend.
 - **Coût du choix :** Margaux a pris le risque de se déclarer seule. En protégeant ses secrets, Lorian laisse passer une occasion de lui rendre cette franchise.
-- **Conséquence finale :** il accepte le mouchoir et la remercie sans ironie. Leur rapport change, pas leur statut : aucune promesse ni alliance ne découle encore de l’entretien.
+- **Conséquence finale :** il accepte le mouchoir et la remercie sans ironie, puis y découvre la copie de son propre billet. Margaux sait pour Naelys, et quelqu’un d’autre aussi. Leur rapport change, pas leur statut : aucune promesse ni alliance ne découle encore de l’entretien.
 
 > Lorian veut traverser une visite officielle sans se compromettre, mais Margaux lui dit qu’elle ne veut pas davantage de ce mariage. Il choisit de l’écouter sans répondre devant les gardes, ce qui ouvre la possibilité d’un autre échange tout en laissant Margaux seule à s’être déclarée.
 
@@ -37,7 +37,7 @@
 - **Évolution émotionnelle :** distance défensive, soupçon, reconnaissance d’un désir commun de liberté, alarme à la question directe, puis gratitude sans familiarité conquise.
 - **Élément à décrire :** la fontaine au bassin fendu, le placement de l’escorte, le changement de voix de Margaux et le carré de tissu. La fatigue de Lorian reste perceptible jusque dans le salut ; la proximité n’a pas d’effet curatif.
 - **Conséquence qui lance la suite :** Lorian connaît désormais le refus de Margaux et doit décider s’il lui rouvrira la conversation avant la prochaine étape officielle. Margaux ignore toujours sa réponse.
-- **Dernière image de la scène :** du point de vue de Lorian, le mouchoir dans sa main lorsqu’il rejoint l’escorte. S’il voit encore Margaux au banc, il doit se retourner ; ne pas rester auprès d’elle après la sortie de Lorian.
+- **Dernière image de la scène :** en voiture, la phrase de Margaux sous la copie du billet. Avant cela, le mouchoir dans sa main lorsqu’il rejoint l’escorte. S’il voit encore Margaux au banc, il doit se retourner ; ne pas rester auprès d’elle après la sortie de Lorian.
 
 **Étapes observables**
 
@@ -48,9 +48,10 @@
 5. Margaux demande s’il déteste lui aussi ce mariage. Lorian vérifie la position de l’escorte et lui indique que le lieu ne leur permet pas d’en parler librement. Elle maintient sa question ; il ne la désavoue pas, mais ne répond pas sur le fond.
 6. Si le souvenir d’enfance est retenu, réduire l’irruption au salut échangé devant les uniformes et au geste d’Oscar qui l’entraîne plus loin. Margaux pose sa main sur celle de Lorian ; une quinte l’oblige à interrompre l’entretien. Ne pas faire du toucher la cause de la crise.
 7. Lorian prend congé et lui baise la main. Le geste respecte le protocole tout en marquant un respect devenu sincère. Il ne dit rien qui ressemble à une acceptation du mariage.
-8. Margaux le rappelle et lui tend le mouchoir propre. Lorian le prend, remercie sans détour et lui sourit ; l’escorte le raccompagne. Couper sur ce geste rendu, avant toute nouvelle confidence.
+8. Margaux le rappelle et lui tend le mouchoir propre. Lorian le prend, remercie sans détour et lui sourit ; l’escorte le raccompagne. Il rejoint l’escorte.
+9. **Le retournement.** En voiture, seul, Lorian déplie le mouchoir. Un papier y est glissé. Il reconnaît les mots avant de reconnaître la chose : c’est sa demande à Ism, celle où il a écrit le nom de Naelys ([chapitre 20](chapitre20_lorian.md)). Mais ce n’est pas son écriture. Quelqu’un l’a recopiée, d’une main nette, sans une rature. Dessous, Margaux a ajouté : « On l’a glissé sous ma porte hier soir. Je n’ai rien dit à ma mère. » **Couper ici.**
 
-**Vérification :** Lorian agit en cessant de se défendre par l’ironie, puis en refusant de répondre sous surveillance ; ce second geste lui coûte une réciprocité que Margaux réclamait. Sans la scène, son refus à elle resterait une supposition et la courtoisie du chapitre 17 serait leur dernier état connu. Commencer au seuil, finir à la sortie du jardin. L’art, le mariage et le mouchoir sont trois temps du même échange, pas trois scènes.
+**Vérification :** Lorian agit en cessant de se défendre par l’ironie, puis en refusant de répondre sous surveillance ; ce second geste lui coûte une réciprocité que Margaux réclamait. Sans la scène, son refus à elle resterait une supposition et la courtoisie du chapitre 17 serait leur dernier état connu. Commencer au seuil, finir à la sortie du jardin. L’art, le mariage et le mouchoir sont trois temps du même échange, pas trois scènes. Le papier se découvre en quelques lignes, dans la voiture.
 
 ## 4. Personnages
 
@@ -77,7 +78,9 @@
 
 - **CRITIQUE — ce que les gardes entendent :** faire coïncider distances, volume des voix et conséquence. Par défaut, Lorian ignore si la question a été entendue ; ne montrer aucun rapport comme un fait. Si un garde l’entend, décider à qui il répond et ce que cette parole change ensuite.
 - **IMPORTANT — trajet du mouchoir :** au [chapitre 17](chapitre17_lorian.md#L56-L70), Lorian l’accepte après un saignement du nez ; rien n’établit comment il revient à Margaux. Option de raccord : Lorian le lui a laissé au moment de quitter le salon. Si on ne veut pas poser ce retour, Margaux offre un autre mouchoir du même lot. Sa quinte actuelle ne doit pas remplacer rétroactivement le saignement de la présentation.
-- **IMPORTANT — suite du mouchoir, auteur seulement :** Lorian le garde. Naelys le trouvera plus tard chez lui, et ce sera le début de sa jalousie ([idées pour plus tard](idees_pour_plus_tard.md)). Ne rien annoncer ici.
+- **CRITIQUE — la copie du billet, auteur seulement :** Sélis l’a prise à la troisième statue le temps de la faire recopier, puis l’a remise en place ; Ism a donc reçu l’original. La copie est de la main de la fausse Mylenne, qui veut isoler Lorian. Seul indice : l’écriture nette, sans rature, comme ses notes au [chapitre 7](chapitre7_oscar.md). Lorian ne peut pas la reconnaître. Il soupçonne d’abord Ism.
+- **IMPORTANT — ce que le geste dit de Margaux :** elle savait en posant sa question. Elle lui a laissé le choix de mentir, puis elle l’a protégé. Relire la scène du jardin avec cette idée.
+- **IMPORTANT — suite du mouchoir, auteur seulement :** Lorian le garde. Naelys le trouvera plus tard chez lui, et ce sera le début de sa jalousie ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)). Ne rien annoncer ici.
 - **IMPORTANT — mariage et Naelys :** l’engagement envers Naelys au [chapitre 20](chapitre20_lorian.md#L114-L132) reste en vigueur. Le baise-main et le sourire ne sont ni un revirement amoureux ni un accord avec les Margath. Margaux avait déjà su négocier pour sa suite ; sa nervosité ici dépend du sujet et des témoins, pas d’une incapacité générale à parler.
 - **IMPORTANT — raccord avec Oscar et Valarya :** le [chapitre 22](chapitre22_oscar.md) se termine chez un homme du Chétif, sans sauvetage montré. Ne pas prêter à Lorian un compte rendu de cet événement ni lui faire réagir à une information qu’il n’a pas reçue. Le jardin suffit au chapitre tel qu’il est proposé.
 - **OPTIONNEL — porte et souvenir :** la porte peut simplement rendre la surveillance sensible. Si elle annonce un témoin précis, ne pas le confirmer du point de vue de Lorian sans indice observable. Si le souvenir d’enfance détourne l’attention de la question de Margaux, le couper : le choix de se taire et la quinte suffisent à la bascule.
@@ -98,4 +101,4 @@
 
 ## 7. Verdict
 
-**PRÊT APRÈS DÉCISIONS.** Une seule scène suffit : Margaux énonce son refus, Lorian refuse le lieu de la confidence sans refuser de l’écouter, et le mouchoir signe un changement de rapport sans régler le mariage. Avant rédaction, fixer ce que l’escorte peut entendre et la continuité du mouchoir.
+**PRÊT APRÈS DÉCISIONS.** Une seule scène suffit : Margaux énonce son refus, Lorian refuse le lieu de la confidence sans refuser de l’écouter, et le mouchoir, qui semblait clore l’échange en douceur, révèle que leur secret circule. Avant rédaction, fixer ce que l’escorte peut entendre et la continuité du mouchoir.

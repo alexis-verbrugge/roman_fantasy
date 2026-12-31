@@ -1,6 +1,6 @@
 # Chapitre 18 — Valarya
 
-**Date :** Jour 13, fin de soirée. Retour en arrière : suite immédiate du chapitre 15. Voir la [chronologie](chronologie.md).
+**Date :** Jour 13, fin de soirée. Retour en arrière : suite immédiate du chapitre 15. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
@@ -34,7 +34,7 @@
 
 **Étapes observables**
 
-1. Valarya se retrouve seule dans le noir. Le fragment ne réagit plus dans sa paume ; sa blessure la gêne encore lorsqu’elle reprend appui. Le repli l’a déplacée, pas soignée, et ne lui offre pas de trajet retour.
+1. Valarya se retrouve seule dans le noir. Le fragment ne réagit plus dans sa paume ; sa blessure la gêne encore lorsqu’elle reprend appui. Le repli l’a déplacée, pas soignée. Elle croit le fragment mort et garde sa pierre éteinte sur elle. **Auteur seulement :** il se réactivera seul au [chapitre 24](chapitre24_valarya.md).
 2. Le premier chandelier s’allume ; elle constate l’absence d’écho et reconnaît, un peu plus loin, l’odeur du Refuge.
 3. Devant un tableau du Père enseignant, elle se rappelle la sécurité qu’elle lui doit. Ne montrer aucun enfant dans le couloir, en personne ou dans un tableau, et ne pas évoquer de remise à Elara.
 4. Elle revient sur son échec : elle n’a pas trouvé Thenros. Elle reprend mentalement la date donnée par Lorian et distingue ce que les registres de Lorian pourraient confirmer de ce qu’un témoin retrouvé par le Refuge pourrait lui apprendre. En préparant son récit, elle bute sur le moment où elle a repris le couteau. À Thenros s’ajoutent ceux du Nord : elle se répète le nom de Sareth. Personne d’autre ne le dira ici si elle ne le fait pas. L’objet de Volem est toujours dans son paquet.
@@ -112,11 +112,11 @@
 
 - **CRITIQUE — ordre et continuité :** un seul retour depuis le chapitre 15. Couloir seule → découverte de Melval → place et Liandro → effondrement → sauvetage et regard du Père. Le garçon apparaît au dernier mouvement ; pas de fille de Berg, de rôle de « clé », de nuit chez Elara ni de lecture du carnet dans cet enchaînement. Cela ne décide pas du sort de ces fils ailleurs dans le roman.
 - **CRITIQUE — chronologie de la suite :** le [plan général](../brouillon/nouvelle_liste_chapitres.txt#L491-L501) prévoyait un départ vers la capitale en fin de chapitre 18 ; la nouvelle chute le reporte. Le [chapitre 21 dans le plan général](../brouillon/nouvelle_liste_chapitres.txt#L526-L536) ne pourra plus introduire Liandro pour la première fois. S’il revient, prévoir une évolution de leur relation plutôt qu’une seconde scène de non-reconnaissance. Ne rien modifier à ces chapitres ici.
-- **IMPORTANT — connaissances :** Valarya n’a pas entendu ce que Tomas a dit aux gardes et n’a pas vu les contrôles du [chapitre 17](chapitre17_lorian.md). Elle peut craindre des représailles contre le personnel, pas donner le nombre de placements ni les présenter comme un fait qu’elle connaît. La date de Thenros reste une piste, pas une localisation actuelle. Elle ignore que son inscription comme « latente » a fait emmener des servantes ; elle pourra l’apprendre plus tard ([idées](idees_pour_plus_tard.md)).
+- **IMPORTANT — connaissances :** Valarya n’a pas entendu ce que Tomas a dit aux gardes et n’a pas vu les contrôles du [chapitre 17](chapitre17_lorian.md). Elle peut craindre des représailles contre le personnel, pas donner le nombre de placements ni les présenter comme un fait qu’elle connaît. La date de Thenros reste une piste, pas une localisation actuelle. Elle ignore que son inscription comme « latente » a fait emmener des servantes ; elle pourra l’apprendre plus tard ([idées](../ideas/idees_pour_plus_tard.md)).
 - **IMPORTANT — durée et lumière :** arrivée en fin de soirée, sans décalage temporel. La lumière propre à Melval ne fait pas du marché un marché de jour : la place se vide et un seul étal termine son service.
 - **OPTIONNEL — magie :** les trois notes et Perce-neige ont des fonctions distinctes et sont conservés. Écarter le liseré mauve par défaut pour privilégier la première impression du Père.
 
-**Décisions bloquantes :** aucune. **À reporter pour la suite :** préciser quand Valarya pourra parler au Père, comment elle apprendra les conséquences au palais et par quel moyen elle repartira sans réutiliser le fragment. **Détail secondaire :** choisir entre Melval et Maelval dans l’ensemble du manuscrit ; cette fiche utilise Melval.
+**Décisions bloquantes :** aucune. **À reporter pour la suite :** préciser quand Valarya pourra parler au Père, comment elle apprendra les conséquences au palais et par quel moyen elle repartira sans réutiliser le fragment. **Décidé :** il se réactive de lui-même et l’éjecte au chapitre 24. **Détail secondaire :** choisir entre Melval et Maelval dans l’ensemble du manuscrit ; cette fiche utilise Melval.
 
 ## 9. Verdict
 

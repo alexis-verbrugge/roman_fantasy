@@ -1,6 +1,6 @@
 # Structure du chapitre 1 — Oscar
 
-**Date :** Jour 0, du soir à la nuit, puis réveil au matin du Jour 1. Voir la [chronologie](chronologie.md).
+**Date :** Jour 0, du soir à la nuit, puis réveil au matin du Jour 1. Voir la [chronologie](../ideas/chronologie.md).
 
 ## Étape 1 avant rédaction
 
@@ -22,7 +22,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 - **Coût :** Oscar s’attire l’hostilité de Tomas, un marchand fortuné qui achemine des ressources au palais et possède le Xelari, et prend conscience de la violence qu’il n’a pas su maîtriser. Aldren met le Xelari à l’abri pour le soigner, mais Tomas promet des représailles.
 - **Conséquence finale :** au réveil, un intendant lui annonce l’assassinat d’Aldren. Oscar doit affronter la disparition de son principal repère alors qu’il a déjà envoyé Draven vers Lorian.
 
-> Oscar évite l’entretien où son père compte lui annoncer une décision importante. Dans la rue, la maltraitance du Xelari fait surgir un flash visuel sans explication et une colère profonde contre l’injustice ; Oscar passe pourtant son chemin, car le sort des Xelaris lui importe peu. Lorsque Tomas lève la main contre Mylenne, Oscar revient et sa rage contenue explose : il frappe le marchand bien au-delà du nécessaire. Draven l’immobilise ; Aldren protège le Xelari et l’emmène au palais pour le soigner, tandis que Tomas promet de se venger. Oscar entend clairement la remarque d’Aldren, puis rentre avec Draven. Après avoir demandé à celui-ci d’aller voir Lorian le lendemain, Oscar apprend au réveil qu’Aldren a été assassiné.
+> Oscar évite l’entretien où son père compte lui annoncer une décision importante. Dans la rue, la maltraitance du Xelari fait surgir un flash visuel sans explication et une colère profonde contre l’injustice ; Oscar passe pourtant son chemin, car le sort des Xelaris lui importe peu. Mylenne, elle, s’arrête et demande son nom au Xelari. Lorsque Tomas lève la main contre elle, Oscar revient et sa rage contenue explose : il frappe le marchand bien au-delà du nécessaire. Draven l’immobilise ; Aldren protège le Xelari et l’emmène au palais pour le soigner, tandis que Tomas promet de se venger. Oscar entend clairement la remarque d’Aldren, puis rentre avec Draven. Après avoir demandé à celui-ci d’aller voir Lorian le lendemain, Oscar apprend au réveil qu’Aldren a été assassiné.
 
 ## Découpage des scènes
 
@@ -69,14 +69,14 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 - **Pourquoi Aldren et Mylenne sont là :** ils font leur promenade habituelle près de la maison d’Aldren ; ils ne cherchent pas l’incident et ne l’ont pas préparé. Leur présence devient crédible parce que la rue choisie par Oscar est précisément leur itinéraire.
 - **Objectif d’Oscar :** continuer son détour sans s’impliquer et rentrer avant que la cour ne remarque son retard.
 - **Obstacle :** Tomas est le propriétaire direct du Xelari. En route pour livrer des ressources au palais, il lui fait tirer dans la boue une charge trop lourde et le maltraite lorsqu’il ralentit. Il n’y a pas de foule organisée : Oscar, Draven, Aldren, Mylenne, Tomas et le Xelari sont directement impliqués, avec quelques passants éloignés.
-- **Déclencheur :** Tomas s’emporte contre Mylenne et lève la main sur elle après avoir maltraité le Xelari.
+- **Déclencheur :** Mylenne s’approche du Xelari et lui demande son nom. Il a trop peur pour répondre ; alors elle lui donne le sien : Mylenne. Tomas ne supporte pas qu’on parle à sa marchandise comme à une personne, ni qu’on le fasse devant témoins. Il s’emporte et lève la main sur elle.
 - **Flash déclenché par la maltraitance :** la scène rappelle à Oscar un souvenir enfoui, mais le lecteur n’en reçoit qu’une image brève et sans contexte — un bras qui s’abat, une silhouette au sol, la boue sombre. Aucun nom, lieu ni explication ne précise ce souvenir. Oscar se met en colère contre l’injustice et sent que le Xelari risque d’être battu à mort, mais son sort personnel lui importe peu et il poursuit d’abord son chemin. Contradiction à laisser visible : il aurait arrêté Tomas pour un cheval battu, mais il passe devant un Xelari. Il s’en aperçoit à peine ; le lecteur, si.
 - **Choix :** quand Tomas lève la main contre Mylenne, Oscar revient malgré le risque d’être reconnu comme prince et d’attirer des conséquences politiques. Il réagit au nom de son vœu de chevalier et à une colère déjà allumée par la scène ; il ne revient pas pour sauver directement le Xelari.
 - **Action d’Oscar :** sa main se referme sur le bras de Tomas avant qu’il ait pleinement identifié ce qui le pousse à intervenir. Il arrête la menace immédiate contre Mylenne, puis la colère afflue dans son sang : un bouillonnement pur, intense et incontrôlable lui donne envie de marteler Tomas de coups. Ses gestes ont quelque chose d’animal : plus de mots, plus de calcul. L’homme apaisé par les bêtes en devient une, sans la bonté qu’il leur prête. Il continue bien après l’avoir neutralisé, lui laissant une pommette contusionnée et la lèvre fendue ; ne pas minimiser la violence d’Oscar ni le ressentiment durable de Tomas.
 - **Geste de Draven :** Draven se place derrière Oscar, contrôle son bras et maintient son cou à l’aide d’une prise martiale pour l’immobiliser sans l’étrangler. La rage d’Oscar retombe alors d’un coup. Oscar touche son pendentif ; le contact l’apaise, sans signe magique.
 - **Geste d’Aldren :** trésorier du royaume, Aldren juge inadmissible qu’un marchand maltraite et détériore ce qu’il transporte. Il s’interpose, fait valoir son autorité et annonce qu’il veut faire bannir Tomas des fournisseurs et marchés royaux. Il prend le Xelari sous sa protection et le raccompagne au palais pour le faire soigner ; cela le met à l’abri immédiatement, sans régler la condition des Xelaris ni garantir la suite.
 - **Réaction de Tomas :** furieux, Tomas ne se soumet pas à la menace d’Aldren et promet que l’affrontement ne restera pas impuni : « J’ai des contacts, conseiller Aldren. Vous n’êtes pas si puissant que cela ! » Il ne peut toutefois empêcher Aldren d’emmener le Xelari ni poursuivre Oscar devant Draven et le prince.
-- **Rôle de Mylenne :** elle ne connaît pas le Xelari. Elle devient malgré elle la cible qui déclenche l’intervention d’Oscar, puis se retrouve au centre de l’affrontement.
+- **Rôle de Mylenne :** elle ne connaît pas le Xelari. Elle déclenche la scène par un choix à elle : demander leur nom à ceux qu’on ne regarde pas. Trois traits la définissent en peu de mots. **Elle demande les noms**, et donne le sien quand on n’ose pas répondre. **Elle connaît par cœur les maximes de son père.** **Elle a les doigts tachés d’encre** : elle tient le carnet d’Aldren pendant leur promenade et dessine dans les marges. Ces traits doivent la rendre vivante et attachante, sans annoncer qu’ils serviront plus tard.
 - **État du Xelari :** il reste trop effrayé pour donner son identité. Oscar ne cherche pas à le réconforter ; c’est Aldren qui le prend en charge et le conduit au palais.
 - **Réaction de Draven :** il défend Oscar en l’arrêtant et en limitant les conséquences immédiates, mais sa priorité morale reste la loi du Guerrier sauveur et la hiérarchie qui asservit les Xelaris.
 
@@ -84,16 +84,16 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 
 1. Oscar emprunte le détour et voit Tomas maltraiter le Xelari, qu’il force à tirer une charge trop lourde.
 2. La scène fait surgir un flash visuel, sans contexte, et une colère profonde contre l’injustice. Oscar pense que le Xelari risque d’être battu à mort, mais son sort lui importe peu ; il continue son chemin.
-3. Tomas s’emporte contre Mylenne et lève la main sur elle.
+3. Derrière lui, Oscar entend Mylenne demander son nom au Xelari. Celui-ci se tait, terrifié. Elle lui donne le sien. Oscar s’aperçoit que la question ne lui était pas venue. Tomas s’emporte contre elle et lève la main.
 4. Oscar revient malgré le risque d’être reconnu. Il saisit le bras de Tomas et interrompt son geste.
 5. La colère contenue explose : Oscar martèle Tomas de coups alors que celui-ci est déjà neutralisé.
 6. Draven immobilise Oscar par derrière en contrôlant son bras et son cou. La rage retombe d’un coup ; Oscar touche son pendentif et retrouve son calme.
 7. Aldren s’interpose, annonce qu’il fera bannir Tomas des fournisseurs royaux et prend le Xelari sous sa protection pour le conduire au palais et le faire soigner.
 8. Tomas, furieux, menace Aldren : « J’ai des contacts, conseiller Aldren. Vous n’êtes pas si puissant que cela ! » Il ne cède pas verbalement, mais ne peut empêcher Aldren d’emmener le Xelari.
-9. Aldren dit à Oscar, qui entend clairement la phrase : « Ce n’est pas parce que le plus puissant parle le premier qu’il dit vrai. » Oscar n’en comprend pas encore la portée, mais s’en souviendra plus tard. Mylenne est à côté et l’entend aussi ; le montrer d’un geste ou d’un regard, sans insister.
+9. Aldren dit à Oscar, qui entend clairement la phrase : « Ce n’est pas parce que le plus puissant parle le premier qu’il dit vrai. » Oscar n’en comprend pas encore la portée, mais s’en souviendra plus tard. Mylenne, à côté, en articule la fin en silence, avec un demi-sourire : elle l’a entendue cent fois. Oscar le remarque. Une seule phrase, sans commentaire.
 10. Draven part avec Oscar vers le palais. Oscar garde la sensation de sa colère et la honte de ses coups, sans savoir ce qui a rendu sa rage si violente.
 
-**Conseil :** garder une progression continue — maltraitance et flash, choix de passer son chemin, menace contre Mylenne, intervention réflexe, déferlement de rage, immobilisation par Draven, puis prise en charge du Xelari par Aldren. Le flash doit intriguer sans expliquer le passé d’Oscar ; sa colère vise l’injustice, pas une compassion déjà construite pour le Xelari.
+**Conseil :** garder une progression continue — maltraitance et flash, choix de passer son chemin, question de Mylenne au Xelari, menace contre elle, intervention réflexe, déferlement de rage, immobilisation par Draven, puis prise en charge du Xelari par Aldren. Le flash doit intriguer sans expliquer le passé d’Oscar ; sa colère vise l’injustice, pas une compassion déjà construite pour le Xelari.
 
 ### Scène 3 — Le retour impossible et Lorian
 
@@ -121,7 +121,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 7. Il demande à Draven d’aller chercher Lorian le lendemain et de le ramener à une heure précise dans un lieu convenu, lié à une anecdote de leur passé : « Il comprendra. »
 8. Draven accepte avec réticence, car il connaît très bien Lorian mais méprise sa faiblesse et son admiration pour les Xelaris.
 9. Draven ajoute qu’Oscar n’est pas obligé de faire cet effort et qu’il aurait sans doute préféré avoir un frère comme lui ; Oscar reste marqué par cette remarque.
-10. Draven part préparer sa visite auprès de Lorian. Oscar s’assoupit rapidement, quelques heures plus tard, avec le souvenir de ses coups et la sensation d’être enfermé dans son propre royaume.
+10. Draven part préparer sa visite auprès de Lorian. Oscar ne s’endort que quelques heures plus tard, avec le souvenir de ses coups et la sensation d’être enfermé dans son propre royaume. Ne pas dire ce qu’il a fait entre-temps : la narration saute ces heures, sans le signaler.
 
 **Conseil :** faire passer la pensée d’Oscar par des gestes, des portes, des regards et des décisions. Éviter une longue réflexion abstraite sur son avenir.
 
@@ -131,6 +131,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 
 - **Lieu :** chambre d’Oscar.
 - **Moment :** réveil au matin du Jour 1.
+- **Réveil :** Oscar émerge d’un cauchemar sanguinaire où quelque chose, en lui ou à sa place, frappait. Il lui en reste des images sans ordre, une étrange migraine et des mains qui tremblent. Il met cela sur le compte de sa colère de la veille.
 - **Déclencheur :** les cloches incessantes réveillent Oscar ; un intendant entre ensuite pour lui transmettre un message officiel.
 - **Objectif d’Oscar :** comprendre pourquoi le palais est en deuil et ce qui est arrivé à Aldren.
 - **Information révélée :** Aldren a été assassiné. Le meurtrier et les circonstances restent inconnus.
@@ -140,7 +141,7 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 
 #### Étapes d’action
 
-1. Les cloches incessantes réveillent Oscar.
+1. Les cloches incessantes arrachent Oscar à un cauchemar sanguinaire. Une étrange migraine lui serre le crâne. Il regarde ses mains : elles tremblent.
 2. Un intendant entre et transmet le message officiel : Aldren a été victime d’un meurtre sanglant et la ville est en deuil.
 3. L’intendant précise que le rapport officiel mentionne plusieurs coups de couteau à l’abdomen, sans nommer de suspect.
 4. Oscar se rappelle le flash de la veille — un bras qui s’abat, une silhouette au sol, la boue sombre — et la rage qui avait suivi ; il ne parvient pas à la retrouver.
@@ -173,7 +174,7 @@ Les transitions doivent être causées par une décision, un objet ou une consé
 | Oscar | Focal ; évite l’entretien royal, intervient contre Tomas, pense à Lorian et reçoit l’annonce du meurtre. |
 | Aldren | Ancien professeur d’Oscar, trésorier du royaume et homme de lettres ; il s’interpose contre Tomas, veut l’exclure des marchés royaux et prend le Xelari sous sa protection pour le conduire au palais et le faire soigner. Il devient ensuite le repère perdu d’Oscar. |
 | Draven | Ami d’enfance issu d’une famille noble proche ; chevalier de la garde royale et jeune capitaine. Il taquine Oscar avec respect, prend en charge les démarches qu’il évite et défend la hiérarchie envers les Xelaris les plus faibles. |
-| Mylenne | Fille d’Aldren et témoin normale de la scène ; elle réagit comme elle-même, sans élément d’identité à dissimuler. |
+| Mylenne | Fille d’Aldren. Elle demande son nom au Xelari et provoque ainsi la colère de Tomas. Doigts tachés d’encre, dessins dans les marges du carnet de son père, dont elle connaît les maximes par cœur. Elle est pleinement elle-même, sans élément à dissimuler. |
 | Xelari exploité | Rend l’oppression visible et montre les limites de l’intervention d’Oscar. |
 | Tomas | Marchand fortuné et propriétaire du Xelari ; représente la violence ordinaire soutenue par le statut social. |
 | Intendant | Annonce la mort et porte la première version officielle. |
@@ -201,6 +202,7 @@ Les transitions doivent être causées par une décision, un objet ou une consé
 - **Aldren / Tomas :** Aldren annonce son intention d’exclure Tomas des fournisseurs royaux ; Tomas réplique qu’il a des contacts et menace de rendre l’affrontement impuni.
 - **Aldren / Draven :** tentative de reprendre le contrôle de la scène contre défense de la loi du Guerrier sauveur.
 - **Oscar / Draven à propos de Lorian :** demande simple, révélant qu’Oscar veut parler à son frère mais n’ose pas y aller lui-même.
+- **Mylenne / le Xelari :** deux répliques au plus. Elle demande son nom ; il se tait ; elle donne le sien. C’est la seule personne de la scène qui s’adresse à lui.
 - **Intendant / Oscar :** annonce brève, première version officielle et réaction d’Oscar.
 
 Chaque dialogue important doit modifier une relation, une décision ou un rapport de force. Ne pas expliquer le Talisman dans ce chapitre : il est encore en possession d’Aldren.
@@ -208,7 +210,8 @@ Chaque dialogue important doit modifier une relation, une décision ou un rappor
 ## Secrets à préserver
 
 - Oscar ignore que le roi compte le désigner comme héritier du trône ; ne pas révéler cette décision au lecteur avant l’annonce publique lors de la cérémonie.
-- Mylenne est encore elle-même dans ce chapitre. Aucun remplacement, aucune fausse identité et aucun indice de ce type ne doivent apparaître ici.
+- **Le cauchemar et la migraine, auteur seulement :** Oscar n’a pas tué Aldren. Ces signes doivent seulement permettre au lecteur de le soupçonner, tout de suite ou à la relecture. Oscar n’établit aucun lien avec le meurtre, et le mot « bête » n’est pas prononcé. La suite est dans la [trame de l’enquête](../ideas/enquete.md). **Les heures manquantes :** après le départ de Draven, Oscar est ressorti. Il est retourné à l’écurie par la rue basse, encore taché du sang de Tomas, et ne s’en souvient pas. Hanno l’a croisé en chemin ([chapitre 16](chapitre16_oscar.md)) ; un palefrenier l’a vu à l’écurie à l’heure du meurtre. Ces deux témoins se contredisent en apparence et finissent par l’innocenter.
+- Mylenne est encore elle-même dans ce chapitre. Aucun remplacement, aucune fausse identité et aucun indice de ce type ne doivent apparaître ici. Ses traits se lisent ici comme de simples habitudes. **Auteur seulement :** ce sont eux que la change-peau ne saura pas reproduire (chapitres [7](chapitre7_oscar.md) et [16](chapitre16_oscar.md), puis [idées pour plus tard](../ideas/idees_pour_plus_tard.md)).
 - Le change-peau et Valorent ne doivent pas être révélés.
 - Le meurtre d’Aldren reste irrésolu.
 - La malédiction d’Oscar ne produit aucun signe dans ce chapitre ; le pendentif n’est qu’un objet-tic jusqu’à son activation ultérieure.
@@ -262,14 +265,14 @@ Les questions ci-dessous servent à verrouiller la mise en scène avant la réda
 - Le Xelari ne tente rien de particulier : il piétine dans la boue en tirant une charge très lourde, sous les exigences de son maître. Il est épuisé.
 - La maltraitance rappelle à Oscar un souvenir enfoui, rendu au lecteur par un flash visuel bref et sans contexte : un bras qui s’abat, une silhouette au sol, la boue sombre. Aucun nom, lieu ni explication ne révèle l’origine de l’image.
 - Oscar se met profondément en colère contre l’injustice et sent que le Xelari risque d’être battu à mort, mais il se fiche assez de son sort pour continuer d’abord son chemin. Il ne revient pas pour sauver directement le Xelari.
-- Tomas s’emporte et lève la main contre Mylenne. Oscar revient malgré le risque d’être reconnu ; il saisit le bras de Tomas pour arrêter le geste.
+- Mylenne demande son nom au Xelari, puis lui donne le sien. Tomas s’emporte et lève la main contre elle. Oscar revient malgré le risque d’être reconnu ; il saisit le bras de Tomas pour arrêter le geste.
 - La colère contenue d’Oscar explose ensuite en un bouillonnement pur, intense et incontrôlable. Il martèle Tomas de coups alors que celui-ci est déjà neutralisé.
 - Draven se place derrière Oscar, contrôle son bras et maintient son cou à l’aide d’une prise martiale pour l’immobiliser sans l’étrangler. La rage retombe d’un coup ; Oscar touche son pendentif et s’apaise.
 - Aldren, trésorier du royaume, juge inadmissible qu’un marchand maltraite et détériore ce qu’il transporte. Il veut faire bannir Tomas des fournisseurs et marchés royaux, prend le Xelari sous sa protection et le raccompagne au palais pour le faire soigner.
 - Furieux, Tomas promet que l’affrontement ne restera pas impuni : « J’ai des contacts, conseiller Aldren. Vous n’êtes pas si puissant que cela ! » Il menace, mais ne peut empêcher Aldren d’emmener le Xelari ni poursuivre Oscar devant Draven et le prince.
 - Oscar entend clairement la remarque d’Aldren : « Ce n’est pas parce que le plus puissant parle le premier qu’il dit vrai. » Il n’en comprend pas encore la portée, mais la retiendra pour plus tard.
 - Draven part avec Oscar vers le palais ; Aldren emmène le Xelari pour le soigner.
-- Mylenne ne connaît pas le Xelari ; elle devient malgré elle la cible qui déclenche l’intervention d’Oscar.
+- Mylenne ne connaît pas le Xelari ; c’est en lui parlant qu’elle devient la cible de Tomas et déclenche l’intervention d’Oscar.
 - La relation privilégiée entre Oscar et Draven contraste avec le comportement de Draven envers les Xelaris les plus faibles.
 
 ### Questions restantes sur la scène du Xelari

@@ -1,10 +1,10 @@
 # Chapitre 22 — Oscar
 
-**Date :** Jour 17, en journée. Voir la [chronologie](chronologie.md).
+**Date :** Jour 17, en journée. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
-- **Intrigue :** vérifier le premier dépôt rural indiqué par la quittance et le témoignage de Tomas au [chapitre 19](chapitre19_oscar.md), puis atteindre un premier interlocuteur : un homme cicatrisé qui reçoit au nom du Chétif. Walder, le Chétif, n’apparaît pas encore. Oscar croit se rapprocher de l’homme qui a fait tuer Aldren pour obtenir le Talisman.
+- **Intrigue :** vérifier le premier dépôt rural indiqué par Hanno et par Tomas au [chapitre 19](chapitre19_oscar.md), puis atteindre un premier interlocuteur : un homme cicatrisé qui reçoit au nom du Chétif. Walder, le Chétif, n’apparaît pas encore. Oscar croit se rapprocher de l’homme qui a fait tuer Aldren pour obtenir le Talisman.
 - **Évolution d’Oscar :** il maintient Draven à l’écart sans aborder le fond de leur conflit. Lui qui respire mieux loin du palais doit ensuite laisser Valorent parler pour lui et accepter d’être jugé sans son titre.
 - **Conséquence :** Oscar obtient une audience sous couverture, pas une admission dans le Syndicat, une preuve sur Aldren ou une piste confirmée sur Valarya.
 - **Question laissée au lecteur :** Qui est l’homme cicatrisé, et mènera-t-il Oscar au Chétif ? Qu’attend-il de ces recrues, et jusqu’où connaît-il déjà la Flèche ?
@@ -31,7 +31,7 @@
 - **Utilité de chaque personnage :** Oscar confirme la destination et choisit la couverture ; Valorent propose une autre manière d’approcher le dépôt ; Garran rend visible l’appui encombrant des Margath ; Draven donne un coût au départ.
 - **Objectif immédiat du personnage focal :** rejoindre le premier lieu corroboré sans annoncer au village que l’héritier enquête en personne.
 - **Obstacle ou conflit :** le nom royal peut fermer les portes ; l’Épée le rend reconnaissable ; Garran tolère mal l’idée de passer pour un subalterne.
-- **Action principale :** Oscar reprend le détail du dépôt qu’il tient de Tomas et de la quittance. À l’approche du village, Valorent lui donne une tenue ordinaire et présente la bague illusoire comme une aide à la couverture, pas comme une garantie.
+- **Action principale :** Oscar reprend le détail du dépôt qu’il tient de Hanno et de Tomas. À l’approche du village, Valorent lui donne une tenue ordinaire et présente la bague illusoire comme une aide à la couverture, pas comme une garantie.
 - **Choix effectué :** Oscar suit le premier recoupement plutôt que d’inspecter les villages apparemment vides. Il accepte de se faire présenter comme recrue et garde l’Épée hors de vue.
 - **Information révélée, cachée ou mal interprétée :** Draven a demandé à venir ; Oscar n’a pas cédé ni abordé avec lui ses omissions sur Thenros. L’appui de Lord et Lady Margath explique la présence de Garran sans leur transférer le mandat d’enquête. Le pouvoir précis de la bague reste à fixer.
 - **Évolution émotionnelle :** soulagement loin de la capitale, gêne au souvenir de Draven, dégoût devant les vantardises de Garran, puis concentration à la vue du village.
@@ -41,7 +41,7 @@
 
 **Étapes observables**
 
-1. Ouvrir à cheval. En reprenant la quittance, Oscar se rappelle la demande pressante de Draven et son propre refus, sans rejouer la mise à l’écart du chapitre 16. Une phrase rappelle ce qu’il vient chercher : l’homme à qui Rendel voulait vendre le Talisman et qui, selon lui, a commandité le meurtre. Seul avec le pas de sa monture, il respire mieux qu’au palais et retrouve un instant la vie qu’il voulait : une route, des bêtes, personne à qui répondre.
+1. Ouvrir à cheval. En se répétant les mots de Hanno, Oscar se rappelle la demande pressante de Draven et son propre refus, sans rejouer la mise à l’écart du chapitre 16. Une phrase rappelle ce qu’il vient chercher : l’homme à qui Rendel voulait vendre le Talisman et qui, selon lui, a commandité le meurtre. Seul avec le pas de sa monture, il respire mieux qu’au palais et retrouve un instant la vie qu’il voulait : une route, des bêtes, personne à qui répondre.
 2. Garran vante les châtiments infligés à des Xelaris qui tentaient de quitter le Fort. N’en retenir qu’une allusion : la désinvolture et la nausée d’Oscar importent plus que le récit des sévices. Oscar coupe court.
 3. Le trio aperçoit des maisons sans signe de vie, puis la fumée du village recherché. Oscar entend l’Épée sous son enveloppe et croit discerner un mouvement sur la route sans pouvoir le confirmer. Garran tousse et se plaint de l’air.
 4. Valorent propose de ne pas s’arrêter dans les hameaux traversés. Il connaît la route mieux qu’Oscar ne s’y attendait et l’explique par ses voyages pour la Couronne. Oscar maintient la destination faute d’indice vérifiable ailleurs et rappelle le signe à chercher sur le dépôt.
@@ -121,7 +121,7 @@
 
 - **Route et village :** la boue et l’air métallique sur la route ; la fumée et un signe de vie ordinaire au village. Ni les hameaux vus de loin ni la toux ne suffisent à diagnostiquer la corruption.
 - **Pouvoir et objets :** quitter le palais soulage Oscar, mais son Épée emporte avec lui une part de sa visibilité royale. Distinguer la tenue, le nom emprunté et la bague : aucun des trois ne garantit seul l’anonymat. Ne pas confondre le crépitement de l’Épée avec les éclairs inhabituels observés près du Talisman.
-- **Dépôt et salle d’entretien :** faire reconnaître le signe grâce à la quittance, puis marquer un déplacement net. Dans la salle, l’autorité du Chétif passe par ceux qui attendent sa parole, pas par un effet magique confirmé.
+- **Dépôt et salle d’entretien :** faire reconnaître le signe décrit par Hanno, puis marquer un déplacement net. Dans la salle, l’autorité du Chétif passe par ceux qui attendent sa parole, pas par un effet magique confirmé.
 
 | Échange | Objectifs et sujet apparent | Information cachée, sous-texte et bascule |
 | --- | --- | --- |
@@ -132,12 +132,12 @@
 
 ## 8. Cohérence et questions
 
-- **CRITIQUE — raccord d’enquête :** partir du premier dépôt corroboré au [chapitre 19](chapitre19_oscar.md), pas du second village rapporté par ouï-dire. Le relais du marché de la Corne reste distinct de celui du village. Oscar ne connaît toujours que le surnom du Chétif : le nom de Walder n’est pas donné ici.
-- **CRITIQUE — suite de l’enquête, auteur seulement :** l’effondrement de la théorie d’Oscar, la chute de Mylenne et le souvenir du cheval sont décrits dans les [idées pour plus tard](idees_pour_plus_tard.md). Ne rien en annoncer ici. La phrase sur Rendel crée un premier doute, pas une révélation : le Chétif n’a appris l’existence du Talisman qu’après le meurtre, et c’est Walder qui le dira plus tard.
+- **CRITIQUE — raccord d’enquête :** partir du premier dépôt corroboré au [chapitre 19](chapitre19_oscar.md), pas du second village rapporté par ouï-dire. Hanno, le porteur du marché de la Corne, reste distinct de celui du village. Oscar ne connaît toujours que le surnom du Chétif : le nom de Walder n’est pas donné ici.
+- **CRITIQUE — suite de l’enquête, auteur seulement :** l’effondrement de la théorie d’Oscar, la chute de Mylenne et le souvenir du cheval sont décrits dans les [idées pour plus tard](../ideas/idees_pour_plus_tard.md). Ne rien en annoncer ici. La phrase sur Rendel crée un premier doute, pas une révélation : le Chétif n’a appris l’existence du Talisman qu’après le meurtre, et c’est Walder qui le dira plus tard.
 - **CRITIQUE — le vrai commanditaire, auteur seulement :** Oscar croit faire face au commanditaire du meurtre alors que celui-ci, Valorent, se tient à ses côtés et mène l’échange. Cette ironie ne doit apparaître qu’à la relecture. Valorent a intérêt à ce que la piste du Chétif dure ; ne montrer que sa compétence et son humour.
 - **CRITIQUE — incognito et magie :** au [chapitre 16](chapitre16_oscar.md), l’Épée a déjà été vue en public avec Oscar. Si le relais reconnaît le prince, son silence doit avoir une raison et une conséquence. S’il ne reconnaît que l’étrangeté de l’arme, ne pas expliquer après coup que la bague a automatiquement effacé le risque.
-- **CRITIQUE — raccord Valarya, auteur seulement :** à la fin du [chapitre 24](chapitre24_valarya.md), des hommes du Chétif capturent Valarya à Caelun et la livrent ici. Oscar et elle se reverront donc à cet endroit. Ne rien annoncer dans ce chapitre. La nuit de la capture doit s’accorder avec la durée de l’entretien d’Oscar ([idées pour plus tard](idees_pour_plus_tard.md)).
-- **IMPORTANT — continuité des personnages :** retenir **Valorent** et prendre **Garran** comme identification de travail, d’après la [fiche de Lorian](../intrigues/lorian.md#L3-L13). Le soutien de Lord et Lady Margath ne précise pas à lui seul qui peut donner des ordres à Oscar. Draven reste écarté de l’enquête de terrain, sans destitution. Ne pas transposer sa présence ni celle de Mylenne et de Kuthor depuis l’autre brouillon. **Auteur seulement :** Garran pourrait être l’aîné Margath qu’Ism fera assassiner ([idées pour plus tard](idees_pour_plus_tard.md)) ; à confirmer.
+- **CRITIQUE — raccord Valarya, auteur seulement :** à la fin du [chapitre 24](chapitre24_valarya.md), des hommes du Chétif capturent Valarya à Caelun et la livrent ici. Oscar et elle se reverront donc à cet endroit. Ne rien annoncer dans ce chapitre. La nuit de la capture doit s’accorder avec la durée de l’entretien d’Oscar ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)).
+- **IMPORTANT — continuité des personnages :** retenir **Valorent** et prendre **Garran** comme identification de travail, d’après la [fiche de Lorian](../intrigues/lorian.md#L3-L13). Le soutien de Lord et Lady Margath ne précise pas à lui seul qui peut donner des ordres à Oscar. Draven reste écarté de l’enquête de terrain, sans destitution. Ne pas transposer sa présence ni celle de Mylenne et de Kuthor depuis l’autre brouillon. **Auteur seulement :** Garran pourrait être l’aîné Margath qu’Ism fera assassiner ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)) ; à confirmer.
 - **IMPORTANT — secrets et fausses pistes :** la réputation de la Flèche est un indice sur la compétence de Valorent, pas une révélation de ses intentions. L’Épée, la bague, les perceptions d’Oscar et le pouvoir de substitution doivent rester distincts. Aucune preuve neuve contre Nutson ; l’implication du Syndicat dans le meurtre n’est pas établie.
 - **OPTIONNEL — symptômes de route :** garder une toux chez Garran et une perception incertaine chez Oscar, sans répéter la séquence des villages vidés du chapitre 3. Si l’air métallique doit devenir un indice, en fixer la cause côté auteur avant de multiplier les manifestations.
 
@@ -154,7 +154,7 @@
 
 **Détails secondaires**
 
-1. Nommer le village et choisir un seul signe de dépôt compatible avec la quittance et le souvenir de Tomas. Les deux recrues n’ont besoin de noms de code à l’écran que si le relais les demande.
+1. Nommer le village et choisir un seul signe de dépôt compatible avec les récits de Hanno et de Tomas. Les deux recrues n’ont besoin de noms de code à l’écran que si le relais les demande.
 
 ## 9. Verdict
 

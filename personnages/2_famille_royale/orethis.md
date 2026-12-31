@@ -1,0 +1,31 @@
+# Orethis
+
+**Rôle :** secondaire majeure, origine cachée des deux malédictions  
+**Statut :** reine, mère d’Oscar et de Lorian  
+**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 5](../../plan/chapitre5_lorian.md), [ch. 10](../../plan/chapitre10_oscar.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 20](../../plan/chapitre20_lorian.md) ; en retrait au [ch. 17](../../plan/chapitre17_lorian.md)
+
+## Portrait
+
+Voile noir et visage impassible en public ; gestes précis et tendres au chevet de Lorian. Elle porte un pendentif qui chauffe anormalement pendant le rituel ([ch. 5](../../plan/chapitre5_lorian.md)). Elle ne ment pas toujours : elle se tait, ou promet plus qu’elle ne tient.
+
+## Motivations
+
+- **Veut :** garder Lorian en vie et loin du Nord ; sauver les apparences.
+- **Cache :** le transfert de Thenros, et surtout sa propre responsabilité.
+- **Contradiction :** elle soulage ses fils d’un mal dont elle est la cause.
+
+## Relations
+
+- **[Lorian](../1_protagonistes/lorian.md) :** sa préférence est nette ; elle le soigne elle-même.
+- **[Oscar](../1_protagonistes/oscar.md) :** elle lui a donné son pendentif. Leur lien est presque absent des fiches.
+- **[Lady Margath](../4_maison_margath/lady_margath.md) :** rivalité ancienne, ouverte au [ch. 11](../../plan/chapitre11_lorian.md).
+
+## Suite prévue
+
+Décidé : elle est à l’origine de la maladie de Lorian et de la bête d’Oscar. À choisir : pacte volontaire ou piège.
+
+## À développer
+
+- **Dans les chapitres actuels (priorité haute) :** aucune scène ne la montre avec Oscar seul. Au [ch. 4](../../plan/chapitre4_oscar.md), elle lui signale le vol du Talisman en une réplique : y ajouter un regard ou un geste vers le pendentif qu’il cache.
+- **Dans la suite :** la révélation doit la montrer coupable **et** aimante. Prévoir le moment où un des fils refuse le soin.
+- **À décider :** pacte ou piège, lien avec Valorent, ce que sait le roi.

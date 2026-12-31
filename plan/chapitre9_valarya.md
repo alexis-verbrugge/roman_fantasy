@@ -1,24 +1,24 @@
 # Chapitre 9 — Valarya
 
-**Date :** Jour 8, en journée. Valarya est admise au palais le soir. Voir la [chronologie](chronologie.md).
+**Date :** Jour 8, en journée. Valarya est admise au palais le soir. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
 - **Rôle dans l’intrigue :** déplacer l’enquête de Valarya des abords de la capitale vers ses quartiers populaires et lui donner une première piste concrète, mais trompeuse, sur la disparition de Thenros.
 - **Évolution de Valarya :** sa maîtrise de chasseresse se fissure face à la violence infligée aux Xelaris. Elle ressent une réaction physique qu’elle ne comprend pas et choisit néanmoins de continuer sous couverture.
-- **Conséquence qui prépare la suite :** une conversation de gardes lui fait attribuer à tort le sort de Thenros au prince Lorian. Convaincue que Lorian a manigancé sa disparition, Valarya se dirige vers les quartiers hauts et décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour l’approcher et découvrir où se trouve Thenros.
-- **Question laissée au lecteur :** quel rôle Lorian a-t-il réellement joué dans le sort de Thenros, et comment la rumeur déformée des gardes va-t-elle conduire Valarya à se tromper ?
+- **Conséquence qui prépare la suite :** une ligne de registre vraie, mais mal lue, lui fait attribuer à tort le sort de Thenros au prince Lorian. Convaincue qu’il a manigancé sa disparition, Valarya décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour l’approcher et découvrir où se trouve Thenros.
+- **Question laissée au lecteur :** quel rôle Lorian a-t-il réellement joué dans le sort de Thenros, et qui, dans les appartements princiers, a signé l’ordre qui l’a fait sortir ?
 
 ## 2. Colonne vertébrale
 
 - **Objectif du personnage focal :** retrouver Thenros ou obtenir une piste fiable sur sa disparition.
 - **Besoin ou désir profond :** sauver son mentor et donner un sens à son impuissance face aux violences faites aux Xelaris.
 - **Obstacle principal :** elle est nouvelle dans la capitale, doit préserver sa couverture et dépend de Tomas, un intermédiaire du Syndicat persuadé qu’elle l’a empoisonné.
-- **Choix décisif :** plutôt que de vérifier plusieurs pistes, elle interprète les propos déformés des gardes comme une preuve que Lorian a manigancé la disparition de Thenros ; elle décide de se rapprocher de lui en utilisant son alibi de Xelari « spéciale » livrée au palais.
-- **Coût du choix :** elle transforme une rumeur en certitude, risque de compromettre son infiltration et se dirige vers un prince sans savoir ce qu’il peut lui faire.
+- **Choix décisif :** plutôt que de vérifier plusieurs pistes, elle lit dans un ordre venu des « appartements princiers » la preuve que Lorian a manigancé la disparition de Thenros ; elle décide de se rapprocher de lui en utilisant son alibi de Xelari « spéciale » livrée au palais.
+- **Coût du choix :** elle transforme un document incomplet en certitude, risque de compromettre son infiltration et se dirige vers un prince sans savoir ce qu’il peut lui faire.
 - **Conséquence finale :** Valarya quitte le chapitre persuadée que Lorian est responsable de la disparition de Thenros et qu’il sait où il se trouve. Elle avance vers les quartiers hauts pour infiltrer le palais sous son alibi.
 
-> Valarya veut retrouver Thenros, mais ne dispose que d’informations lacunaires et doit rester cachée. Elle prend les ragots déformés des gardes pour la vérité et décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour approcher Lorian.
+> Valarya veut retrouver Thenros, mais ne dispose que d’informations lacunaires et doit rester cachée. Elle tire une conclusion fausse d’un ordre authentique et décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour approcher Lorian.
 
 ## 3. Développement des scènes
 
@@ -85,17 +85,17 @@
 - **Fonction :** mettre Valarya en danger sous sa couverture, montrer la dépendance réciproque qui l’unit à Tomas et établir que des membres du Syndicat les ont repérés.
 - **Lieu et moment :** rue fréquentée des quartiers hauts, proche d’un poste de garde ; Valarya reste dans l’espace public, sans entrer dans les geôles ni le palais. Au cours de la même sortie.
 - **Point de vue :** Valarya.
-- **Personnages présents :** Valarya, Tomas, les passants et des membres du Syndicat qui les repèrent sans avoir le temps d’agir.
+- **Personnages présents :** Valarya, Tomas, Idrel et la patrouille qui l’emmène, les passants et des membres du Syndicat qui les repèrent sans avoir le temps d’agir.
 - **Utilité de chaque personnage :** Valarya veut poursuivre son enquête tout en protégeant sa couverture ; Tomas joue son propriétaire brutal pour décourager les soupçons, tout en profitant de l’occasion pour l’humilier ; les membres du Syndicat observent leur passage et créent une menace différée.
 - **Objectif immédiat du personnage focal :** poursuivre le trajet avec Tomas sans compromettre leur couverture ni se faire arrêter.
 - **Obstacle ou conflit :** la couverture de passeur de Xelaris exige que Tomas paraisse exercer son autorité sur Valarya ; elle déteste être touchée et riposte presque aussitôt. Tomas a repéré un observateur et prend plaisir à l’humilier sous ce prétexte. À l’approche d’une patrouille, il ravale un haut-le-cœur. Il croit que, si Valarya est arrêtée, il mourra faute d’antidote. Il risque par ailleurs que l’infiltration remonte jusqu’à son autorisation de fournisseur.
 - **Action principale :** Tomas joue le propriétaire brutal après avoir repéré un observateur ; il saisit ou frappe Valarya, qui lui écrase presque aussitôt le pied. Le cri attire les regards dans une rue où les patrouilles sont nombreuses, mais personne ne les interrompt sur-le-champ : Tomas improvise que son pied a heurté un rocher. Des membres du Syndicat repèrent le duo, mais ne peuvent intervenir avant qu’il poursuive son chemin.
 - **Choix effectué :** Valarya maintient sa couverture et poursuit la route avec Tomas, tout en le menaçant à voix basse. Elle dépend de lui pour avancer dans la ville ; lui croit dépendre d’elle pour obtenir l’antidote et protège aussi son commerce en évitant un contrôle.
 - **Information révélée, cachée ou mal interprétée :** leur couverture tient pour l’instant, mais des membres du Syndicat les ont repérés. Ils n’ont pas le temps d’agir ; on ignore encore quand ou comment ils pourront intervenir.
-- **Évolution émotionnelle :** la tension de la couverture renforce leur rapport de force réciproque. Tomas masque son inquiétude sous la brutalité ; Valarya reprend sa route sans céder à son humiliation.
+- **Évolution émotionnelle :** la tension de la couverture renforce leur rapport de force réciproque. Tomas masque son inquiétude sous la brutalité ; Valarya reprend sa route sans céder à son humiliation. Le silence d’Idrel la touche plus que les coups de Tomas : il l’a protégée alors qu’elle ne peut rien pour lui.
 - **Élément à décrire :** le regard de l’observateur, le contact que Valarya repousse presque aussitôt, le plaisir de Tomas à l’humilier sous couvert de sa mise en scène, puis son cri quand elle lui écrase le pied. La foule et les patrouilles tournent leur attention vers eux ; Tomas improvise l’histoire du rocher avec assez de sang-froid pour éviter une intervention immédiate. Un signe discret révèle que des membres du Syndicat les ont remarqués.
-- **Conséquence qui lance la scène suivante :** Valarya et Tomas poursuivent leur trajet dans la rue fréquentée ; sans s’arrêter, Valarya se retrouve à portée des gardes qui discutent de l’incident de l’atelier.
-- **Dernière image de la scène :** le duo s’éloigne sous le regard des membres du Syndicat, qui n’ont pas encore pu les arrêter ni les aborder.
+- **Conséquence qui lance la scène suivante :** Tomas doit déclarer la perte de son convoi et sa nouvelle livraison ; il conduit Valarya au comptoir où l’on enregistre les mouvements de Xelaris.
+- **Dernière image de la scène :** le duo s’éloigne sous le regard des membres du Syndicat, qui n’ont pas encore pu les arrêter ni les aborder. Valarya marche sans se retourner vers Idrel.
 
 **Étapes d’action observables :**
 
@@ -105,44 +105,45 @@
 4. Son cri attire les regards ; les patrouilles nombreuses rendent la situation dangereuse, mais personne ne les interrompt immédiatement.
 5. Tomas improvise : « Laissez, j’ai heurté un rocher. Tout va bien. » Il tient sa voix devant les témoins ; une fois leur attention détournée, il s’essuie les paumes sur son manteau. Il croit qu’une arrestation lui ferait perdre sa seule chance de survivre ; il évite aussi de compromettre son commerce.
 6. Elle le menace à voix basse : « Je peux raccourcir ton agonie. » Leur rapport de force reste réciproque : elle dépend de lui pour circuler et obtenir des informations ; lui se croit à sa merci.
+7. Une patrouille ramène un fugitif enchaîné : c’est Idrel, qui lui a donné son nom la veille. Un garde lui demande à qui il appartient ; son collier ne porte aucune marque. Tomas cesse de respirer. Idrel regarde Tomas, puis Valarya, et répond qu’il ne sait plus. On l’emmène vers les geôles. Un mot de lui aurait suffi à les perdre. Valarya ne bouge pas ; elle sait maintenant ce que valait la liberté qu’elle lui a donnée.
 
-**Vérification de la scène :** Valarya maintient sa couverture après la scène brutale de Tomas et poursuit son trajet malgré le risque d’arrestation. Les membres du Syndicat l’ont repérée, sans pouvoir agir immédiatement. La scène se termine avant le dialogue des gardes, qui fera monter la pression et déclenchera sa décision d’approcher Lorian.
+**Vérification de la scène :** Valarya maintient sa couverture après la scène brutale de Tomas et poursuit son trajet malgré le risque d’arrestation. Les membres du Syndicat l’ont repérée, sans pouvoir agir immédiatement. La scène se termine avant le comptoir, où une ligne de registre déclenchera sa décision d’approcher Lorian.
 
-### Scène 4 — Les rumeurs de l’atelier
+### Scène 4 — La ligne du registre
 
-- **Fonction :** fournir la fausse piste sur Thenros et Lorian, puis transformer la recherche de Valarya en projet d’infiltration du palais.
-- **Lieu et moment :** rue fréquentée des quartiers hauts, en restant dans l’espace public et à portée de voix de deux gardes. La conversation suit la scène de couverture de Tomas.
+- **Fonction :** donner à Valarya une preuve authentique qu’elle interprète mal, puis transformer sa recherche en projet d’infiltration du palais.
+- **Lieu et moment :** comptoir des mouvements, à l’entrée des quartiers hauts, après la scène de couverture. Tout Xelari étant une marchandise, on y inscrit ses entrées, ses cessions et ses sorties. Le lieu est ouvert aux marchands autorisés ; il ne donne accès ni au palais ni aux geôles.
 - **Point de vue :** Valarya.
-- **Personnages présents :** Valarya, Tomas et deux gardes qui discutent entre eux.
-- **Utilité de chaque personnage :** Valarya écoute et interprète les propos à travers son inquiétude pour Thenros ; Tomas reste auprès d’elle et ignore d’abord ce qu’elle entend ; les gardes colportent les rumeurs de l’incident de l’atelier sans savoir qu’elle est à portée d’oreille.
-- **Objectif immédiat du personnage focal :** comprendre ce qu’est devenu Thenros et trouver une piste qui lui permette de le rejoindre.
-- **Obstacle ou conflit :** les gardes ne donnent pas une version fiable des faits ; ils colportent des rumeurs déformées et parlent à demi-mots. Valarya saisit pourtant assez d’éléments pour reconnaître Thenros et, pressée par la crainte que le temps le mette davantage en danger, ne cherche pas à vérifier.
-- **Action principale :** Valarya marche discrètement juste à côté des gardes et se fond dans la foule. Grâce à ses perceptions xelari, notamment une ouïe plus fine que la moyenne, elle entend leur échange malgré le bruit de la rue. L’un lance la conversation comme un ragot : « Au fait, tu es au courant de l’incident de l’atelier ? » Ils parlent d’un Xelari borgne sans le nommer ; Valarya comprend qu’il s’agit de Thenros. Ils disent que Draven, lieutenant de Lorian, a été blessé et que le prince aurait « jeté » son jouet brisé — peut-être pas pour la première fois. Les gardes s’inquiètent : « Si les Xelaris commencent à se rebeller, que va devenir cette capitale ? » L’autre répond qu’il n’y a rien à craindre puisqu’ils les asservissent comme le demande le Guerrier Sauveur. Son compagnon évoque alors un autre verset sur « l’engeance du mal qui se propagera encore » ; l’autre lui demande de ne pas parler de malheur.
-- **Choix effectué :** le dernier rapport de Thenros le situait auprès de Lorian et décrivait le prince comme bienveillant, tout en laissant percevoir une certaine méfiance. Valarya relie ce rapport au ragot des gardes, prend celui-ci pour la vérité et conclut que Lorian a manigancé la disparition de Thenros. En colère et convaincue qu’elle ne peut pas perdre de temps, elle décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour approcher le prince et lui demander ce qu’il a fait de Thenros et où il se trouve.
-- **Information révélée, cachée ou mal interprétée :** les gardes nomment Lorian et rapportent qu’il aurait jeté un Xelari borgne traité comme un jouet brisé. Ils n’énoncent pas de faits vérifiés ; leur récit a été déformé en circulant jusqu’aux quartiers populaires. Valarya identifie correctement Thenros, mais conclut à tort que Lorian a organisé sa disparition. Le lecteur connaît déjà les événements du point de vue de Lorian, notamment la mutilation exécutée par Draven, et peut percevoir l’écart entre la réalité montrée et les ragots.
-- **Évolution émotionnelle :** la peur de ne pas retrouver son mentor se transforme en colère, puis en certitude et en détermination. La menace que le temps fait peser sur Thenros l’emporte sur la prudence.
-- **Élément à décrire :** les voix des gardes qui émergent du bruit de la rue, la foule qui masque Valarya et les fragments qui lui suffisent à reconnaître Thenros. Laisser percevoir que les gardes répètent une version de seconde main, tandis que Valarya traite leurs paroles comme une preuve.
-- **Conséquence qui lance la scène suivante :** Valarya se dirige vers les quartiers hauts avec l’intention d’utiliser son alibi pour se faire livrer au palais et approcher Lorian. Les modalités concrètes de son accès aux appartements d’Orethis restent à préciser au chapitre 11. **Accès décidé :** le palais manque de servantes à cause des transferts. Tomas y livre une « latente » ; son teint suffit à la dire « spéciale ». L’admission est rappelée au [chapitre 12](chapitre12_valarya.md).
-- **Dernière image du chapitre :** Valarya avance vers les quartiers hauts, convaincue qu’elle trouvera Lorian et découvrira ce qu’il est advenu de Thenros.
+- **Personnages présents :** Valarya, Tomas, un commis et deux gardes en faction.
+- **Utilité de chaque personnage :** Tomas déclare sa livraison ; le commis tourne les pages et ne regarde jamais Valarya ; elle lit à l’envers, par-dessus le comptoir ; les gardes maintiennent la menace.
+- **Objectif immédiat du personnage focal :** rester invisible pendant la déclaration, puis lire le registre dès qu’elle en comprend la nature.
+- **Obstacle ou conflit :** elle n’a que le temps d’une page tournée. Une question la trahirait. Tomas, qui a remarqué son regard, veut partir au plus vite.
+- **Action principale :** le commis cherche la page de Tomas. Une ligne passe sous les yeux de Valarya : « Xelari borgne, atelier. Geôles. Sorti de nuit. Ordre : appartements princiers. » La colonne de la destination est vide. Il n’y a pas de nom, seulement un trait. La main du commis cache la date. Elle reconnaît Thenros. Alors la phrase de son dernier rapport lui revient, celle qu’elle se répète depuis Volem : « Le prince veille sur moi. » Elle l’avait crue rassurante. Elle l’entend soudain comme la phrase d’un homme surveillé, qui pesait ses mots.
+- **Choix effectué :** elle pourrait demander qui, dans ces appartements, a donné l’ordre. Elle ne se pose pas la question. Thenros vivait auprès de Lorian : pour elle, le prince est Lorian. Elle décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour l’approcher.
+- **Information révélée, cachée ou mal interprétée :** le document est vrai ; la conclusion est fausse. « Appartements princiers » désigne une aile et un sceau, pas une personne. La mention « borgne » a été recopiée d’une ancienne fiche : Valarya ignore que Thenros est désormais aveugle. Le lecteur sait que Lorian n’a rien ordonné ; il découvre avec elle que l’ordre venait de son entourage. **Auteur seulement :** le signataire reste à fixer ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)). Orethis connaît le transfert ([chapitre 5](chapitre5_lorian.md)), ce qui ne prouve pas qu’elle l’ait ordonné.
+- **Évolution émotionnelle :** ennui feint, choc de reconnaître Thenros dans une ligne sans nom, honte de s’être rassurée avec une phrase, puis colère froide et certitude.
+- **Élément à décrire :** l’encre des colonnes, le trait à la place du nom, le doigt taché du commis posé sur la date, la page qui se referme. Un des gardes marmonne un verset sur « l’engeance du mal qui se propagera encore » ; l’autre lui dit de ne pas parler de malheur. Une phrase suffit.
+- **Conséquence qui lance la suite :** Valarya exige que Tomas la livre le soir même. **Accès décidé :** le palais manque de servantes à cause des transferts. Tomas y livre une « latente » ; son teint suffit à la dire « spéciale ». L’admission est rappelée au [chapitre 12](chapitre12_valarya.md).
+- **Dernière image du chapitre :** Valarya avance vers le palais en se répétant la phrase de Thenros. Elle ne sait plus sur quel ton il l’a écrite.
 
 **Étapes d’action observables :**
 
-1. Valarya marche à côté de deux gardes dans la foule sans attirer leur attention ; son ouïe xelari lui permet de les entendre.
-2. L’un évoque l’« incident de l’atelier » comme une rumeur et dit que Lorian aurait jeté un Xelari borgne, un de ses « jouets brisés » ; ils mentionnent aussi la blessure de Draven.
-3. Les gardes parlent de la soumission des Xelaris au nom du Guerrier Sauveur et citent un verset sur l’« engeance du mal » ; l’échange révèle leurs préjugés et leur peur d’une rébellion.
-4. Valarya reconnaît Thenros dans la description, sans entendre son nom.
-5. Elle rapproche le ragot du dernier rapport de Thenros, qui le situait auprès de Lorian et décrivait celui-ci comme bienveillant, mais digne d’une certaine méfiance.
-6. Elle prend les propos pour la vérité, juge que tout retard met Thenros davantage en danger et décide d’utiliser son alibi de Xelari « spéciale » livrée au palais.
-7. Elle s’engage vers les quartiers hauts avec l’intention d’approcher Lorian et de lui demander ce qu’il a fait de Thenros et où il se trouve.
+1. Au comptoir, Tomas déclare son convoi « malade, gardé au dépôt » et la livraison d’une latente. Il transpire ; le commis n’y prête pas attention.
+2. Le commis tourne les pages pour trouver celle de Tomas. Valarya, tête baissée, comprend que ce registre suit les Xelaris comme des ballots.
+3. Elle lit la ligne du Xelari borgne : sortie de nuit, ordre des « appartements princiers », destination vide, aucun nom. La date reste sous la main du commis.
+4. Elle reconnaît Thenros. Son visage ne bouge pas ; Tomas voit sa main se refermer.
+5. « Le prince veille sur moi. » La phrase change de sens sans changer d’un mot.
+6. Le commis referme le registre et rend ses papiers à Tomas. Elle n’a pas tout lu et ne cherche pas à en lire davantage.
+7. Dehors, elle ordonne à Tomas de la livrer au palais le soir même. Il demande ce qu’elle a vu. Elle répond : « Assez. » Elle se trompe.
 
-**Vérification de la scène :** l’information est donnée comme une rumeur déformée, mais Valarya l’interprète en certitude parce qu’elle reconnaît Thenros et relie le récit au dernier rapport de son mentor. Le lecteur, qui connaît déjà le point de vue de Lorian et le rôle de Draven, voit l’ironie dramatique. Cette conversation constitue le sommet de la montée dramatique et débouche sur une décision concrète d’infiltrer le palais.
+**Vérification de la scène :** Valarya ne subit plus un ragot : elle obtient une preuve par sa propre adresse et se trompe par sa propre faute. Le lecteur peut mesurer ce que la ligne dit et ce qu’elle ne dit pas. Cet indice est celui qu’elle opposera à Lorian au [chapitre 15](chapitre15_valarya.md).
 
 ## 4. Personnages
 
-- **Valarya :** veut retrouver Thenros ; elle interroge Tomas, observe les quartiers, puis interprète les ragots des gardes comme une preuve contre Lorian. Elle décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour l’approcher. Les rumeurs sur les princes la troublent et éveillent sa curiosité lorsqu’elle découvre qu’Aldren défendait les Xelaris.
+- **Valarya :** veut retrouver Thenros ; elle interroge Tomas, observe les quartiers, puis interprète une ligne de registre comme une preuve contre Lorian. Elle décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour l’approcher. Les rumeurs sur les princes la troublent et éveillent sa curiosité lorsqu’elle découvre qu’Aldren défendait les Xelaris.
 - **Tomas :** veut obtenir l’antidote, reprendre ses allers-retours de passeur et préserver ses intérêts d’intermédiaire de rang modeste au Syndicat. Il éprouve du dégoût pour les Xelaris, qu’il considère comme du bétail, et justifie les coups d’Oscar par sa mission de passeur. La résistance de Valarya le déstabilise ; par lâcheté et intérêt, il évite jusque-là de la traiter aussi brutalement que le Xelari du chapitre 1, mais il prend plaisir à l’humilier et à la violenter lorsque la couverture lui en fournit un prétexte. Il réagit vite pour éviter qu’elle soit arrêtée, car sa mort lui serait fatale. Cette évolution ne vaut pas encore bonté ni alliance ; plus tard, il pourra prendre un risque réel pour la sauver.
 - **Oscar :** absent de la scène ; il apparaît dans le récit de Tomas. Le souvenir des coups qu’il lui a infligés explique la peur et les séquelles de Tomas, sans le transformer en témoin fiable du meurtre d’Aldren.
-- **Les gardes :** bavardent entre eux dans la rue à propos de l’« incident de l’atelier » ; ils ne s’adressent pas à Valarya et ne savent pas qu’elle les entend. Ils nomment Lorian, parlent de Thenros sans le nommer et répètent des informations déformées sur l’incident et la blessure de Draven. Leur échange mêle ragots, peur d’une rébellion xelari et références au Guerrier Sauveur ; il n’établit pas les faits.
+- **Le commis et les gardes du comptoir :** ils ne savent rien de Thenros et ne livrent aucune information volontairement. Le commis traite le registre comme un livre de marchandises ; c’est sa routine qui donne la ligne à Valarya. Les gardes n’apportent qu’une menace de fond et un verset.
 - **L’homme qui agresse la Xelari et la victime :** l’agression publique concrétise la violence sociale et les cris de la jeune Xelari déclenchent le présage traumatique de Valarya. La victime n’a pas d’autre rôle dans l’intrigue ; l’événement compte surtout par la réaction de Valarya et l’intervention de Tomas qui la retient.
 
 ## 5. Descriptions et dialogues
@@ -160,16 +161,17 @@
 - **Valarya / Tomas — Aldren, Oscar et les princes maudits :** Tomas veut justifier sa conduite et se moquer de la famille royale ; Valarya veut comprendre la surveillance et retrouver Thenros. Il raconte qu’il était en mission, que le Xelari était trop lent et qu’Oscar l’a frappé. Il tremble malgré sa bravade. Il déteste Aldren parce que celui-ci défendait les Xelaris. Il relaie les rumeurs sur les princes maudits et prétend que Lorian a causé la mort d’Aldren. Valarya le regarde d’un mauvais œil et le menace s’il dénigre encore les Xelaris ; son intérêt est aussi piqué par l’idée que des membres de la famille royale aient pu les soutenir.
 - **Valarya / Tomas — Thenros et le Syndicat :** Valarya veut retrouver son mentor ; Tomas veut préserver ses intérêts et limiter les risques pour ses contacts. Il ne connaît pas la destination de Thenros, mais possède quelques relations dans le Syndicat. Il accepte d’en solliciter une : son rang modeste signifie que la réponse peut tarder ou rester incomplète.
 - **Tomas / Valarya — couverture :** Tomas veut rendre leur identité crédible et obtenir l’antidote ; Valarya veut éviter d’être repérée et refuse de subir sans réagir. Le sujet apparent est leur mise en scène ; le sujet véritable est la contrainte mutuelle. Son cri attire la foule et oblige Tomas à improviser une explication.
-- **Gardes entre eux — rumeurs de l’atelier :** l’un lance la conversation comme un ragot — « Au fait, tu es au courant de l’incident de l’atelier ? » — puis rapporte que le prince Lorian aurait jeté un de ses « jouets brisés », un Xelari borgne. Il ajoute que ce ne serait pas la première fois qu’il se débarrasse ainsi d’un Xelari. Ils mentionnent Draven, lieutenant blessé, et s’inquiètent : « Si les Xelaris commencent à se rebeller, que va devenir cette capitale ? » L’autre répond en substance qu’il n’y a rien à craindre puisqu’ils les asservissent comme le demande le Guerrier Sauveur. Le premier rappelle un autre verset sur « l’engeance du mal qui se propagera encore » ; son compagnon lui intime de ne pas parler de malheur. Ce dialogue reste du ouï-dire déformé, pas une vérité validée par le narrateur. Valarya reconnaît Thenros sans que les gardes prononcent son nom.
+- **Tomas / commis, puis Tomas / Valarya — le comptoir :** Tomas veut faire enregistrer un mensonge et s’en aller ; le commis veut finir sa journée. L’échange est administratif et ennuyeux ; l’essentiel se passe dans ce que Valarya lit. Dehors, Tomas veut savoir ce qu’elle a vu. Elle ne lui dit rien.
 
 ## 6. Cohérence et questions
 
 ### Problèmes à surveiller
 
 - **IMPORTANT — chronologie :** Valarya entre en ville au Jour 7 et passe la nuit au local de Tomas. Le chapitre 9 se déroule le lendemain, Jour 8. Tomas la remet au palais le soir même ; le Conseil a lieu au Jour 9.
-- **IMPORTANT — accès :** le chapitre 6 précise que le laissez-passer ne donne accès qu’à la ville ou aux quartiers de service, pas au palais ni aux geôles. Dans ce chapitre, Valarya doit entendre les gardes depuis un espace public ou un poste extérieur, sans pénétrer dans ces zones interdites.
-- **IMPORTANT — fausse piste :** les gardes nomment Lorian, mais leurs propos sur l’« incident de l’atelier » sont des rumeurs déformées et entendues hors contexte, pas une confirmation fiable de ses actes. Le lecteur connaît déjà la version des événements du point de vue de Lorian, notamment la mutilation exécutée par Draven ; préserver cette ironie dramatique.
-- **IMPORTANT — progression vers le chapitre 11 :** Valarya décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour approcher Lorian. Le chapitre 11 devra rendre concret son accès aux appartements d’Orethis, sans contredire les limites de son laissez-passer.
+- **IMPORTANT — accès :** le chapitre 6 précise que le laissez-passer ne donne accès qu’à la ville ou aux quartiers de service, pas au palais ni aux geôles. Dans ce chapitre, Valarya lit le registre dans un comptoir ouvert aux marchands, sans pénétrer dans ces zones interdites.
+- **IMPORTANT — fausse piste :** le registre dit vrai. Il ne nomme aucun prince. L’erreur vient de Valarya, qui oublie que deux princes et leur entourage vivent dans ces appartements. Ne pas lui faire remarquer cette ambiguïté : Lorian la soulèvera au chapitre 15.
+- **IMPORTANT — date cachée :** Valarya n’a pas vu la date de sortie. C’est Lorian qui la lui donnera au [chapitre 15](chapitre15_valarya.md) ; garder cette information pour lui.
+- **IMPORTANT — progression vers le chapitre 11 :** Valarya décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour approcher Lorian. L’accès passe par la livraison de Tomas, rappelée au chapitre 12.
 - **IMPORTANT — traumatisme :** les spasmes doivent rester un présage dont la cause n’est pas connue du lecteur ; éviter une explication, un souvenir explicite ou un vocabulaire qui révélerait l’événement d’origine.
 - **IMPORTANT — Tomas :** il ne protège pas Valarya par bonté. Il croit avoir besoin de l’antidote ; même sans cette peur, dénoncer l’infiltration l’exposerait comme fournisseur. Côté auteur, ses malaises relèvent du stress et de l’effet nocebo, jamais d’un empoisonnement.
 - **DÉCIDÉ — scène de l’agression :** Valarya n’intervient pas. Tomas la retient juste à temps ; elle se laisse faire, honteuse de ses mains tremblantes, puis reprend la marche en silence. Son trouble la paralyse et son absence de réaction la trouble davantage encore.
@@ -179,7 +181,7 @@
 **Décisions bloquantes**
 
 1. **DÉCIDÉ :** Valarya n’intervient pas. Les spasmes la paralysent ; Tomas la retient juste à temps et, étrangement, elle se laisse faire. Elle paie cette impuissance par la honte et dissimule ses mains tremblantes avant de repartir en silence.
-2. **DÉCIDÉ :** les gardes parlent de Thenros sans le nommer. Valarya reconnaît sa description et comprend qu’il s’agit de lui ; l’incertitude porte sur la véracité de leurs ragots et sur le rôle réel de Lorian.
+2. **DÉCIDÉ :** le registre décrit Thenros sans le nommer. Valarya le reconnaît ; l’incertitude porte sur l’auteur de l’ordre, pas sur l’identité du Xelari.
 3. Quand Valarya « paralyse » les hommes qui tentent de la toucher, s’agit-il d’un pouvoir surnaturel ou d’une intimidation si nette qu’ils se figent ? Cette distinction doit rester cohérente avec l’absence de fractale établie dans le plan.
 
 **Décisions importantes**
@@ -189,7 +191,7 @@
 
 **Détails secondaires**
 
-6. **DÉCIDÉ :** la scène de couverture avec Tomas précède la conversation des deux gardes ; celle-ci révèle la fausse piste et conduit à la décision finale de Valarya.
+6. **DÉCIDÉ :** la scène de couverture avec Tomas précède le comptoir ; la ligne du registre donne la fausse piste et conduit à la décision finale de Valarya.
 
 ### Questions pour rendre le chapitre vraisemblable et mémorable
 
@@ -233,28 +235,27 @@ Pour les questions ci-dessous, il n’est pas nécessaire de tout décider avant
 25. **Décision — échéance du poison :** Valarya affirme qu’ils doivent retrouver Thenros avant que le poison ne tue Tomas. C’est un bluff destiné à maintenir son urgence et sa coopération ; l’échéance n’est pas réelle. Le poison est présenté comme lent depuis le [chapitre 6](chapitre6_valarya.md), sans date précise.
 26. **Décision — rapport de force :** ils dépendent l’un de l’autre. Valarya a besoin de Tomas pour obtenir des informations et progresser dans la ville ; Tomas a besoin d’elle pour recevoir l’antidote et survivre. Aucun ne détient seul l’avantage, même si chacun peut mettre l’autre en danger.
 
-#### E. Conversation des gardes et fausse piste vers Lorian
+#### E. Le registre et la fausse piste vers Lorian
 
-27. **Décision — position de Valarya :** elle marche discrètement juste à côté des gardes, dans une rue fréquentée, et se fond dans la foule. Ses perceptions xelari, notamment son ouïe plus fine que la moyenne, lui permettent de saisir leur conversation sans s’approcher d’une zone interdite.
-28. **Décision — naturel de la conversation :** les gardes bavardent comme à l’ordinaire et lancent le sujet sur le ton d’un ragot (« Au fait, tu es au courant de l’incident de l’atelier ? »). Ils ne parlent pas pour informer Valarya et ne savent pas qu’elle écoute.
-29. **Décision — contenu du ragot :** ils incriminent Lorian et disent qu’il aurait « jeté » un Xelari borgne, présenté comme un jouet brisé. Ils mentionnent que Draven, lieutenant de Lorian, aurait été blessé. Ces éléments circulent sous forme de rumeurs déformées, sans récit fiable des événements.
-30. **Décision — identité du Xelari :** les gardes parlent de Thenros sans prononcer son nom ; Valarya reconnaît sa description. Le doute concerne la vérité de ce qu’ils racontent, pas l’identité que Valarya lui attribue.
-31. **Décision — rôle de Lorian :** les gardes nomment explicitement le prince, mais ne rapportent pas un ordre officiel. La rumeur selon laquelle il se serait débarrassé d’un Xelari comme d’un « jouet brisé » a été déformée en circulant jusqu’aux quartiers populaires.
-32. **Décision — déduction de Valarya :** le dernier rapport plaçait Thenros auprès de Lorian et le décrivait comme bienveillant, tout en laissant percevoir une certaine méfiance. Valarya relie ce rapport au ragot des gardes et conclut trop vite que Lorian est responsable de la disparition.
-33. **Décision — absence de vérification :** Valarya prend les propos pour la vérité et estime qu’elle n’a pas de temps à perdre : plus elle attend, plus Thenros risque d’être en danger. Sa colère renforce sa certitude.
-34. **Décision — ironie dramatique :** le lecteur connaît déjà les événements du point de vue de Lorian, notamment la mutilation exécutée par Draven. Il peut donc voir que les paroles des gardes sont partielles et déformées, tandis que Valarya les interprète comme une preuve contre Lorian.
+27. **Décision — accès au registre :** Valarya accompagne Tomas au comptoir où les marchands déclarent leurs Xelaris. Elle lit à l’envers pendant que le commis cherche une page.
+28. **Décision — contenu de la ligne :** un Xelari borgne venu de l’atelier, sorti des geôles de nuit, sur ordre des « appartements princiers ». Ni nom ni destination ; la date est cachée.
+29. **Décision — ce qu’elle ne voit pas :** la mention « borgne » est ancienne. Elle ignore que Thenros a perdu son second œil.
+30. **Décision — le dernier rapport :** « Le prince veille sur moi » passe d’une phrase rassurante à l’aveu d’une surveillance. Elle est relue au [chapitre 3](chapitre3_valarya.md).
+31. **Décision — déduction :** Valarya relie l’ordre et le rapport à Lorian. Elle ne pense ni à Oscar ni à l’entourage des princes.
+32. **Décision — absence de vérification :** elle estime que chaque jour perdu met Thenros en danger. Sa colère tient lieu de preuve.
+33. **Décision — ironie dramatique :** le lecteur sait Lorian innocent, mais apprend lui aussi que l’ordre est parti de chez les princes.
 
 #### F. Fin et effet mémorable
 
 35. **Décision — clôture :** convaincue que Lorian détient la réponse, Valarya décide d’utiliser son alibi de Xelari « spéciale » livrée au palais pour se rapprocher de lui. La décision donne une suite concrète à sa fausse certitude ; les modalités d’accès restent à préciser au chapitre 11.
 36. **Décision — exigence envers Lorian :** Valarya veut savoir ce qui s’est passé et ce qu’il a fait de Thenros. Elle est persuadée que Lorian a manigancé sa disparition ; elle veut donc qu’il lui révèle où se trouve son mentor.
 37. **Décision — dernière image :** Valarya avance vers les quartiers hauts, convaincue qu’elle trouvera Lorian et pourra découvrir ce qu’il est advenu de Thenros. La résolution de son approche du palais porte l’image finale.
-38. **Décision — ordre des scènes :** la scène de couverture avec Tomas n’est pas la scène finale ; elle se déroule avant la conversation des deux gardes. La révélation des gardes, puis la décision de Valarya de gagner les quartiers hauts, forme la véritable montée vers la fin.
+38. **Décision — ordre des scènes :** la scène de couverture avec Tomas n’est pas la scène finale ; elle se déroule avant le comptoir. La ligne du registre, puis la décision d’entrer au palais, forment la véritable montée vers la fin.
 39. **Décision — conséquence immédiate :** leur couverture tient pour le moment. Des membres du Syndicat ont repéré leur présence, mais n’ont pas le temps d’agir. Tomas et Valarya poursuivent donc leur chemin, avec la menace d’être repérés qui reste en suspens.
-40. **Décision — montée dramatique :** conserver la progression suivante : recherche infructueuse auprès de Tomas, découverte des quartiers populaires et de l’agression, scène de couverture avant les gardes, conversation révélatrice, puis décision de Valarya d’infiltrer le palais pour trouver Lorian et Thenros.
+40. **Décision — montée dramatique :** conserver la progression suivante : recherche infructueuse auprès de Tomas, découverte des quartiers populaires et de l’agression, scène de couverture, ligne du registre, puis décision de Valarya d’infiltrer le palais pour trouver Lorian et Thenros.
 
 **Question centrale de révision :** le lecteur peut-il comprendre à la fois ce que Valarya sait réellement, ce qu’elle croit savoir, pourquoi elle se trompe et ce que cette erreur va lui coûter ?
 
 ## 7. Verdict
 
-**PRÊT APRÈS DÉCISIONS** — la progression dramatique est claire : Valarya reconnaît Thenros dans les paroles des gardes, prend leurs rumeurs déformées pour des faits et choisit d’utiliser son alibi pour approcher Lorian. L’intervention lors de l’agression est décidée et l’écart entre la réalité connue du lecteur et les ragots est établi. Restent à préciser la chronologie, la manière dont Valarya accédera aux appartements d’Orethis et la nature de ses pouvoirs lorsqu’elle intimide les passants.
+**PRÊT APRÈS DÉCISIONS** — la progression dramatique est claire : Valarya reconnaît Thenros dans un registre, se trompe sur l’auteur de l’ordre et choisit d’utiliser son alibi pour approcher Lorian. L’intervention lors de l’agression est décidée et l’écart entre ce que dit le document et ce qu’elle en conclut est établi. Restent à préciser le signataire de l’ordre et la nature de ses pouvoirs lorsqu’elle intimide les passants.

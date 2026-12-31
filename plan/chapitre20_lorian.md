@@ -1,6 +1,6 @@
 # Chapitre 20 — Lorian
 
-**Date :** Jour 16. Voir la [chronologie](chronologie.md).
+**Date :** Jour 16. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
@@ -9,7 +9,7 @@
 - **Conséquence :** Naelys et Lorian se disent enfin ce qu’ils croyaient devoir cacher pour protéger l’autre. Ils envisagent de partir, mais ne fixent ni trajet ni date. Ism a désormais une demande scellée et sait que Lorian est prêt à prendre un risque pour revoir Naelys.
 - **Question laissée au lecteur :** Lorian pourra-t-il empêcher le mariage et protéger Naelys sans dépendre de ceux qui décident quand ils peuvent se voir ?
 
-**Cadre :** focalisation interne stricte sur Lorian. Une même journée au palais, après l’entrée en vigueur des règles de service du [chapitre 17](chapitre17_lorian.md) et après le bref Conseil d’Oscar du [chapitre 19](chapitre19_oscar.md). Lorian n’assiste pas à ce Conseil et n’en connaît pas les discussions. Le chapitre a lieu au Jour 16. Le nombre exact de jours depuis leur dernier tête-à-tête reste ouvert. La fiancée est **Margaux Margath**, distincte de Lady Margath. Le chancelier est désigné ici par son titre de **Premier Sceau** ; **Ism Veyr** reste un interlocuteur distinct.
+**Cadre :** focalisation interne stricte sur Lorian. Une même journée au palais, après l’entrée en vigueur des règles de service du [chapitre 17](chapitre17_lorian.md) et après le bref Conseil d’Oscar du [chapitre 19](chapitre19_oscar.md). Lorian n’assiste pas à ce Conseil et n’en connaît pas les discussions. Le chapitre a lieu au Jour 16. Le nombre exact de jours depuis leur dernier tête-à-tête reste ouvert. La fiancée est **Margaux Margath**, distincte de Lady Margath. Le **Premier Sceau** est l’homme qui conduit les Conseils et règle le service au [chapitre 17](chapitre17_lorian.md) ; **Ism Veyr** reste un interlocuteur distinct.
 
 ## 2. Colonne vertébrale
 

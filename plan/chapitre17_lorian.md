@@ -1,12 +1,12 @@
 # Chapitre 17 — Lorian
 
-**Date :** Jour 14, du matin au début d’après-midi. En même temps que le début du chapitre 16. Voir la [chronologie](chronologie.md).
+**Date :** Jour 14, du matin au début d’après-midi. En même temps que le début du chapitre 16. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
 - **Intrigue :** montrer qui paie l’intrusion de Valarya, puis faire passer le mariage de Lorian et Margaux d’un vote à une réalité publique. La même journée, le palais resserre la surveillance du service et prépare l’installation de la future épouse.
 - **Évolution de Lorian :** il prend d’abord sa discrétion pour une façon de protéger Naelys. Il découvre que son silence laisse la cour décider qui peut l’approcher, et que son obéissance publique peut servir à justifier ces décisions.
-- **Conséquence qui prépare la suite :** Margaux obtient un premier espace de négociation. Lady Margath et le chancelier constatent que Lorian accepte de jouer son rôle s’il peut modifier les conditions du service. Le chancelier pourra exploiter cette disposition au chapitre 20, sans devenir son confident ici.
+- **Conséquence qui prépare la suite :** Margaux obtient un premier espace de négociation. Lady Margath et le Premier Sceau constatent que Lorian accepte de jouer son rôle s’il peut modifier les conditions du service. Le Premier Sceau pourra exploiter cette disposition au chapitre 20, sans devenir son confident ici.
 - **Question laissée au lecteur :** la prochaine fois que Lorian voudra protéger Naelys, pourra-t-il agir sans faire d’elle une exception que tout le monde remarquera ?
 
 **Cadre :** focalisation interne stricte sur Lorian, du matin au début d’après-midi au palais. L’ouverture se déroule en parallèle du début du [chapitre 16](chapitre16_oscar.md), le lendemain de la [fuite de Valarya](chapitre15_valarya.md). Lorian ne sait rien de l’enquête au marché ni du repli de Valarya. Reprendre du [brouillon du chapitre 11](../roman_fantasy-main/chapitre11_lorian.txt) le grondement du cortège, la difficulté à traverser la salle et le mouchoir de Margaux ; conserver du [plan actuel du chapitre 11](chapitre11_lorian.md) le vote déjà acquis et l’absence de Margaux à ce vote.
@@ -16,7 +16,7 @@
 - **Objectif :** comprendre ce que le nouveau contrôle change pour Naelys, puis traverser la présentation officielle sans attirer l’attention sur elle.
 - **Désir profond :** garder une part de sa vie hors de portée de la cour, sans abandonner ceux qui paient pour ses silences.
 - **Obstacle principal :** une demande au sujet d’une servante pourrait la désigner ; un refus public du mariage ne déferait pas le vote et fermerait les quelques négociations encore possibles.
-- **Choix décisif :** tenir son rôle devant la cour, puis négocier avec Margaux et le chancelier une règle applicable au service dans son ensemble, sans demander d’exception pour Naelys.
+- **Choix décisif :** tenir son rôle devant la cour, puis négocier avec Margaux et le Premier Sceau une règle applicable au service dans son ensemble, sans demander d’exception pour Naelys.
 - **Coût :** il laisse sa présence cautionner la cérémonie et accepte un dispositif qui restreint ses propres visites. Les personnes déjà conduites aux geôles ne sont pas libérées par cette concession.
 - **Conséquence finale :** pour faire venir Naelys hors de son poste, Lorian devrait faire inscrire son nom et le sien. Le mariage ne crée pas l’interdit : il rend les écarts plus difficiles à dissimuler.
 
@@ -51,7 +51,7 @@
 - **Fonction :** donner un visage à l’alliance et faire de la première rencontre avec Margaux un échange d’actions, pas un portrait à charge de sa famille.
 - **Lieu et moment :** salle du trône, après l’entrée du cortège, dans une réception élargie mais distincte du Conseil.
 - **Point de vue :** Lorian interprète les regards et les gestes. Il peut percevoir que Margaux est tendue ; il ne sait pas si elle s’oppose au mariage, s’en accommode ou les deux.
-- **Personnages présents et utilité :** le roi officialise la présentation ; le seigneur Margath manifeste publiquement le poids de sa maison ; Margaux répond par ses propres gestes ; Lady Margath et le chancelier observent les réactions qui leur serviront dans la scène suivante. Garder Orethis en retrait si elle est présente : ne pas rejouer le débat du Conseil.
+- **Personnages présents et utilité :** le roi officialise la présentation ; le seigneur Margath manifeste publiquement le poids de sa maison ; Margaux répond par ses propres gestes ; Lady Margath et le Premier Sceau observent les réactions qui leur serviront dans la scène suivante. Garder Orethis en retrait si elle est présente : ne pas rejouer le débat du Conseil.
 - **Objectif immédiat :** satisfaire le protocole sans s’effondrer ni offrir un prétexte pour resserrer encore sa surveillance.
 - **Obstacle :** on lui demande de traverser la salle alors que son souffle se dégrade. Une remarque de son futur beau-père attire précisément l’attention qu’il cherchait à éviter.
 - **Action principale et choix :** Lorian mobilise le protocole pour demander que le père présente lui-même sa fille. Il préserve sa dignité, mais déplace la pression sur Margaux. Lorsqu’elle lui tend ensuite un mouchoir, il accepte son aide au lieu de poursuivre le duel de réparties.
@@ -74,12 +74,12 @@
 
 - **Fonction :** faire de la marge de négociation de Margaux et de la docilité de Lorian les deux ressorts d’un même résultat : le mariage modifie l’accès aux personnes, pas seulement la place à table.
 - **Lieu et moment :** petit salon attenant, après la présentation et avant l’arrêt définitif des affectations liées aux noces.
-- **Point de vue :** Lorian entend les conditions et voit ce que les autres acceptent ou refusent. Aucun accès aux projets privés de Lady Margath ou du chancelier.
-- **Personnages présents et utilité :** Margaux veut conserver une personne de confiance venue du Nord ; Lady Margath veut un service qui rende compte et une approbation princière visible ; le chancelier teste la marge de concession à laquelle Lorian réagit ; Lorian essaie de protéger Naelys sans la distinguer des autres.
+- **Point de vue :** Lorian entend les conditions et voit ce que les autres acceptent ou refusent. Aucun accès aux projets privés de Lady Margath ou du Premier Sceau.
+- **Personnages présents et utilité :** Margaux veut conserver une personne de confiance venue du Nord ; Lady Margath veut un service qui rende compte et une approbation princière visible ; le Premier Sceau teste la marge de concession à laquelle Lorian réagit ; Lorian essaie de protéger Naelys sans la distinguer des autres.
 - **Objectif immédiat :** empêcher que les changements de service se fassent sans examen ou imposent une demande personnelle concernant Naelys.
 - **Obstacle :** laisser Lady Margath fixer seule les affectations ne laisse aucun motif à contester ; réclamer Naelys en particulier rend visible l’intérêt que Lorian lui porte. Margaux peut nommer la personne qu’elle veut garder, lui non.
 - **Action principale et choix :** Margaux obtient de conserver à son service une personne venue du Nord dont la loyauté va d’abord à elle. Lorian obtient que le motif des réaffectations liées aux préparatifs soit consigné, afin qu’elles puissent être contestées. Le personnel circule normalement pour son service ; un appel hors affectation passe en revanche par l’intendance, qui note la personne appelée **et le demandeur**. Lorian ne prononce pas le nom de Naelys. L’accord ne revient pas sur les placements aux geôles.
-- **Information et émotion :** la bonté de Margaux pendant la réception ne l’engage pas à soutenir Lorian : elle accepte le contrôle une fois sa propre demande satisfaite. Lady Margath cherche une approbation visible ; le chancelier vérifie qu’un moyen de contester certains abus suffit à faire accepter à Lorian une règle qui lui déplaît. Il n’apprend rien sur Naelys.
+- **Information et émotion :** la bonté de Margaux pendant la réception ne l’engage pas à soutenir Lorian : elle accepte le contrôle une fois sa propre demande satisfaite. Lady Margath cherche une approbation visible ; le Premier Sceau vérifie qu’un moyen de contester certains abus suffit à faire accepter à Lorian une règle qui lui déplaît. Il n’apprend rien sur Naelys.
 - **Élément à décrire :** le tableau des affectations et ses motifs, puis les deux cases du registre d’intendance : personne appelée, demandeur. Le mouchoir reste secondaire.
 - **Conséquence et dernière image :** Lorian quitte le salon sans savoir où est Naelys. Couper sur les deux cases : ce qui rendrait l’appel compromettant n’est pas seulement le nom de Naelys, mais **le sien inscrit en face**, surtout si la demande se répète.
 
@@ -87,12 +87,12 @@
 
 1. Lady Margath présente les changements d’affectation liés aux préparatifs comme une mesure de sécurité et demande à Lorian d’en approuver le principe devant Margaux.
 2. Margaux ne conteste pas l’union. Elle demande à garder dans sa suite une personne de confiance venue avec elle du Nord. Elle peut faire une demande nominative sans devoir justifier un attachement secret.
-3. Le chancelier demande à Lorian s’il a une objection aux affectations ou aux personnes. Lorian évite la seconde voie et demande que les motifs des réaffectations liées aux noces soient mis par écrit.
-4. Le chancelier accepte la consignation des motifs et décide du registre pour les noces : le service ordinaire reste autorisé, mais les appels hors affectation exigent deux noms. La gouvernante fait observer que le registre ne remplacera personne sur les tournées ; il maintient la règle pour rendre les accès traçables. Elle doit l’appliquer avec les effectifs réduits. Ce registre n’est pas le second contrôle des détenues et ne décide pas de leur sortie.
+3. Le Premier Sceau demande à Lorian s’il a une objection aux affectations ou aux personnes. Lorian évite la seconde voie et demande que les motifs des réaffectations liées aux noces soient mis par écrit.
+4. Le Premier Sceau accepte la consignation des motifs et décide du registre pour les noces : le service ordinaire reste autorisé, mais les appels hors affectation exigent deux noms. La gouvernante fait observer que le registre ne remplacera personne sur les tournées ; il maintient la règle pour rendre les accès traçables. Elle doit l’appliquer avec les effectifs réduits. Ce registre n’est pas le second contrôle des détenues et ne décide pas de leur sortie.
 5. Margaux accepte ce cadre après avoir obtenu la garantie que la personne demandée restera à son service. Lorian accepte la règle générale plutôt que de solliciter une exception ; la possibilité de contester une réaffectation ne libère personne des geôles.
-6. Le chancelier montre où seraient portées les demandes hors affectation. Lorian regarde les deux cases et n’y fait inscrire aucun nom. Il comprend qu’à force de demander Naelys, c’est lui-même qui désignerait le lien entre eux.
+6. Le Premier Sceau montre où seraient portées les demandes hors affectation. Lorian regarde les deux cases et n’y fait inscrire aucun nom. Il comprend qu’à force de demander Naelys, c’est lui-même qui désignerait le lien entre eux.
 
-**Vérification :** les quatre personnages obtiennent ou abandonnent quelque chose. Lorian gagne un moyen de contester les réaffectations et perd en discrétion ; Margaux garde une personne de confiance sans devenir sa complice. Couper sur la règle devenue personnelle, sans rencontre avec Naelys ni offre privée du chancelier, réservées à la suite.
+**Vérification :** les quatre personnages obtiennent ou abandonnent quelque chose. Lorian gagne un moyen de contester les réaffectations et perd en discrétion ; Margaux garde une personne de confiance sans devenir sa complice. Couper sur la règle devenue personnelle, sans rencontre avec Naelys ni offre privée du Premier Sceau, réservées à la suite.
 
 ## 6. Personnages
 
@@ -101,7 +101,7 @@
 | **Lorian** | Veut protéger Naelys et garder sa dignité. Il questionne le service, retourne le protocole puis négocie une garantie générale. Il sait prendre l’avantage, mais ce sont souvent d’autres qui en paient le prix. |
 | **Margaux** | Préserve la dignité de Lorian avec le mouchoir par bonté, non par calcul. Elle négocie ensuite pour garder une personne de confiance du Nord et accepte les contrôles une fois cette garantie obtenue. |
 | **Lady Margath** | Veut rendre l’installation de l’alliance difficile à contester. Elle sollicite l’approbation de son petit-fils plutôt qu’un aveu ; son souci de stabilité est réel, même si la surveillance lui donne du pouvoir. |
-| **Chancelier** | Veut déterminer ce que Lorian est prêt à accepter en échange d’une garantie. Il fait une concession effective, sans confidence ou rapprochement prématuré. |
+| **Premier Sceau** | Veut déterminer ce que Lorian est prêt à accepter en échange d’une garantie. Il fait une concession effective, sans confidence ou rapprochement prématuré. |
 | **Seigneur Margath** | Veut une présentation à la hauteur de son rang. Sa remarque et sa manière d’amener sa fille rendent tangible ce que le protocole exige d’elle ; nul besoin de présenter ses autres enfants. |
 | **Roi** | Veut montrer que la Couronne et le Nord font front ensemble. Il transforme la décision du Conseil en engagement visible, sans arbitrer ici chaque détail du service. |
 | **Garde et servante réaffectée** | L’un filtre et connaît les changements de relève ; l’autre cherche à rejoindre son nouveau poste et rapporte ce qu’elle a vu. Ils distinguent la procédure officielle de ses effets. |
@@ -119,16 +119,16 @@
 | Lorian / garde et servante | Comprendre où l’on peut passer et ce qu’il est advenu du personnel. | Lorian pense à Naelys et ne dit pas qu’il a aidé Valarya. Il doit se contenter de la différence entre être convoquée, être déplacée et être emmenée. |
 | Lorian / seigneur Margath, devant Margaux | Régler qui doit parcourir la salle pour la présentation. | Lorian cache sa limite physique ; le seigneur protège son prestige. Lorian reprend l’initiative, mais le geste du père retombe sur Margaux. |
 | Margaux / Lorian, devant la cour | Obtenir qu’elle soit consultée sur sa suite. | Lorian soutient une demande concrète, pas un pacte sentimental. Margaux montre qu’elle veut pouvoir agir dans un mariage déjà décidé. |
-| Lorian et Margaux / Lady Margath et chancelier | Fixer les règles d’affectation et les accès. | Lady Margath recherche une approbation ; le chancelier repère ce qui rend Lorian conciliant. Margaux peut nommer la personne qu’elle veut garder ; Lorian cache que la règle le touche à cause de Naelys. |
+| Lorian et Margaux / Lady Margath et Premier Sceau | Fixer les règles d’affectation et les accès. | Lady Margath recherche une approbation ; le Premier Sceau repère ce qui rend Lorian conciliant. Margaux peut nommer la personne qu’elle veut garder ; Lorian cache que la règle le touche à cause de Naelys. |
 
 ## 8. Cohérence et questions
 
 - **CRITIQUE — mariage et première rencontre :** au chapitre 11 structuré, Margaux n’assiste pas au vote et Lorian se souvient seulement de l’avoir vaguement aperçue autrefois. Traiter le chapitre 17 comme leur première rencontre au sens d’un premier échange. Si aucun aperçu antérieur ne doit exister, harmoniser cette mention au chapitre 11 ; ne pas remettre le vote en scène.
-- **CRITIQUE — incident et circulation de l’information :** Valarya a atteint les appartements de Lorian. Le renfort chez Oscar découle de l’élargissement du contrôle des accès princiers, non d’une attaque contre lui. Lorian ne connaît ni le fragment ni la destination de Valarya. La liaison avec Naelys n’est pas dévoilée ; ne pas faire comprendre à Margaux ou au chancelier qui se cache derrière la demande générale.
+- **CRITIQUE — incident et circulation de l’information :** Valarya a atteint les appartements de Lorian. Le renfort chez Oscar découle de l’élargissement du contrôle des accès princiers, non d’une attaque contre lui. Lorian ne connaît ni le fragment ni la destination de Valarya. La liaison avec Naelys n’est pas dévoilée ; ne pas faire comprendre à Margaux ou au Premier Sceau qui se cache derrière la demande générale.
 - **CRITIQUE — mort du Xelari soigné :** le garde rapporte une rumeur. Lorian ignore que le blessé a été étouffé, qu’il était lié à Aldren et qu’Oscar enquête sur sa mort ([chapitre 16](chapitre16_oscar.md)). Cette mort rend les contrôles plus durs et son silence plus coûteux. Son doute sur Valarya est repris au [chapitre 20](chapitre20_lorian.md), lorsqu’il se confie à Naelys.
 - **IMPORTANT — deux contrôles différents :** distinguer le contrôle exceptionnel du matin, où des servantes sont emmenées, du dispositif d’affectation lié au mariage, qui rend les visites traçables. Un échec sous pression ne démontre ni absence de fractale ni complicité. La mention « latente » concernant Valarya au [chapitre 12](chapitre12_valarya.md) lui est apprise ici par le garde, qui la tient du registre d’admission. Lorian comprend que ces femmes paient pour l’intruse qu’il a aidée à fuir ; il ne sait pas que l’inscription était fausse.
 - **IMPORTANT — sort des servantes emmenées, auteur seulement :** elles sont conduites au centre de pompage sous le palais, comme Thenros. Lorian l’apprendra plus tard, en découvrant ces centres : les deux révélations auront lieu ensemble. Ici, l’absence de date de retour suffit. Leur énergie vitale y est extraite pour alimenter les lampes à cristal. Elles paient en partie pour le mensonge de Valarya, qui ne le sait pas encore.
-- **IMPORTANT — raccords avec les chapitres voisins :** l’absence éventuelle d’Oscar à la réception n’est pas une preuve de ce qu’il pense de Lorian ; le lecteur a le contexte du chapitre 16, pas Lorian. Le [plan des chapitres 18 à 20](../brouillon/nouvelle_liste_chapitres.txt#L491-L525) garde le retour sur les conséquences pour Valarya et le rapprochement actif du chancelier pour plus tard.
+- **IMPORTANT — raccords avec les chapitres voisins :** l’absence éventuelle d’Oscar à la réception n’est pas une preuve de ce qu’il pense de Lorian ; le lecteur a le contexte du chapitre 16, pas Lorian. Le [plan des chapitres 18 à 20](../brouillon/nouvelle_liste_chapitres.txt#L491-L525) garde le retour sur les conséquences pour Valarya et le rapprochement actif du Premier Sceau pour plus tard.
 - **OPTIONNEL — signe de puissance :** garder les bannières, les cors ou l’escorte plutôt que l’ensemble du décor du brouillon. Ne pas assimiler les Xelaris éventuellement visibles dans le cortège aux Xelaris zombifiés dont la présence a été interdite au chapitre 11 structuré.
 
 **Raccords fixés :**

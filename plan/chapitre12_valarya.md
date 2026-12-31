@@ -1,11 +1,11 @@
 # Chapitre 12 — Valarya
 
-**Date :** Jour 9, fin de journée. Premier jour de travail au palais. Voir la [chronologie](chronologie.md).
+**Date :** Jour 9, fin de journée. Premier jour de travail au palais. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
 - **Rôle dans l’intrigue :** installer Valarya parmi les servantes Xelaris du palais et convertir son accès précaire en possibilité d’approcher Lorian. Le quotidien fait apparaître une contrainte institutionnelle et des rivalités entre personnes dominées, sans expliquer les disparitions.
-- **Évolution du personnage focal :** Valarya croit reconnaître une victime du prince en Naelys. L’attitude de celle-ci introduit pourtant un doute ; au lieu de le vérifier, Valarya retient ensuite une rumeur qui conforte sa lecture de Lorian. Son erreur devient un choix actif, pas seulement une tromperie subie.
+- **Évolution du personnage focal :** Valarya croit reconnaître une victime du prince en Naelys. L’attitude de celle-ci introduit pourtant un doute ; au lieu de le vérifier, Valarya entend ensuite la vérité et refuse d’y croire. Elle passe même un marché contre celle qui la protège. Son erreur devient un choix actif.
 - **Conséquence qui prépare la suite :** elle décide de surveiller Naelys et les déplacements du prince afin de trouver une occasion nocturne. L’intrusion et son retournement appartiennent au chapitre 14 ; les explications et la trêve au chapitre 15.
 - **Question laissée au lecteur :** Valarya vérifiera-t-elle ce qu’elle croit savoir avant de mettre en danger Naelys, son infiltration et sa recherche de Thenros ? Le lecteur connaît déjà la relation amoureuse : la tension vient de son interprétation erronée, non d’un mystère amoureux à recréer.
 
@@ -18,11 +18,11 @@
 - **Objectif du personnage focal :** repérer comment approcher Lorian pour lui demander ce qu’il a fait de Thenros et où celui-ci se trouve.
 - **Besoin ou désir profond :** retrouver une capacité d’action face à la disparition de son mentor et à sa propre impuissance devant le sort des Xelaris.
 - **Obstacle principal :** une affectation contrôlée, l’obligation d’obéir, le silence prudent de Naelys et les interprétations de Valarya, qui confond indices, peur et preuves.
-- **Choix décisif :** après avoir entrevu une contradiction dans sa vision du prince, elle utilise une rumeur non vérifiée pour justifier une surveillance clandestine plutôt que de poursuivre une vérification prudente.
-- **Coût du choix :** elle risque de rendre visible le lien de Naelys avec Lorian et de compromettre sa couverture. Son moyen de repli est resté chez Tomas ; elle n’obtient ni protection nouvelle ni preuve sur Thenros.
+- **Choix décisif :** après avoir entrevu une contradiction dans sa vision du prince, elle refuse une vérité qui innocenterait Lorian et accepte de rapporter les sorties de Naelys en échange des horaires du prince.
+- **Coût du choix :** elle trahit la seule personne qui la couvre, risque de rendre visible le lien de Naelys avec Lorian et de compromettre sa couverture. Son moyen de repli est resté chez Tomas ; elle n’obtient ni protection nouvelle ni preuve sur Thenros.
 - **Conséquence finale :** elle dispose d’un axe de surveillance, pas encore d’un accès nocturne garanti, et s’engage vers l’intrusion du chapitre 14.
 
-> Valarya veut approcher Lorian pour retrouver Thenros, mais son affectation et la surveillance du palais limitent ses déplacements. Elle choisit de surveiller le prince et Naelys en s’appuyant sur une rumeur qu’elle ne vérifie pas, ce qui prépare une intrusion dangereuse et menace un lien dont elle méconnaît la nature.
+> Valarya veut approcher Lorian pour retrouver Thenros, mais son affectation et la surveillance du palais limitent ses déplacements. Elle obtient les horaires du prince en vendant les sorties de Naelys et refuse la vérité qu’on lui donne, ce qui prépare une intrusion dangereuse et menace un lien dont elle méconnaît la nature.
 
 ## 3. Scène 1 développée — Apprendre le service, chercher le prince
 
@@ -67,7 +67,7 @@
 - **Information révélée, cachée ou mal interprétée :** l’absence de collier runique ne protège pas les servantes. Valarya perçoit une autorité incontestée dans cette situation ; elle ne connaît pas pour autant tout le droit religieux du royaume. Le lien avec le père de Draven relève d’abord de la préparation d’auteur si elle ne le connaît pas encore.
 - **Évolution émotionnelle :** surprise, réaction physique, peur, puis honte et colère contenues. Ne pas reproduire à l’identique les spasmes, le déroulé et la sortie silencieuse du chapitre 9.
 - **Élément à décrire :** le silence des autres travailleuses, l’arrêt puis la reprise des gestes, la prise discrète de Naelys et la neutralité des exécutants. La scène reste brève et sans détail graphique.
-- **Conséquence qui lance la scène suivante :** Valarya doit désormais quelque chose à la prudence de Naelys. Leur arrêt ou leur retard de travail fournit un point d’accroche aux piques de la rivale, sans transformer la sanction en prétexte anodin.
+- **Conséquence qui lance la scène suivante :** Valarya doit désormais quelque chose à la prudence de Naelys. Leur arrêt ou leur retard de travail fournit un point d’accroche aux piques de Sélis, sans transformer la sanction en prétexte anodin.
 - **Dernière image de la scène :** Naelys retire sa main seulement lorsque Valarya a repris le geste attendu.
 
 **Étapes d’action observables :**
@@ -78,7 +78,7 @@
 4. Valarya se fige et cesse son travail ; Naelys la retient discrètement et lui souffle de ne pas attirer l’attention.
 5. Valarya suit le départ de la servante du regard, puis abaisse les yeux. Elle ne révèle ni ses capacités ni sa mission.
 6. Sur l’avertissement de Naelys, elle reprend un geste concret. Les autres travailleuses font de même ; l’indice sonore reste unique et hors champ.
-7. Naelys lui fait poursuivre la tâche. Leur proximité momentanée et le retard éventuel seront ce que la rivale peut effectivement remarquer, pas la connaissance automatique de leurs pensées.
+7. Naelys lui fait poursuivre la tâche. Leur proximité momentanée et le retard éventuel seront ce que Sélis peut effectivement remarquer, pas la connaissance automatique de leurs pensées.
 
 **Vérification :** l’initiative de Valarya est limitée par une réaction subie, mais son choix ultérieur a un coût visible. Le danger et sa relation avec Naelys changent. La scène n’est utile que si cette menace contraint ses actions suivantes ; la réduire si elle ne fait que répéter la cruauté déjà montrée au chapitre 9. Couper après la reprise du travail.
 
@@ -87,77 +87,78 @@
 - **Fonction :** faire comprendre à Naelys que la venue d’Oscar a été orientée et offrir à Valarya un premier élément qui résiste à sa lecture de Lorian.
 - **Lieu et moment :** table de tri du linge, après la reprise du service. Les agents se sont éloignés ; à voix basse, les trois femmes peuvent s’entendre sans que le reste du poste saisisse leurs paroles.
 - **Point de vue :** Valarya. La compréhension et la décision intime de Naelys ne sont accessibles que par ses paroles et ses gestes.
-- **Personnages présents :** Valarya, Naelys et la rivale Xelari, encore sans nom établi.
-- **Utilité de chaque personnage :** la rivale cherche à atteindre Naelys et à affirmer sa position ; Naelys cherche à limiter ce qui se dit devant une inconnue ; Valarya écoute et teste son interprétation sans annoncer sa recherche de Thenros.
+- **Personnages présents :** Valarya, Naelys et Sélis. Valarya n’apprend son nom qu’à la scène 4 : d’ici là, l’appeler dans la prose la servante à la tresse.
+- **Utilité de chaque personnage :** Sélis cherche à atteindre Naelys et à affirmer sa position ; Naelys cherche à limiter ce qui se dit devant une inconnue ; Valarya écoute et teste son interprétation sans annoncer sa recherche de Thenros.
 - **Objectif immédiat du personnage focal :** comprendre pourquoi la place de Naelys auprès de Lorian suscite cette hostilité et si cela peut l’aider à l’approcher.
 - **Obstacle ou conflit :** les allusions supposent un passé que Valarya ignore. Une question trop précise peut révéler son intérêt. La scène précédente interdit une conversation ouvertement compromettante à portée des autorités.
-- **Action principale :** la rivale apporte au poste la corbeille du linge propre, après la reprise du service, assez loin des agents pour parler bas. Grande, mince, tresse sombre et cicatrice au sourcil gauche comme au chapitre 7 ; ici, ses doigts rougis par le travail et son tablier repris aux poignets l’inscrivent dans le service. Elle retire à Naelys la pièce mise de côté pour Lorian, la replie exactement comme elle, puis la repose plus brutalement que nécessaire. Quand Naelys la lui reprend sans un mot, la rivale sourit d’un seul coin et revient sur la venue d’Oscar.
+- **Action principale :** Sélis apporte au poste la corbeille du linge propre, après la reprise du service, assez loin des agents pour parler bas. Grande, mince, tresse sombre et cicatrice au sourcil gauche comme au chapitre 7 ; ici, ses doigts rougis par le travail et son tablier repris aux poignets l’inscrivent dans le service. Elle retire à Naelys la pièce mise de côté pour Lorian, la replie exactement comme elle, puis la repose plus brutalement que nécessaire. Quand Naelys la lui reprend sans un mot, Sélis sourit d’un seul coin et revient sur la venue d’Oscar.
 - **Choix effectué :** Valarya reste occupée à sa tâche, écoute et pose au plus une demande d’éclaircissement neutre. Elle renonce à demander brutalement ce que Lorian aurait fait subir à Naelys.
-- **Information révélée, cachée ou mal interprétée :** la rivale mime le mouvement de menton du chapitre 7 : « Je lui ai montré la porte. Je n’ai même pas eu à lui parler. » Elle sait qu’elle a préparé l’accès et a déjà vu Naelys entrer hors service. Elle supposait une visite interdite ce soir-là, sans avoir vu ni confirmé l’intimité. Sa commanditaire, la clé et la promesse restent hors du récit focalisé.
-- **Évolution émotionnelle :** méfiance envers la rivale, attention aux réactions de Naelys, puis doute limité : pourquoi celle qu’elle supposait simplement dominée semble-t-elle protéger un lien plutôt que chercher à le rompre ? Cela ouvre une hypothèse, pas une découverte amoureuse.
+- **Information révélée, cachée ou mal interprétée :** Sélis mime le mouvement de menton du chapitre 7 : « Je lui ai montré la porte. Je n’ai même pas eu à lui parler. » Elle sait qu’elle a préparé l’accès et a déjà vu Naelys entrer hors service. Elle supposait une visite interdite ce soir-là, sans avoir vu ni confirmé l’intimité. Sa commanditaire, la clé et la promesse restent hors du récit focalisé.
+- **Évolution émotionnelle :** méfiance envers Sélis, attention aux réactions de Naelys, puis doute limité : pourquoi celle qu’elle supposait simplement dominée semble-t-elle protéger un lien plutôt que chercher à le rompre ? Cela ouvre une hypothèse, pas une découverte amoureuse.
 - **Élément à décrire :** une tâche poursuivie trop mécaniquement, une réponse interrompue, des larmes retenues si elles sont visibles. Éviter tout aveu intérieur attribué à Naelys.
-- **Conséquence qui lance la scène suivante :** Valarya demande à quelle heure le prince est encore dans son aile. La rivale y entend une occasion de détourner la nouvelle vers les visites de Naelys et de faire écarter celle-ci du service personnel ; elle ne devine rien de Thenros.
+- **Conséquence qui lance la scène suivante :** Valarya demande à quelle heure le prince est encore dans son aile. Sélis y entend une occasion de détourner la nouvelle vers les visites de Naelys et de faire écarter celle-ci du service personnel ; elle ne devine rien de Thenros.
 - **Dernière image de la scène :** Naelys ramène la conversation au service tandis que Valarya reste avec une information qu’elle ne sait pas interpréter.
 
 **Étapes d’action observables :**
 
-1. La rivale apporte le linge propre et réclame d’un geste la place de Naelys à la table. Naelys décale la corbeille, pas sa place : elles ont manifestement déjà eu cette querelle.
-2. La rivale imite son pli sur le linge destiné au prince et offre de le porter à sa place. Naelys le lui reprend : « Celui-là, je m’en charge. » La rivale laisse sa propre pile se défaire pour suivre des yeux le linge que Naelys vient de lui retirer.
-3. La rivale reprend son sourire et mime le signe du menton adressé à Oscar ; elle revendique seulement le guidage, sans nommer sa commanditaire ni la clé.
+1. Sélis apporte le linge propre et réclame d’un geste la place de Naelys à la table. Naelys décale la corbeille, pas sa place : elles ont manifestement déjà eu cette querelle.
+2. Sélis imite son pli sur le linge destiné au prince et offre de le porter à sa place. Naelys le lui reprend : « Celui-là, je m’en charge. » Sélis laisse sa propre pile se défaire pour suivre des yeux le linge que Naelys vient de lui retirer.
+3. Sélis reprend son sourire et mime le signe du menton adressé à Oscar ; elle revendique seulement le guidage, sans nommer sa commanditaire ni la clé.
 4. Naelys, qui sait qu’Oscar est entré mais ignore ce qu’il a compris, arrête son geste : « C’était toi ? » Elle finit son pli avant de lui reprendre la corbeille. Le trouble est visible ; son silence futur envers Lorian reste une note d’auteur.
 5. Valarya suspend une question directe. Elle peut solliciter une précision neutre, mais ne prononce ni accusation contre Lorian ni nom de Thenros.
 6. Naelys ferme l’échange et revient à la tâche. Ses gestes peuvent suggérer le bouleversement ; ils ne prouvent pas qu’elle a décidé de se taire auprès de Lorian.
 7. Valarya reprend son travail en observant les deux femmes. Elle n’assimile plus sans réserve le secret de Naelys à une simple contrainte du prince.
 
-**Vérification :** Valarya agit discrètement pour recueillir de l’information. La relation entre les trois femmes et l’interprétation du prince changent. La scène est indispensable à la fissure du préjugé, à condition de ne pas devenir un exposé complet du complot. Elle se termine sur une question nouvelle, avant la rumeur qui la recouvrira.
+**Vérification :** Valarya agit discrètement pour recueillir de l’information. La relation entre les trois femmes et l’interprétation du prince changent. La scène est indispensable à la fissure du préjugé, à condition de ne pas devenir un exposé complet du complot. Elle se termine sur une question nouvelle, à laquelle Sélis répondra sans être crue.
 
-## 6. Scène 4 développée — Choisir la rumeur plutôt que le doute
+## 6. Scène 4 développée — La vérité et le marché
 
-- **Fonction :** donner à la rivale une prise sur Valarya et faire de la décision finale une conséquence des scènes précédentes.
-- **Lieu et moment :** poursuite du travail ou trajet de service, le même jour. Une brève possibilité de parler sans que Naelys corrige immédiatement la rumeur est nécessaire ; elle n’est pas encore justifiée dans les notes.
-- **Point de vue :** Valarya ; aucune confirmation narrative de la véracité de la rumeur.
-- **Personnages présents :** Valarya et la rivale ; Naelys avant ou après le bref échange selon le dispositif retenu. Aucun départ de Naelys n’est considéré comme acquis sans tâche pour le motiver.
-- **Utilité de chaque personnage :** Valarya cherche un accès concret au prince ; la rivale transforme cet intérêt en moyen de nuisance ; Naelys, si elle revient, rappelle que Valarya agit aussi à ses dépens.
-- **Objectif immédiat du personnage focal :** savoir quand Lorian est accessible sans attirer l’attention des personnes qui contrôlent les affectations.
-- **Obstacle ou conflit :** la rivale n’est pas une source fiable ; l’accès nocturne demeure interdit ou surveillé selon des règles à fixer. Valarya ne possède aucune preuve reliant ces visites à Thenros.
-- **Action principale :** Valarya tente une question circonscrite sur les habitudes du prince. La rivale lui affirme qu’il reçoit des Xelaris en secret la nuit. Valarya ne reçoit pas un récit d’abus : elle l’ajoute elle-même à une information ambiguë, parce que cela rejoint les rumeurs du chapitre 9. Elle choisit ensuite un premier comportement de surveillance compatible en apparence avec son service.
-- **Choix effectué :** plutôt que confronter cette affirmation à la réaction de Naelys ou attendre une vérification, Valarya décide d’observer le couple de loin et de chercher une occasion nocturne. Elle ne tente pas encore l’intrusion.
-- **Information révélée, cachée ou mal interprétée :** les visites concernent Naelys ; leur pluralisation produit une généralisation trompeuse. Aucun nouveau sort de Thenros n’est révélé. Valarya ne sait pas qu’elle subit un second détournement d’information après les gardes du chapitre 9.
-- **Évolution émotionnelle :** doute inconfortable, soulagement trompeur de retrouver une explication familière, puis détermination. Une trace du doute subsiste pour éviter une remise à zéro artificielle.
-- **Élément à décrire :** Valarya retient un passage autorisé ou une habitude observable, pas une carte complète du palais ; elle choisit où porter son attention au prochain déplacement. Le signe concret reste à sélectionner.
-- **Conséquence qui lance la suite :** la surveillance prépare l’intrusion du chapitre 14. Le chapitre 13 peut avancer simultanément la décision d’Oscar, sans faire d’une ignorance supposée de Naelys un fait établi.
-- **Dernière image de la scène :** en reprenant le trajet ordonné, Valarya repère un point d’observation possible et décide d’y prêter attention lors d’un prochain service. Aucun accès nocturne n’est encore acquis.
+- **Fonction :** donner un nom et une peur à Sélis, faire entendre à Valarya une vérité qu’elle refuse, puis lui faire trahir Naelys.
+- **Lieu et moment :** poste du linge, le même jour. Naelys est partie avec la desserte de l’autel ; les deux femmes comptent les pièces, toujours en service.
+- **Point de vue :** Valarya.
+- **Personnages présents :** Valarya et Sélis ; Naelys revient à la fin.
+- **Utilité de chaque personnage :** Valarya cherche un accès au prince ; Sélis cherche une place qui la protège ; Naelys, en revenant, rend la trahison concrète.
+- **Objectif immédiat du personnage focal :** savoir quand Lorian est accessible.
+- **Obstacle ou conflit :** Sélis ne donne rien pour rien. Son prix est la seule personne qui ait aidé Valarya.
+- **Action principale :** Valarya lui demande son nom. « Sélis. Tu es la première à demander. » Un instant, elles sont presque du même côté. Valarya l’interroge ensuite sur le prince. Sélis dit vrai : « Naelys y va la nuit. Elle en ressort en souriant. » Valarya n’y croit pas : elle conclut qu’on oblige Naelys à sourire. Sélis lui montre alors le tableau de service et ce qui lui fait peur, puis propose l’échange : les horaires du prince contre les sorties de Naelys.
+- **Choix effectué :** Valarya accepte. Elle se dit qu’elle observera Naelys pour la sauver du prince. Elle sait pourtant qu’elle vend quelqu’un qui l’a couverte le jour même.
+- **Information révélée, cachée ou mal interprétée :** Sélis rapporte ce qu’elle a vu et rien de plus : Naelys entre, Naelys ressort, Naelys sourit. Elle n’a pas surpris la liaison. Elle ne sait pas où partent les servantes rayées ; elle a seulement remarqué lesquelles partent d’abord. Valarya n’apprend rien sur Thenros. **Auteur seulement :** Sélis ne parle ni de sa commanditaire ni de la clé.
+- **Évolution émotionnelle :** curiosité sincère, courte proximité, refus de ce qui contredit sa colère, puis honte d’accepter si vite.
+- **Élément à décrire :** les doigts rougis de Sélis arrêtés sur une pile quand on lui demande son nom ; les noms rayés du tableau ; le linge du prince, que Naelys a plié et que Valarya compte.
+- **Conséquence qui lance la suite :** Valarya dispose des horaires du prince, qui rendent possible l’intrusion du [chapitre 14](chapitre14_lorian.md). Sélis dispose d’une informatrice auprès de Naelys.
+- **Dernière image de la scène :** Naelys revient, voit que Valarya a mal compté et corrige l’erreur avant le passage de la gouvernante. Valarya la remercie, puis note l’heure de son retour.
 
 **Étapes d’action observables :**
 
-1. Naelys emporte la desserte de l’autel qu’elle a héritée de la servante sanctionnée. Valarya et la rivale restent au poste pour compter le linge, hors de portée de voix de Naelys mais toujours en service.
-2. Valarya revient sur l’heure de la dernière tournée, sous prétexte de ne pas déranger le prince avec une livraison. La rivale reconnaît l’intérêt qu’elle a repéré et lui donne une raison de surveiller Naelys.
-3. La rivale affirme que le prince reçoit des Xelaris en secret la nuit. Elle n’explique ni comment elle le sait au juste ni qui lui a demandé d’intervenir auprès d’Oscar.
-4. Valarya demande une précision limitée ou observe la réponse évasive. Aucun renseignement ne constitue une preuve sur Thenros ; la rivale ne lui remet ni clé ni passage secret opportun.
-5. Valarya coupe ses questions avant d’exposer sa mission. Elle relie intérieurement cette version aux ragots déjà entendus et laisse de côté ce qui l’avait fait douter.
-6. En reprenant la tâche ou le trajet assigné, elle passe devant le tableau de service. Le nom de la servante dont elle occupe le lit y est rayé ; à côté, le même mot que le sien : « latente ». Elle le remarque sans pouvoir dire ce qu’il signifie, puis note l’heure à laquelle la dernière tournée quitte l’aile du prince.
-7. Elle décide de surveiller Naelys et Lorian puis de profiter d’une occasion nocturne, sans encore enfreindre un contrôle ni entrer dans les appartements du prince.
+1. Naelys emporte la desserte de l’autel héritée de la servante sanctionnée. Valarya et Sélis comptent le linge, hors de portée de sa voix.
+2. Valarya pense à Idrel, qui lui a donné son nom avant de courir ([chapitre 6](chapitre6_valarya.md)). Elle demande le sien à la servante. « Sélis. Tu es la première à demander. » Elle le dit en se moquant, mais ses mains se sont arrêtées.
+3. Valarya demande l’heure de la dernière tournée chez le prince, sous prétexte de ne pas le déranger. Sélis a déjà remarqué son intérêt.
+4. Sélis répond : « Naelys y va la nuit. Elle en ressort en souriant. » Valarya revoit l’eau tiède, le linge mis de côté, la rougeur. Tout s’accorde avec cette phrase. Elle choisit l’autre explication : on apprend à sourire quand on y est forcée.
+5. Sélis désigne le tableau de service. Plusieurs noms y sont rayés. « Celles qui ne servent personne en particulier partent les premières. » Elle n’a pas de maître attitré ; Naelys en a un. À côté du nom rayé de la servante dont Valarya occupe le lit figure le même mot que le sien : « latente ». Valarya le remarque sans pouvoir dire ce qu’il signifie.
+6. Sélis fixe le marché : elle donnera les horaires du prince et le service du soir où l’on manque de bras ; Valarya lui dira quand Naelys sort de sa tournée, et combien de temps. Elle ne dit pas ce qu’elle en fera.
+7. Valarya accepte. Elle ne prononce pas le nom de Thenros. Sélis ne lui remet ni clé ni passage secret.
+8. Naelys revient et rattrape son erreur de compte sans un reproche. Valarya retient l’heure.
 
-**Vérification :** Valarya cherche un renseignement et prend une décision fautive ; elle n’est pas seulement destinataire d’un mensonge. L’objectif passe du repérage général à la surveillance ciblée et le danger s’accroît. La scène est indispensable comme clôture causale ; elle doit finir après le premier engagement observable, avant l’intrusion.
+**Vérification :** au [chapitre 9](chapitre9_valarya.md), Valarya lit un document vrai et se trompe sur son sens. Ici, on lui dit la vérité et elle la refuse ; puis elle agit contre une innocente. La scène doit laisser comprendre la peur de Sélis sans l’excuser.
 
 ## 7. Personnages
 
-- **Valarya :** veut retrouver Thenros en approchant Lorian. Elle détourne ses tâches vers le renseignement, retient ses impulsions et choisit finalement une surveillance fondée sur une lecture biaisée ; ses décisions relient toutes les scènes.
-- **Naelys :** doit former une nouvelle sans se compromettre ni désobéir. Elle transmet les règles, protège Valarya d’un signalement et limite l’échange avec la rivale ; sa prudence est une action de survie, pas un simple obstacle à l’enquête. Elle couvre aussi ses maladresses devant la gouvernante, sans rien demander en échange.
+- **Valarya :** veut retrouver Thenros en approchant Lorian. Elle détourne ses tâches vers le renseignement, retient ses impulsions et choisit finalement de vendre les sorties de Naelys pour obtenir les horaires du prince ; ses décisions relient toutes les scènes.
+- **Naelys :** doit former une nouvelle sans se compromettre ni désobéir. Elle transmet les règles, protège Valarya d’un signalement et limite l’échange avec Sélis ; sa prudence est une action de survie, pas un simple obstacle à l’enquête. Elle couvre aussi ses maladresses devant la gouvernante, sans rien demander en échange ; Valarya vend pourtant ses sorties à Sélis.
 - **Lorian :** traverse le couloir après le Conseil, affaibli selon la continuité du chapitre 11. Sa brève présence rend l’objectif accessible en apparence ; il ne s’arrête pas pour livrer des renseignements et Valarya ne lit pas ses pensées.
-- **La rivale Xelari :** veut évincer Naelys et affirmer un avantage. Elle revendique son intervention auprès d’Oscar puis exploite l’intérêt de Valarya ; son rôle demande un intérêt concret et une appréciation du risque, non une cruauté sans limite.
+- **Sélis :** servante xelari sans maître attitré. Elle a remarqué que les servantes comme elle sont rayées les premières du tableau. Elle veut la place de Naelys parce que cette place protège ; la jalousie vient par-dessus. Elle dit la vérité à Valarya, puis lui vend des horaires. Personne ne lui avait jamais demandé son nom.
 - **Le chef religieux, père de Draven :** fait appliquer sa lecture de l’ordre religieux. Il rend visible une autorité institutionnelle ; son titre est Voix de la Voie, son nom reste à choisir ; ne pas donner automatiquement sa parenté pour connue de Valarya.
 - **La servante sanctionnée :** veut accomplir sa tâche et éviter la sanction après l’accident. Lui conserver au moins une réaction humaine perceptible, sans inventer une biographie ni en faire un simple accessoire destiné à provoquer Valarya.
 - **Agents d’application :** emmènent la servante et rendent la décision effective. Les garder anonymes et peu nombreux ; fusionner leurs fonctions si aucun acte distinct ne justifie leur multiplication.
 
-**Personnages hors scène :** Tomas est le fournisseur inscrit au registre du palais pour le recrutement de Valarya. Il garde ses affaires et attend leur rendez-vous nocturne ; il n’intervient pas dans les scènes du Jour 8. La gouvernante a ordonné la formation ; Oscar est l’objet des allusions ; Thenros demeure l’enjeu de la recherche. La commanditaire de la rivale ne paraît pas et n’est pas identifiée. Aucun retour au Refuge ni intervention du Père n’est nécessaire ici.
+**Personnages hors scène :** Tomas est le fournisseur inscrit au registre du palais pour le recrutement de Valarya. Il garde ses affaires et attend leur rendez-vous nocturne ; il n’intervient pas dans les scènes du Jour 8. La gouvernante a ordonné la formation ; Oscar est l’objet des allusions ; Thenros demeure l’enjeu de la recherche. La commanditaire de Sélis ne paraît pas et n’est pas identifiée. Aucun retour au Refuge ni intervention du Père n’est nécessaire ici.
 
 ## 8. Descriptions et dialogues
 
 ### Éléments indispensables à préparer
 
 - **Lieu et atmosphère :** deux ou trois seuils fonctionnels suffisent à distinguer les espaces de service et les accès restreints. L’ordre du palais contraste avec les quartiers populaires, sans effacer la précarité des servantes.
-- **Gestes et rapports de force :** Naelys corrige un geste de travail, arrête discrètement Valarya, puis ferme l’échange avec la rivale. Valarya apprend à paraître occupée tout en observant. La rivale agit à un moment où son statut ou sa tâche autorise sa présence.
+- **Gestes et rapports de force :** Naelys corrige un geste de travail, arrête discrètement Valarya, puis ferme l’échange avec Sélis. Valarya apprend à paraître occupée tout en observant. Sélis agit à un moment où son statut ou sa tâche autorise sa présence.
 - **État physique et émotionnel :** la fatigue de l’infiltration peut peser, mais aucun épuisement nouveau n’est établi. La réaction corporelle face à la sanction rappelle le chapitre 9 sans en expliquer l’origine ni reproduire toute sa mise en scène.
 - **Élément politique :** une affectation n’est pas une liberté de mouvement. L’absence de collier runique ne signifie pas l’absence de contrôle. La sanction exige une autorité et une procédure lisibles, sans exposé de droit religieux. Les servantes n’ont pas de collier parce que leurs dons servent au palais. Une « latente » n’a aucun don à offrir : elle est donc tolérée pour son apparence, et la première dont on peut se passer.
 - **Magie et objets :** Valarya n’a pas de fractale ; le contrôle a été falsifié par un inspecteur payé par Tomas. Ses affaires et son fragment sont restés chez celui-ci. Ne pas nommer leur fonction secrète dans une rétrospection explicative ; ne pas inventer un nouveau pouvoir pour contourner les contrôles. L’objet contaminé de Volem se trouve aussi dans ce paquet.
@@ -179,31 +180,32 @@
 - **Sous-texte :** aucune intention hostile n’est nécessaire pour devenir vulnérable ; être témoin n’offre aucune protection.
 - **Rapport de force :** l’autorité ferme toute contestation ; l’avertissement de Naelys lui donne ensuite un ascendant pratique sur Valarya, sans créer immédiatement de confiance.
 
-**Rivale / Naelys, entendues par Valarya — la porte indiquée à Oscar**
-- **Objectifs :** la rivale veut blesser et affirmer son pouvoir ; Naelys veut éviter d’offrir une prise supplémentaire ; Valarya veut comprendre les allusions.
+**Sélis / Naelys, entendues par Valarya — la porte indiquée à Oscar**
+- **Objectifs :** Sélis veut blesser et affirmer son pouvoir ; Naelys veut éviter d’offrir une prise supplémentaire ; Valarya veut comprendre les allusions.
 - **Sujet apparent / véritable sujet :** un incident de service et une visite d’Oscar / une proximité privilégiée menacée.
-- **Information cachée :** la commanditaire, la clé et le marché restent absents de l’échange. La rivale ne peut revendiquer que ce qu’elle a fait et observé ; elle n’a pas surpris la liaison.
-- **Sous-texte :** la rivale prétend maîtriser une situation dont elle ne mesure peut-être pas toutes les conséquences.
-- **Rapport de force :** Naelys perd la possibilité de croire au simple hasard ; la rivale découvre ou confirme l’intérêt de Valarya.
+- **Information cachée :** la commanditaire, la clé et le marché restent absents de l’échange. Sélis ne peut revendiquer que ce qu’elle a fait et observé ; elle n’a pas surpris la liaison.
+- **Sous-texte :** Sélis prétend maîtriser une situation dont elle ne mesure peut-être pas toutes les conséquences.
+- **Rapport de force :** Naelys perd la possibilité de croire au simple hasard ; Sélis découvre ou confirme l’intérêt de Valarya.
 
-**Valarya / rivale — les visites nocturnes**
-- **Objectifs :** Valarya cherche une occasion d’approche ; la rivale veut qu’une nouvelle témoin mette en cause les visites de Naelys pour lui faire perdre son affectation.
-- **Sujet apparent / véritable sujet :** les habitudes nocturnes du prince / l’usage d’une nouvelle venue contre Naelys.
-- **Information cachée :** la mission de Valarya, la réalité des rencontres et l’organisation de la première intervention de la rivale.
-- **Sous-texte :** la rivale laisse Valarya formuler elle-même l’accusation la plus grave ; elle n’a pas à connaître Thenros pour orienter sa lecture.
-- **Rapport de force :** Valarya croit obtenir un avantage ; la rivale choisit le cadrage de l’information. La décision de surveiller demeure celle de Valarya.
+**Valarya / Sélis — le nom, la vérité, le marché**
+- **Objectifs :** Valarya cherche une occasion d’approche ; Sélis veut une informatrice auprès de Naelys pour prendre sa place.
+- **Sujet apparent / véritable sujet :** les horaires de service / laquelle des trois sera protégée.
+- **Information cachée :** la mission de Valarya, la commanditaire de Sélis et l’usage qu’elle fera des renseignements.
+- **Sous-texte :** pour une fois, Sélis ne ment pas. Valarya n’entend que ce qui sert sa colère.
+- **Rapport de force :** la question du nom donne un bref avantage à Valarya ; Sélis le reprend en fixant le prix.
 
 ## 9. Cohérence et questions
 
 ### Problèmes importants
 
 - **Raccord acté :** l’inconnue auprès de Naelys au chapitre 11 est Valarya, admise la veille. Aperçu sans identification pour Lorian, reconnaissance d’après Thenros pour Valarya ; première conversation au chapitre 14. Ne pas rejouer le passage de Lorian au chapitre 12 : garder le regard et le sens erroné que Valarya donne à sa réserve.
-- **Savoir de la rivale :** elle connaît la porte, son accès de service et les allées et venues de Naelys, pas ce qui se passe dans la chambre. Les « Xelaris » reçues la nuit sont une généralisation intéressée à partir d’une seule personne observée. Oscar reste le seul tiers à avoir surpris l’intimité.
+- **Savoir de Sélis :** elle connaît la porte, son accès de service et les allées et venues de Naelys, pas ce qui se passe dans la chambre. Elle rapporte exactement ce qu’elle a observé : une seule personne, ses heures, son sourire. Oscar reste le seul tiers à avoir surpris l’intimité.
 - **CRITIQUE — focalisation sur Naelys :** « elle comprend » et « décide de ne rien dire à Lorian » sont des notes d’auteur, pas des faits directement racontables depuis Valarya. Montrer une réaction ; confirmer son silence plus tard par une scène ou une parole accessible au bon point de vue. Ne pas lui prêter une ignorance totale de la découverte d’Oscar : elle peut en connaître la survenue sans savoir ce qu’il a reconnu ou déduit.
-- **Commandite — auteur seulement :** la fausse Mylenne choisit le créneau et fait obtenir une clé de service pour qu’Oscar surprenne ce qui se passe chez Lorian ; elle laisse miroiter à la rivale la place de Naelys. La rivale ouvre elle-même la porte et improvise le signal muet. Elle croit qu’Oscar réglera l’affaire en famille en demandant une réaffectation, et que son trajet avec le linge lui fournit un alibi. Son calcul peut être faux. Les piques à Naelys et la rumeur confiée à Valarya sont ses propres initiatives, pas de nouveaux ordres de la commanditaire.
+- **Commandite — auteur seulement :** la fausse Mylenne choisit le créneau et fait obtenir une clé de service pour qu’Oscar surprenne ce qui se passe chez Lorian ; elle laisse miroiter à Sélis la place de Naelys, donc la sécurité. Sélis ouvre elle-même la porte et improvise le signal muet. Elle croit qu’Oscar réglera l’affaire en famille en demandant une réaffectation, et que son trajet avec le linge lui fournit un alibi. Son calcul peut être faux. Les piques à Naelys et le marché passé avec Valarya sont ses propres initiatives, pas de nouveaux ordres de la commanditaire.
 - **IMPORTANT — chronologie et admission :** Tomas remet Valarya au palais le soir du Jour 8. Contrôle, fouille et affectation tiennent dans la soirée ; elle commence à travailler au Jour 9.
 - **IMPORTANT — « latente », auteur seulement :** le mot qui sauve Valarya la met en danger. Les Xelaris jugés défectueux ou latents sont les premiers transférés vers les centres de pompage. Ne donner que le nom rayé et le mot répété.
-- **IMPORTANT — quatre jours avant l’intrusion :** quatre jours, du Jour 9 au Jour 13, passent entre ce chapitre et le [chapitre 14](chapitre14_lorian.md). Valarya apprend les rondes et obtient peu à peu le service du soir. Elle reste mauvaise servante : elle sursaute quand on la touche, casse, répond trop vite. Naelys la couvre, ce qui rend sa méfiance envers elle plus cruelle. Le rendez-vous avec Tomas est fixé à la fin de ce délai.
+- **IMPORTANT — quatre jours avant l’intrusion :** quatre jours, du Jour 9 au Jour 13, passent entre ce chapitre et le [chapitre 14](chapitre14_lorian.md). Valarya apprend les rondes et obtient le service du soir grâce à Sélis. En échange, elle lui rapporte au moins une sortie de Naelys. Elle reste mauvaise servante : elle sursaute quand on la touche, casse, répond trop vite. Naelys la couvre, ce qui rend sa trahison plus cruelle. Le rendez-vous avec Tomas est fixé à la fin de ce délai.
+- **IMPORTANT — portée du marché, auteur seulement :** Valarya ne rapporte que des heures. L’observateur d’Ism qui a vu Naelys sortir ([chapitre 14](chapitre14_lorian.md)) est une source distincte. Ce que Sélis fait de ces renseignements reste à fixer ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)).
 - **Dialogue du croisement :** ne pas commenter le passage du prince. La question sur la livraison du linge conduit au détail de l’eau tiède, que Naelys donne sans y être invitée.
 - **IMPORTANT — portée du détail intime :** connaître une toux ou un soin ordinaire prouve une proximité de service, pas nécessairement une liaison ou une emprise. Le sens vient de la réaction et du biais de Valarya. Le rituel demeure celui d’Orethis.
 - **IMPORTANT — doute véritable :** cacher un lien ou craindre Oscar n’exclut pas une relation contrainte. Il faut un signe observable de l’attachement volontaire de Naelys, encore ambigu pour Valarya, pour que le doute soit causé plutôt que décrété.
@@ -213,7 +215,7 @@
 - **IMPORTANT — coût de l’entrée :** le contrôle déclaré « latent », le paiement de l’inspecteur, la dette envers le réseau et la remise des affaires doivent rester cohérents. Préciser ce que Valarya sait réellement de ces transactions et ce qu’elle a accepté. Elle ne peut constater le vol du petit objet qu’à partir d’un indice accessible.
 - **IMPORTANT — accès nocturne :** être servante permet d’observer certains déplacements, pas d’entrer librement chez Lorian. La surveillance doit produire une occasion concrète au chapitre 14, avec un risque et des limites, pas un passe-droit rétroactif.
 - **IMPORTANT — fragment et Refuge :** Tomas conserve le paquet, fragment compris. Poser seulement le lieu et la raison du rendez-vous nocturne. La récupération et l’activation ont lieu au chapitre 15 ; le chapitre 18 reprend les conséquences de ce même départ. Ne révéler ici ni la fonction du fragment ni ses règles d’usage.
-- **IMPORTANT — répétitions :** le chapitre 9 montrait déjà une agression, la sidération de Valarya et une rumeur contre Lorian. Ici, l’apport doit être la légitimation institutionnelle, la protection pratique de Naelys et le choix de recouvrir un doute. Sans ces différences, le chapitre répéterait le même mouvement.
+- **IMPORTANT — répétitions :** le chapitre 9 montrait déjà une agression, la sidération de Valarya et une fausse piste contre Lorian. Ici, l’apport doit être la légitimation institutionnelle, la protection pratique de Naelys, la vérité refusée et la trahison. Sans ces différences, le chapitre répéterait le même mouvement.
 - **IMPORTANT — connaissances de Valarya :** elle ne connaît pas automatiquement le père de Draven, l’innocence de Lorian dans l’atelier ni les détails du transfert. Le lecteur en sait davantage ; ne pas importer ce savoir dans ses observations.
 - **IMPORTANT — numérotation des conséquences :** chapitre 12 : décision ; chapitre 14 : intrusion et couteau de Lorian sous la gorge de Valarya ; chapitre 15 : explications et trêve. Corriger les formulations antérieures ambiguës sans déplacer ces étapes ici.
 
@@ -222,11 +224,11 @@
 #### Décisions actées
 
 1. **Croisement :** Valarya auprès de Naelys, regard unique, interprétation asymétrique.
-2. **Rivale :** accès préparé et guidage muet sur un créneau fourni ; visite soupçonnée, liaison non confirmée.
-3. **Prise sur Valarya :** sa question sur l’heure de la tournée révèle son intérêt. La rivale espère faire réaffecter Naelys, sans connaître Thenros.
+2. **Sélis :** accès préparé et guidage muet sur un créneau fourni ; visite soupçonnée, liaison non confirmée.
+3. **Prise sur Valarya :** sa question sur l’heure de la tournée révèle son intérêt. Sélis échange les horaires du prince contre les sorties de Naelys, sans connaître Thenros.
 4. **Sanction et service :** linge consacré tombé, billet du chef religieux, tâches redistribuées par la gouvernante. La parenté avec Draven n’est pas nécessaire en scène.
 5. **Méprise et doute :** réserve prise pour du mépris, eau tiède et linge préparé de sa propre initiative par Naelys.
-6. **Échanges :** corbeille de linge apportée par la rivale ; desserte de l’autel qui éloigne Naelys. Elle savait qu’Oscar était entré, pas qu’il avait été guidé.
+6. **Échanges :** corbeille de linge apportée par Sélis ; desserte de l’autel qui éloigne Naelys. Elle savait qu’Oscar était entré, pas qu’il avait été guidé.
 
 #### Décisions importantes
 
@@ -234,19 +236,19 @@
 8. Quelle réaction corporelle rappelle le chapitre 9 sans le recopier, et quel geste volontaire marque le retour de Valarya à sa couverture ?
 9. Qu’est-ce que Valarya sait du paiement de l’inspecteur, de la dette au Syndicat et des transferts ayant créé le manque de personnel ? Qu’est-ce qui reste seulement dans la préparation d’auteur ?
 10. Combien de temps sépare le croisement, le travail près de l’autel et l’échange final ? À quel moment du chapitre 14 la surveillance trouvera-t-elle une occasion, et quelle sera la conséquence d’une absence au service ?
-11. Comment le chapitre 13 distinguera-t-il la connaissance qu’Oscar a d’une relation avec une Xelari de l’identification éventuelle de Naelys ? Comment rendre perceptible plus tard que Naelys n’a pas parlé de la rivale à Lorian ?
+11. Comment le chapitre 13 distinguera-t-il la connaissance qu’Oscar a d’une relation avec une Xelari de l’identification éventuelle de Naelys ? Comment rendre perceptible plus tard que Naelys n’a pas parlé de Sélis à Lorian ?
 12. Quel prix durable l’incident impose-t-il à Valarya et à sa conduite envers Naelys, au-delà d’une colère passagère ?
 
 #### Détails secondaires
 
-13. Quel nom donner à la rivale ? Son rang, sa tâche et son pouvoir réel importent davantage qu’un portrait développé.
+13. **DÉCIDÉ :** elle s’appelle Sélis et n’a pas de maître attitré. Valarya est la première à lui demander son nom.
 14. Quel objet de service sert à ancrer l’apprentissage et la reprise du travail ? Quel unique indice sonore suggère la sanction hors champ sans surenchère ?
 15. Quel petit objet distinct du fragment Tomas a-t-il dérobé, quand l’absence sera-t-elle remarquée et quelle conséquence aura-t-elle ? Il n’est pas nécessaire de le révéler dans ce chapitre.
 
 ### Continuité à reporter — sans modification des autres documents à ce stade
 
 - **Chapitre 7 :** le signe du menton reprend un geste déjà vu par Oscar. Il a distingué la servante du couloir, pas Naelys dans la chambre ; la clé et la commanditaire restent hors du récit.
-- **Chapitre 9 :** remplacer les anciens renvois à une entrée au palais au chapitre 11 par le recrutement préparant le chapitre 12. Conserver la nature déformée des ragots et le bluff du poison.
+- **Chapitre 9 :** remplacer les anciens renvois à une entrée au palais au chapitre 11 par le recrutement préparant le chapitre 12. Conserver la ligne de registre mal interprétée et le bluff du poison.
 - **Chapitre 11 :** reprendre le regard de l’inconnue sans rejouer la scène. Aucun souvenir de rencontre ne le précède.
 - **Chapitre 13 :** la discussion Oscar–Korenna porte sur ce qu’Oscar fera de ce qu’il a découvert ; établir ce qu’il lui révèle, plutôt que supposer Korenna déjà informée. La liaison ne devient pas un savoir de cour.
 - **Chapitres 14–15 :** rattacher l’intrusion à la surveillance décidée ici ; garder le retournement sous la lame distinct de la révélation concernant Thenros et de la trêve.
@@ -254,4 +256,4 @@
 
 ## 10. Verdict
 
-**PRÊT POUR UN PREMIER JET** — quatre scènes : apprendre en enquêtant, subir la règle, comprendre que la rivale a guidé Oscar, puis choisir une surveillance fondée sur une rumeur. Garder les détails de la commandite hors du point de vue de Valarya.
+**PRÊT POUR UN PREMIER JET** — quatre scènes : apprendre en enquêtant, subir la règle, comprendre que Sélis a guidé Oscar, puis refuser la vérité et trahir Naelys. Garder les détails de la commandite hors du point de vue de Valarya.

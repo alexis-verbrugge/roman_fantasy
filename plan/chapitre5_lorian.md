@@ -1,10 +1,10 @@
 # Chapitre 5 — Lorian
 
-**Date :** Jour 5. Réveil de Lorian, puis geôles. Voir la [chronologie](chronologie.md).
+**Date :** Jour 5. Réveil de Lorian, puis geôles. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
-Le chapitre reprend Lorian après l’agression de Thenros. Au réveil, le rituel d’Orethis le remet assez sur pied pour apprendre la décision du roi : Oscar, son cadet, a été choisi comme héritier et chargé de l’enquête. Lorian encaisse une blessure politique, une jalousie qu’il a honte d’éprouver et la sensation que son père préfère le fils parfait. Il ne reste pourtant pas dans sa chambre à ruminer : cette décision, ajoutée au silence sur Thenros, le pousse à agir immédiatement.
+Le chapitre reprend Lorian après l’agression de Thenros. Au réveil, un mot d’Orethis trahit la décision du roi : Oscar, son cadet, est désormais « le prince héritier ». Lorian refuse le remède tant qu’elle n’a pas répondu. Lorian encaisse une blessure politique, une jalousie qu’il a honte d’éprouver et la sensation que son père préfère le fils parfait. Il ne reste pourtant pas dans sa chambre à ruminer : cette décision, ajoutée au silence sur Thenros, le pousse à agir immédiatement.
 
 La nouvelle de son éviction déclenche sa décision de chercher Thenros, sans étape de réflexion prolongée. Un bref passage dans les couloirs le confronte à la politique de la cour et à la place qu’y occupent les Xelaris, puis il rejoint les geôles. Les gardes ne confirment ni la mort ni le sort de Thenros : ils parlent d’un transfert ordonné « d’en haut », tandis qu’une marque indéchiffrable dans la cellule ne lui fournit aucune preuve.
 
@@ -13,7 +13,7 @@ La nouvelle de son éviction déclenche sa décision de chercher Thenros, sans �
 - **Objectif du personnage focal :** après avoir appris la succession d’Oscar, aller voir Thenros et vérifier lui-même ce que le palais lui cache.
 - **Besoin ou désir profond :** cesser d’être impuissant et protéger les Xelaris que la cour traite comme des biens déplaçables.
 - **Obstacle principal :** sa maladie aggravée, sa faiblesse physique et le contrôle politique exercé sur les prisonniers comme sur lui-même.
-- **Choix décisif :** dès qu’il apprend qu’Oscar est héritier et reçoit l’enquête, Lorian se lève et part chercher Thenros, malgré la douleur. Aux geôles, il insiste même lorsqu’un garde ne lui obéit plus immédiatement et cherche l’approbation de son supérieur.
+- **Choix décisif :** Lorian refuse d’abord d’être soigné pour obtenir la vérité. Dès qu’il apprend qu’Oscar est héritier et reçoit l’enquête, Lorian se lève et part chercher Thenros, malgré la douleur. Aux geôles, il insiste même lorsqu’un garde ne lui obéit plus immédiatement et cherche l’approbation de son supérieur.
 - **Coût du choix :** l’effort l’épuise ; l’hésitation des gardes lui fait sentir que son titre ne suffit plus à obtenir une obéissance immédiate. Il repart sans accès à Thenros, sans preuve et avec une marque qu’il ne sait pas interpréter.
 - **Conséquence finale :** la cellule est vide et les gardes ne donnent qu’une réponse évasive : le transfert a été ordonné « d’en haut ». Deux entailles dont Lorian ne peut établir ni l’origine ni la date ne lui apportent aucune certitude. Le chapitre s’achève sans confirmer le sort de Thenros.
 
@@ -23,18 +23,18 @@ La nouvelle de son éviction déclenche sa décision de chercher Thenros, sans �
 
 ### Scène 1 — Un répit négocié
 
-- **Fonction :** réveiller Lorian dans les suites physiques de l’agression, puis faire de l’éviction et de la nomination d’Oscar le déclencheur immédiat de sa décision d’aller chercher Thenros.
+- **Fonction :** faire de l’annonce un affrontement entre une mère et son fils. Lorian n’a qu’une arme, son propre corps : il refuse le remède. Ce qu’il arrache à Orethis déclenche sa décision d’aller chercher Thenros.
 - **Lieu et moment :** chambre de Lorian, au Jour 5, après les funérailles d’Aldren et plusieurs jours d’inconscience depuis l’agression de Thenros. Lorian n’identifie pas immédiatement le jour ni la durée écoulée.
 - **Point de vue :** Lorian, focalisation interne stricte.
 - **Personnages présents :** Lorian et Orethis dans la chambre au réveil ; une servante Xelari anonyme apparaît seulement dans le souvenir fiévreux et indistinct de la nuit précédente.
-- **Utilité de chaque personnage :** Lorian cherche à reprendre le contrôle de son corps et à obtenir des nouvelles ; Orethis, très attachée à lui — davantage qu’à Oscar — lui applique personnellement le rituel familier et le protège de ce qu’elle sait du sort de Thenros.
+- **Utilité de chaque personnage :** Lorian cherche à reprendre le contrôle de son corps et à obtenir des nouvelles ; Orethis, très attachée à lui — davantage qu’à Oscar —, veut le soigner avant de parler. Elle doit choisir entre se taire et le regarder s’étouffer.
 - **Objectif immédiat du personnage focal :** retrouver assez de souffle pour demander où est Thenros et ce qu’il a manqué ; dès qu’il apprend qu’Oscar est devenu héritier et chargé de l’enquête, se mettre en route vers les geôles.
-- **Obstacle ou conflit :** son corps ne répond presque pas ; les douleurs sont fortes et il vomit. Orethis donne priorité au rituel, qui le soulagera sans effacer sa faiblesse.
-- **Action principale :** Lorian se réveille, tente de bouger, puis accepte le rituel parce qu’il ne peut pas agir sans retrouver un minimum de souffle et de force.
-- **Choix effectué :** il accepte le rituel parce qu’il en a physiquement besoin, puis demande où se trouve Thenros. Quand Orethis lui apprend la succession d’Oscar et son mandat d’enquête, Lorian essaie de se lever et décide d’aller aux geôles sans attendre une autre audience.
-- **Information révélée, cachée ou mal interprétée :** le rituel soulage peu à peu sa maladie sans la guérir. Le pendentif d’Orethis est anormalement chaud ; Lorian le remarque sans en déduire quoi que ce soit. Au plus fort de la fièvre, une servante s’est occupée de lui ; il n’en garde qu’une silhouette indistincte et son murmure — « Nae ». Ne pas expliquer ce surnom ni révéler l’identité de la servante. Après le rituel, Orethis lui apprend qu’Aldren a été enterré, qu’elle avait prévenu Oscar de son absence et que le roi a nommé Oscar héritier et responsable de l’enquête, à la place de Lorian. Celui-ci comprend que son père le juge trop malade et trop artiste pour régner, tandis qu’il voit Oscar comme le fils sain, chevaleresque et discernant qu’il préfère. La nouvelle lui donne la nausée et fait naître une jalousie honteuse : il voulait le pouvoir pour réformer le traitement des Xelaris, non pour lui-même. Note d’auteur : Orethis sait que Thenros a été transféré mais le cache à Lorian ; cette connaissance ne doit pas filtrer dans son point de vue.
-- **Évolution émotionnelle :** confusion et douleur, répit partiel, puis nausée et jalousie honteuse à l’annonce de la succession. Cette blessure ne le paralyse pas : son inquiétude pour Thenros devient aussitôt une décision d’agir.
-- **Élément à décrire :** odeur de lavande et de lin propre opposée au souvenir du sang ; elle ne ressemble en rien au Lazaret de Sainte-Cendre, où on l’avait envoyé enfant, à ses braseros et à ses moines qui priaient au lieu de soigner (une phrase) ; quelques étapes sensorielles resserrées du rituel — vapeur et serviette, mélange d’herbes, boisson et baume — qui font sentir le soulagement progressif ; gestes attentifs d’Orethis et son bref appui sur le fauteuil après le rituel.
+- **Obstacle ou conflit :** son corps ne répond presque pas ; les douleurs sont fortes et il vomit. Orethis donne priorité au rituel et retient la nouvelle. Il refuse de boire : chaque question lui coûte du souffle, chaque silence d’Orethis prolonge sa crise.
+- **Action principale :** Lorian relève le titre qui échappe à Orethis, la force à le répéter, puis repousse le bol. Elle répond pour qu’il boive. Il obtient la vérité sur la succession, découvre que sa mère n’a rien dit pour lui, et boit enfin : non par docilité, mais parce qu’il lui faut des jambes pour aller voir Thenros lui-même.
+- **Choix effectué :** il refuse le rituel tant qu’on ne lui répond pas, puis l’accepte pour pouvoir se lever. Faute de réponse sur Thenros, il décide d’aller aux geôles sans attendre une autre audience.
+- **Information révélée, cachée ou mal interprétée :** Orethis laisse échapper « le prince héritier » en parlant d’Oscar. Le rituel, accepté ensuite, soulage peu à peu la maladie de Lorian sans la guérir. Le pendentif d’Orethis est anormalement chaud ; Lorian le remarque sans en déduire quoi que ce soit. Au plus fort de la fièvre, une servante s’est occupée de lui ; il n’en garde qu’une silhouette indistincte et son murmure — « Nae ». Ne pas expliquer ce surnom ni révéler l’identité de la servante. Avant qu’il accepte de boire, Orethis lui apprend qu’Aldren a été enterré, qu’elle avait prévenu Oscar de son absence et que le roi a nommé Oscar héritier et responsable de l’enquête, à la place de Lorian. Celui-ci comprend que son père le juge trop malade et trop artiste pour régner, tandis qu’il voit Oscar comme le fils sain, chevaleresque et discernant qu’il préfère. À sa question sur ce qu’elle a dit au roi, elle répond : « Rien. » La nouvelle lui donne la nausée et fait naître une jalousie honteuse : il voulait le pouvoir pour réformer le traitement des Xelaris, non pour lui-même. Note d’auteur : Orethis sait que Thenros a été transféré mais le cache à Lorian ; cette connaissance ne doit pas filtrer dans son point de vue. Elle ne lui dit pas non plus qu’Oscar a demandé, devant toute la cour, à lui parler avant d’accepter l’épée ([chapitre 4](chapitre4_oscar.md)). Lorian ne peut pas remarquer cette omission.
+- **Évolution émotionnelle :** confusion et douleur, alerte au mot « héritier », colère froide pendant le bras de fer, blessure devant le « Rien » de sa mère, puis nausée et jalousie honteuse. Cette blessure ne le paralyse pas : son inquiétude pour Thenros devient aussitôt une décision d’agir.
+- **Élément à décrire :** odeur de lavande et de lin propre opposée au souvenir du sang ; elle ne ressemble en rien au Lazaret de Sainte-Cendre, où on l’avait envoyé enfant, à ses braseros et à ses moines qui priaient au lieu de soigner (une phrase) ; quelques étapes sensorielles resserrées du rituel — vapeur et serviette, mélange d’herbes, boisson et baume — qui font sentir le soulagement progressif ; le bol tenu entre eux, que ni l’un ni l’autre ne pose ; gestes attentifs d’Orethis et son bref appui sur le fauteuil après le rituel.
 - **Conséquence qui lance la scène suivante :** la nouvelle du choix d’Oscar et l’absence de réponse sur Thenros poussent Lorian à se préparer à sortir dès que le rituel lui permet de tenir debout ; la scène suivante accompagne son passage devant le miroir puis son départ vers les geôles.
 - **Dernière image de la scène :** après le départ d’Orethis, Lorian agrippe le bord du lit, se redresse malgré la douleur et rassemble ses vêtements pour partir.
 
@@ -42,14 +42,15 @@ La nouvelle de son éviction déclenche sa décision de chercher Thenros, sans �
 
 1. Lorian émerge de l’inconscience, évalue la lumière, sa faim et l’impossibilité de se redresser ; ses perceptions ne lui permettent pas de mesurer combien de temps a passé. Un souvenir fiévreux de la nuit précédente lui rend une silhouette penchée sur lui : il entend son propre murmure, « Nae », sans parvenir à reconnaître la personne ni à distinguer le souvenir de l’hallucination.
 2. Le nom de Thenros lui revient ; il tente de bouger, mais les douleurs le submergent et il vomit, incapable de se redresser seul.
-3. Orethis lui montre le matériel préparé et commence le rituel sans s’attarder sur ses questions.
-4. Lorian suit les gestes et boit le mélange ; sa respiration devient momentanément moins pénible.
-5. Orethis applique le baume et prononce les paroles rituelles, sa main s’arrêtant brièvement sur son propre pendentif.
-6. Lorian l’interroge sur les « instruments brisés » et laisse paraître qu’il comprend la menace implicite.
-7. Orethis répond « Non » à sa remarque sur les instruments brisés, puis lui apprend qu’il a manqué les funérailles d’Aldren et qu’elle avait informé Oscar de son état.
-8. Elle lui apprend que le roi a nommé Oscar héritier et lui a confié l’enquête sur Aldren. Lorian comprend que son père le juge trop malade et trop artiste pour régner, tandis qu’il préfère le fils sain et chevaleresque.
-9. La nouvelle lui donne la nausée ; il se sent blessé et jaloux, avec honte, car il voulait le pouvoir pour réformer le sort des Xelaris. Il tend aussitôt la main vers ses vêtements et demande à voir Thenros.
-10. Orethis ne lui donne pas d’autre réponse sur Thenros. Lorian s’agrippe au lit, se lève avec difficulté et prend ses vêtements ; il se prépare à sortir sans attendre qu’elle revienne.
+3. Orethis prépare la vapeur et les herbes. Pour le calmer, elle dit que tout le palais prie pour lui, et que le prince héritier a demandé de ses nouvelles.
+4. Lorian s’arrête. Le prince héritier, c’est lui. Il lui fait répéter. Elle tente de se reprendre ; il devine avant qu’elle parle.
+5. Elle lui tend le bol. Il le repousse : il ne boira pas tant qu’elle n’aura pas répondu. Elle lui dit qu’il va s’étouffer. Il attend.
+6. Première réponse : les funérailles d’Aldren sont passées ; elle avait prévenu Oscar de son état. Une quinte le plie. Elle avance le bol ; il secoue la tête.
+7. Deuxième réponse : le roi a nommé Oscar héritier et lui a confié l’enquête. Lorian comprend que son père le juge trop malade et trop artiste, et qu’il préfère le fils sain et chevaleresque. La nausée monte, avec une jalousie dont il a honte : il voulait le pouvoir pour réformer le sort des Xelaris.
+8. Il demande : « Et vous, qu’avez-vous dit ? » Orethis répond : « Rien. » Elle ne se justifie pas. C’est le vrai coup de la scène ; laisser un silence, sans commentaire.
+9. Il demande où est Thenros et l’interroge sur les « instruments brisés », en laissant paraître qu’il comprend la menace. Elle répond « Non » à cette remarque et dit qu’il doit d’abord boire. Sa main s’est posée sur son pendentif ; il prend ce geste pour une prière.
+10. Lorian comprend qu’il n’obtiendra rien de plus. Il prend le bol lui-même et boit, parce qu’il lui faut tenir debout. Orethis applique le baume et prononce les paroles rituelles ; le pendentif est anormalement chaud. Son souffle revient peu à peu. Les gestes restent tendres ; ils ne se regardent plus.
+11. Orethis sort. Lorian s’agrippe au lit, se lève avec difficulté et prend ses vêtements, sans attendre qu’elle revienne.
 
 ### Scène 2 — Le miroir et la trahison
 
@@ -115,7 +116,7 @@ Le seuil franchi, Lorian prend directement la route des geôles. En passant prè
 ## 5. Personnages
 
 - **Lorian :** fils aîné et héritier naturel, il voulait le pouvoir afin de réformer la société au bénéfice des Xelaris. Au réveil, il apprend que le roi a choisi Oscar à sa place ; la décision le blesse, suscite une jalousie honteuse et creuse son éloignement familial. Il cherche ensuite Thenros et interroge les gardes malgré sa faiblesse, sans obtenir de preuve ni de réponse satisfaisante.
-- **Orethis :** veut soigner Lorian, auquel elle est plus attachée qu’à Oscar, et préserver ses propres marges de manœuvre ; elle lui prodigue le rituel récurrent, négocie avec Margath et lui cache le transfert de Thenros pour le protéger. Son affection doit se voir dans ses gestes, tandis que son silence conserve une part d’opacité.
+- **Orethis :** veut soigner Lorian, auquel elle est plus attachée qu’à Oscar, et préserver ses propres marges de manœuvre ; elle lui prodigue le rituel récurrent, négocie avec Margath et lui cache le transfert de Thenros pour le protéger. Elle avoue n’avoir rien dit au roi pour le défendre. **Auteur seulement :** ce « Rien » éclaire son opposition ouverte au mariage au [chapitre 11](chapitre11_lorian.md) ; elle ne se taira pas deux fois. Son affection doit se voir dans ses gestes, tandis que son silence conserve une part d’opacité.
 - **Lady Margath :** veut défendre les intérêts de sa maison et peser sur les alliances ; elle négocie, puis observe Lorian sans le dénoncer. Elle apporte le rapport de force politique et annonce les enjeux matrimoniaux sans révéler encore le rôle précis de Margaux.
 - **Les gardes des geôles :** l’un d’eux hésite à obéir à Lorian et cherche l’approbation d’un supérieur. Ils disent seulement que le transfert a été ordonné « d’en haut » et ne peuvent ou ne veulent préciser ni destination ni autorité ; leur silence ne confirme pas le sort de Thenros.
 - **Les Xelaris asservis de Margath :** leur respiration synchronisée, leurs colliers et leur traitement révèlent la cruauté de la maison Margath envers les créatures asservies. Leur présence souligne l’horreur de l’asservissement ; Lorian n’en connaît pas l’histoire individuelle et ne les assimile pas directement au sort de Thenros.
@@ -134,7 +135,7 @@ Le seuil franchi, Lorian prend directement la route des geôles. En passant prè
 
 ### Dialogues importants — intention et sous-texte
 
-- **Lorian / Orethis, pendant le rituel :** Lorian cherche des nouvelles de Thenros et teste ce que sa mère sait ; Orethis se concentre sur les soins et évite de révéler ce qu’elle sait réellement. Le sujet apparent est son état, le véritable sujet est le sort des « instruments brisés ». Le silence d’Orethis maintient son autorité et accroît la méfiance de Lorian.
+- **Lorian / Orethis, avant le rituel :** il veut la vérité, elle veut qu’il boive. Le sujet apparent est le remède ; le véritable sujet est de savoir si elle l’a défendu. Le rapport de force s’inverse : le malade impose ses conditions à celle qui le soigne. Il gagne la vérité sur la succession et perd la certitude d’avoir sa mère pour alliée. Sur Thenros, elle ne cède pas ; Lorian voit qu’elle esquive, sans deviner qu’elle sait. Répliques courtes, coupées par le souffle.
 - **Orethis / Lady Margath :** chacune cherche à obtenir un avantage dans une alliance entre maisons ; le sujet apparent est Mios et les terres arides, le véritable sujet est le prix d’un accord et le contrôle des héritages/mariages. Garder les clauses incomplètes et ne pas faire de cet échange une révélation prématurée sur le mariage de Lorian.
 - **Lorian / gardes :** Lorian demande où se trouve Thenros et qui a ordonné son transfert. Un garde hésite d’abord à lui obéir et cherche l’accord d’un supérieur ; ensuite, il se limite à « des ordres venus d’en haut » et ne fournit ni destination ni nom. Lorian remarque les entailles dans la cellule mais ne les comprend pas. Les gardes ne confirment ni la mort de Thenros ni l’implication de Draven ; son soupçon reste subjectif.
 
@@ -171,7 +172,7 @@ Les éléments déjà fixés dans le nouveau plan sont rappelés sous « Décisi
 ##### Questions restantes
 
 1. **Repères sensoriels au réveil :** quels indices situent vaguement Lorian dans la journée du Jour 5, sans lui donner une heure précise ni lui permettre de calculer la durée de son inconscience ?
-2. **Annonce d’Orethis :** après le rituel, quels mots ou quel geste Orethis emploie-t-elle pour lui apprendre que les funérailles sont passées et qu’elle a informé Oscar de son état ?
+2. **DÉCIDÉ — annonce d’Orethis :** elle se trahit en appelant Oscar « le prince héritier ». Lorian lui fait répéter et refuse de boire tant qu’elle n’a pas répondu.
 3. **Perception du temps :** quels détails sensoriels contradictoires traduisent sa désorientation — lumière, faim, poussière, douleur, souvenirs qui se mélangent — sans fournir au lecteur une chronologie fausse ?
 4. **Progression de la journée :** quels repères souples permettent de suivre le passage du réveil au soir tout en restant dans une seule journée ?
 5. **Chevauchement avec Valarya :** les trajectoires se déroulent en parallèle au Jour 5, sans rencontre ni échange d’informations avant le chapitre 12. Comment garder cette simultanéité lisible sans faire entrer Valarya dans le point de vue de Lorian ni créer de croisement prématuré ?
@@ -204,7 +205,7 @@ Les éléments déjà fixés dans le nouveau plan sont rappelés sous « Décisi
 - Les « instruments brisés » peuvent désigner Lorian, Thenros et les Xelaris en général ; Orethis répond de façon honnête mais incomplète.
 - Le rituel sera resserré tout en conservant ses étapes sensorielles distinctives afin de faire ressentir le soulagement progressif de Lorian.
 - Le pendentif chaud est un détail troublant. Note d’auteur uniquement : il est lié au pendentif d’Oscar, qui catalyse sa malédiction ; ne pas révéler ce lien au lecteur ni à Lorian.
-- Lorian accepte le rituel par confiance absolue en sa mère et par nécessité physique.
+- Lorian refuse d’abord le remède pour obtenir des réponses, puis boit parce qu’il a besoin de forces pour chercher Thenros. Il a toujours fait confiance à sa mère pour le soigner ; ce qui se fissure ici, c’est la certitude qu’elle le défend.
 
 ##### Questions restantes
 
@@ -271,7 +272,7 @@ Les éléments déjà fixés dans le nouveau plan sont rappelés sous « Décisi
 
 ##### Décisions établies
 
-- L’ordre retenu est : réveil et rituel, miroir et colère au moment où Lorian quitte sa chambre, bref échange entre Orethis et Margath aperçu en passant, puis geôles et marque ambiguë pour fermer le chapitre.
+- L’ordre retenu est : réveil, bras de fer avec Orethis et rituel, miroir et colère au moment où Lorian quitte sa chambre, bref échange entre Orethis et Margath aperçu en passant, puis geôles et marque ambiguë pour fermer le chapitre.
 - Le trajet vers les geôles suit immédiatement la décision de Lorian ; le miroir et l’échange de cour sont intégrés au mouvement, sans pause destinée à récupérer ou à attendre que les couloirs se vident. Garder les repères temporels souples pour préserver sa confusion.
 - Si le chapitre est trop long, raccourcir d’abord le rituel en préservant ses étapes sensorielles ; garder l’échange avec Margath bref et concentré sur la crainte qu’elle inspire à Lorian.
 

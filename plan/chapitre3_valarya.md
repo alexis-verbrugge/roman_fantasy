@@ -1,6 +1,6 @@
 # Structure du chapitre 3 — Valarya
 
-**Date :** du Jour 1 au soir du Jour 3. Commence en même temps que le chapitre 2, loin de la capitale. Voir la [chronologie](chronologie.md).
+**Date :** du Jour 1 au soir du Jour 3. Commence en même temps que le chapitre 2, loin de la capitale. Voir la [chronologie](../ideas/chronologie.md).
 
 ## Étape 1 avant rédaction
 
@@ -24,7 +24,7 @@ La question laissée au lecteur est double : qu’a vidé les villages, et pourq
 - **Obstacle principal :** la corruption efface les habitants et déforme les repères ; le Père lui demande de rester discrète et de ne pas transformer la mission en vengeance, tandis que Valarya suit déjà son attachement à Thenros. L’absence de fractale semble la rendre moins sensible que les autres Xelaris, mais l’exposition lui cause nausée, vertiges et hallucinations.
 - **Premier échec concret :** après avoir traversé Berg et Neileim, elle ne trouve aucun Oracle et tourne en rond malgré ses compétences. À Volem, des traces convergent vers la citerne sans en repartir : c’est un indice concret, mais il ne révèle ni le sort des habitants ni la manière de les retrouver.
 - **Dernier espoir local :** l’objet trouvé avec les traces de corruption devient une piste à étudier, sans permettre de retrouver les disparus.
-- **Déclic :** l’absence totale de vie et le malaise très intense ressenti dans le dernier village lui font comprendre que les villages ne peuvent plus être sauvés.
+- **Déclic :** l’absence totale de vie et le malaise très intense ressenti à Volem lui font comprendre que les villages ne peuvent plus être sauvés.
 - **Choix décisif :** abandonner la recherche locale et prendre la route de la capitale pour retrouver Thenros.
 - **Coût du choix :** elle renonce à sauver les villages et les Oracles, puis désobéit au Père. Celui-ci refuse de lui fournir escorte, ravitaillement ou soutien opérationnel pour son détour vers la capitale. Elle conserve l’amulette pour ses rapports quotidiens, mais part sans protection ni aide sur le terrain.
 - **Conséquence finale :** Valarya se dirige vers la capitale, seule piste où elle pense encore pouvoir sauver quelqu’un, sans savoir que Thenros a déjà été mutilé. Elle emporte l’objet contaminé ; son odeur métallique et une trace mauve persistent sur sa cape malgré la pluie, ce qui compliquera sa dissimulation au chapitre 6.
@@ -43,87 +43,69 @@ La question laissée au lecteur est double : qu’a vidé les villages, et pourq
 - **Utilité de chaque personnage :** Valarya observe, suit et décide ; le Père fixe le cadre officiel de la mission, rappelle la limite de la discrétion et défend sa méfiance envers les nobles de la capitale.
 - **Objectif immédiat de Valarya :** confirmer l’absence des habitants et trouver une trace des Oracles ou d’un message de Thenros.
 - **Obstacle ou conflit :** au premier examen, aucune trace humaine ne permet d’expliquer le silence anormal du village, qui ressemble davantage à une disparition qu’à un départ organisé. Une odeur métallique provoque chez Valarya une première nausée, mais elle l’attribue au froid, à la fatigue et aux jours de marche. La piste de la citerne n’apparaît qu’après son examen plus méthodique.
-- **Action principale :** Valarya inspecte les maisons, les points d’eau et les chemins, puis établit que les liens avec le Refuge sont coupés depuis plusieurs jours. Elle relit le dernier rapport de Thenros : il y décrivait Lorian et certains aspects positifs de la famille royale. Le Père tente de relativiser cette observation et rappelle que les nobles, surtout ceux de la capitale, ne sont pas dignes de confiance.
+- **Action principale :** Valarya fait un premier tour du village sans encore le fouiller, puis établit que les liens avec le Refuge sont coupés depuis plusieurs jours. Elle relit le dernier rapport de Thenros : il y décrivait Lorian et certains aspects positifs de la famille royale. Le Père tente de relativiser cette observation et rappelle que les nobles, surtout ceux de la capitale, ne sont pas dignes de confiance.
 - **Choix effectué :** elle accepte officiellement la mission, mais décide intérieurement de donner la priorité à Thenros dès qu’elle aura terminé la vérification locale. Elle sait déjà qu’il est auprès de Lorian grâce au dernier compte rendu transmis par le système magique du Refuge.
 - **Information révélée, cachée ou mal interprétée :** Valarya ignore encore la mort d’Aldren et l’agression de l’atelier. Les membres du Refuge à l’extérieur peuvent envoyer un compte rendu au Père une fois par jour grâce à une amulette ; plusieurs jours sans liaison rendent le silence de Thenros inquiétant. Thenros est à la fois un ami très proche et l’un des mentors de Valarya ; il lui a appris à manier sa première arme lorsqu’elle venait d’arriver au Refuge, perdue psychologiquement. Le Père considère Valarya comme une élue et veut la protéger, mais cette sollicitude renforce aussi son contrôle sur elle.
 - **Évolution émotionnelle :** maîtrise professionnelle, première nausée qu’elle prend pour de la fatigue, hallucination fugitive dans l’eau, frustration devant les villages vides, puis attachement contenu lorsque le silence de Thenros s’ajoute à celui des communautés.
 - **Élément à décrire :** cape de voyage humide, bottes couvertes de boue, outils de chasse, maisons abandonnées, eau du puits et visage de Valarya qui se brouille lorsqu’elle s’y lave. Son teint cuivré ne correspond pas à celui des Xelaris du Nord ou de la capitale ; elle dissimule ses traits sous sa capuche. Le lecteur ne doit encore percevoir sa nature Xelari que par ce que son reflet ne montre pas.
-- **Conséquence qui lance la scène suivante :** Valarya trouve sur la carte du Refuge la confirmation qu’un Oracle devait se trouver dans ce village, mais aucune trace de lui ; l’enquête devient une comparaison entre plusieurs disparitions.
+- **Conséquence qui lance la scène suivante :** Valarya trouve sur la carte du Refuge la confirmation qu’un Oracle devait se trouver dans ce village, mais aucune trace de lui ; elle commence la fouille en cherchant un homme précis, Sareth.
 - **Dernière image de la scène :** après s’être lavé le visage, Valarya relève la tête vers son reflet déformé par l’eau et croit un instant voir une autre silhouette derrière elle.
 
 #### Étapes d’action
 
 1. Valarya atteint le village et remarque l’absence de fumée, d’animaux et de bruits ordinaires. L’odeur métallique lui soulève l’estomac ; elle met cette nausée sur le compte de la fatigue.
 2. Elle se lave le visage au puits ; son reflet se déforme et lui fait croire brièvement à une présence derrière elle. Elle ne comprend pas encore qu’il s’agit d’une hallucination liée à son exposition.
-3. Elle vérifie une maison laissée ouverte : repas interrompu, outil abandonné, vêtements abandonnés mais aucune trace de lutte ni aucun corps.
-4. Elle consulte la carte des Oracles et confirme qu’un fidèle devait vivre dans ce village. Il s’appelait Sareth ; c’est ce nom qui lui reviendra plus tard.
-5. Elle relit le dernier rapport de Thenros sur Lorian et la famille royale, puis constate que les liens avec le Refuge sont coupés depuis plusieurs jours.
+3. Elle pousse une porte restée ouverte et appelle. Personne ne répond ; elle garde la fouille pour plus tard.
+4. Elle consulte la carte des Oracles et confirme qu’un Oracle devait vivre dans ce village : Sareth. Une note précise qu’il marche avec un bâton. C’est ce nom qui lui reviendra plus tard.
+5. Elle relit le dernier rapport de Thenros sur Lorian et la famille royale, puis constate que les liens avec le Refuge sont coupés depuis plusieurs jours. Une phrase la rassure : « Le prince veille sur moi. » Elle reviendra, avec un autre sens, au [chapitre 9](chapitre9_valarya.md).
 6. Le Père la contacte par l’amulette, seul moyen de communication magique disponible une fois par jour, et lui demande de vérifier la situation sans chercher de responsable ni provoquer les humains.
-7. Valarya accepte en apparence, mais range le rapport de Thenros près d’elle et décide de poursuivre vers les communautés suivantes avant de rejoindre la capitale.
+7. Valarya accepte en apparence, mais range le rapport de Thenros près d’elle et décide de fouiller Volem jusqu’au bout avant de rejoindre la capitale.
 
 **Vérification :** Valarya agit réellement en enquêtant et en prenant une décision intérieure. La scène établit l’objectif, le mystère et le conflit avec le Père sans expliquer la corruption.
 
-### Scène 2 — Lire ce que le silence a laissé
+### Scène 2 — La fouille de Volem
 
-**Fonction :** montrer la compétence de Valarya, rendre la corruption concrète et faire comprendre que les villages ne sont pas simplement abandonnés par peur ou par famine.
+**Fonction :** montrer la compétence de Valarya, rendre la corruption concrète, puis faire échouer la mission. Une seule fouille, qui se resserre du village vers la citerne et se retourne ensuite contre Valarya.
 
-- **Lieu et moment :** Volem et les traces de Berg et Neileim ; Jour 1, puis matin du Jour 2.
+- **Lieu et moment :** Volem uniquement ; du Jour 1, après le contact avec le Père, au matin du Jour 2. Berg et Neileim n’existent ici que par ses notes.
 - **Point de vue :** Valarya.
-- **Personnages présents :** Valarya ; aucun survivant. Les absents et les traces laissées par les Oracles deviennent les interlocuteurs de la scène.
-- **Utilité de chaque personnage :** Valarya transforme les détails matériels en hypothèses et refuse de combler les vides par une explication trop facile.
-- **Objectif immédiat de Valarya :** trouver un survivant, un message ou un itinéraire permettant de localiser les fidèles du Refuge.
-- **Obstacle ou conflit :** la corruption déforme les traces : pulsation mauve, veines noires dans la végétation, matière visqueuse, odeur métallique, animaux disparus et silence anormal. À Volem, les empreintes de plusieurs habitants convergent vers la citerne commune et s’arrêtent au bord ; aucune ne repart. Une flèche gravée à la hâte sous le rebord de pierre confirme qu’une personne a voulu laisser une indication, sans révéler ce qui est arrivé au groupe.
-- **Action principale :** Valarya compare les villages à partir de sa carte et de ses notes, puis suit les traces jusqu’à la citerne. La corruption y est plus dense : elle perçoit la nausée et des mouvements qui ne sont pas là, mais sa réaction est moins forte que celle qu’elle attendrait d’un Xelari exposé. Elle reste assez longtemps pour repérer et récupérer un objet contaminé près de la source, puis se retire avant que ses vertiges ne s’aggravent.
-- **Choix effectué :** au lieu de renoncer devant la zone la plus dangereuse, Valarya s’en approche parce qu’elle semble pouvoir y tenir quelques instants de plus que ne le permettrait une exposition ordinaire. Elle ne se croit pas protégée : la nausée, les vertiges et l’hallucination l’obligent à reculer. En enveloppant l’objet, elle laisse une trace mauve sur le bord de sa manche et une odeur métallique qui résiste à la pluie.
-- **Information révélée, cachée ou mal interprétée :** les empreintes et la flèche gravée indiquent que les habitants se sont dirigés vers la citerne, ce qui contredit l’hypothèse d’une fuite ordonnée hors du village ; leur destination et leur sort restent inconnus. Le phénomène ne ressemble pas à une maladie ordinaire : il ne reste aucun corps. Valarya ignore sa cause et ne comprend pas pourquoi elle peut approcher plus longtemps que les autres Xelaris, mais l’exposition la rend malade. La substance de l’objet pourra être rapprochée plus tard de celle du Talisman d’Aldren, sans établir encore de lien.
-- **Évolution émotionnelle :** confiance dans ses compétences, nausée et hallucination fugitive, puis frustration devant l’absence de survivants. La découverte d’une piste humaine réveille l’espoir, vite assombri par la marque mauve et l’odeur métallique qui la suivent hors de la citerne.
-- **Élément à décrire :** empreintes convergeant vers la citerne, flèche gravée sous son rebord, repas abandonnés, pulsation mauve, veines noires, matière visqueuse et odeur métallique. Aucun signe du Refuge ne doit apparaître : la marque est laissée par un habitant et son sens reste incertain.
-- **Conséquence qui lance la scène suivante :** Valarya possède un indice concret sur le dernier mouvement des habitants, mais il ne permet pas de les retrouver ; Thenros reste le seul être vivant qu’elle sait où chercher.
-- **Dernière image de la scène :** elle enveloppe l’objet contaminé. Une trace mauve marque sa manche et, malgré la pluie, l’odeur métallique demeure ; c’est la première piste qu’elle ne peut pas simplement laisser derrière elle.
+- **Personnages présents :** Valarya, seule. Sareth, l’Oracle absent, donne un visage aux disparus : elle suit sa trace avant de comprendre qu’elle ne le trouvera pas.
+- **Utilité de chaque personnage :** Valarya transforme les détails matériels en hypothèses et doit distinguer une vraie piste de son besoin de trouver quelqu’un ; Sareth rend la perte personnelle sans être montré.
+- **Objectif immédiat de Valarya :** retrouver Sareth, un autre survivant ou au moins la direction prise par les habitants.
+- **Obstacle ou conflit :** chaque indice est juste mais mène au vide. La corruption lui donne la nausée, des vertiges et des hallucinations : plus elle s’obstine, moins elle peut se fier à ce qu’elle perçoit.
+- **Action principale :** Valarya fouille les maisons et la salle où prêchait Sareth, suit les empreintes jusqu’à la citerne, y récupère un objet contaminé, puis cherche une dernière fois un survivant autour du village. La piste fraîche qu’elle croit tenir est la sienne.
+- **Choix effectué :** elle s’approche de la source au lieu de reculer, parce qu’elle semble y tenir un peu plus longtemps qu’un autre Xelari. Le lendemain, elle fait le choix inverse : elle arrête de chercher à Volem pour sauver Thenros, qu’elle croit encore pouvoir retrouver.
+- **Information révélée, cachée ou mal interprétée :** les habitants ont marché ensemble vers la citerne, sans fuite ni lutte, et aucun n’en est reparti. L’absence de corps écarte une maladie ordinaire. Les empreintes non humaines à la lisière lui font soupçonner un enlèvement par des créatures ; rien ne le confirme. Elle ignore la cause du phénomène et la raison de sa résistance relative. La substance de l’objet pourra être rapprochée plus tard de celle du Talisman d’Aldren, sans établir encore de lien.
+- **Évolution émotionnelle :** assurance du métier, espoir quand elle reconnaît la trace de Sareth, peur à la citerne, déni, puis colère contre son impuissance et culpabilité de partir. Elle se justifie en pensant revenir avec Thenros, plus expérimenté qu’elle.
+- **Éléments à décrire :** trois lieux, un détail fort pour chacun. **La salle :** des bancs en cercle, des bols pleins, une place vide face aux autres. **La citerne :** la boue piétinée, le bâton, la flèche gravée, la pulsation mauve et les veines noires dans les herbes. **La lisière :** des marques trop longues pour un animal connu, et le silence qui déforme les sons. Aucun signe identifiable du Refuge.
+- **Conséquence qui lance la scène suivante :** Valarya emporte un objet, pas une réponse. Thenros est le seul disparu qu’elle sait encore où chercher.
+- **Dernière image de la scène :** elle raye Volem sur sa carte, mais laisse intact le symbole de l’Oracle. Elle dit le nom de Sareth à voix haute ; rien ne répond.
 
 #### Étapes d’action
 
-1. Valarya compare les traces de Volem avec les notes prises à Berg et Neileim pour vérifier l’hypothèse d’une fuite organisée ; elle remarque alors que les empreintes de plusieurs habitants convergent vers la citerne commune et qu’aucune ne repart.
-2. Elle reconstitue le trajet d’un groupe à partir d’empreintes, de portes ouvertes, de vêtements et d’objets abandonnés.
-3. Une coupure ou une irritation force Valarya à se nettoyer l’avant-bras ; elle attend brièvement qu’une fractale apparaisse, mais sa peau reste vierge. Elle rabat aussitôt sa manche : le lecteur comprend progressivement sa différence.
-4. Sous le rebord de la citerne, elle découvre une flèche fraîchement gravée. Elle ne la reconnaît pas comme un signe du Refuge et ne sait pas si elle indique une cache, un avertissement ou le dernier trajet des habitants.
-5. La corruption pulse plus fort au fond de la citerne. Valarya s’en approche malgré la nausée et les mouvements hallucinés ; ses symptômes montent, mais moins vite qu’elle ne s’y attendait. Elle comprend qu’elle ne pourra rester que quelques instants.
-6. Près de la source, elle repère un objet contaminé et le récupère avec un morceau de tissu. Une trace mauve se dépose sur le bord de sa manche et l’odeur métallique s’y accroche.
-7. Les vertiges l’obligent à reculer. Elle enveloppe l’objet, compare les empreintes qui s’arrêtent à la citerne et repart sans savoir où les habitants sont allés.
+**Premier mouvement — Les maisons (Jour 1)**
 
-**Vérification :** la scène est nécessaire parce qu’elle transforme le mystère en menace concrète et montre Valarya comme une enquêtrice de terrain, non comme une simple messagère du Refuge.
+1. Valarya visite trois maisons. Repas interrompu, outil posé au milieu d’un geste, manteaux restés au clou malgré la pluie : les habitants ne partaient pas en voyage. Ni sang, ni meuble renversé, ni corps. Elle retrouve les mêmes absences dans ses notes sur Berg et Neileim.
+2. Elle entre dans la salle commune où Sareth prêchait. Les bols sont encore pleins devant les bancs disposés en cercle. Tout le monde s’est levé en même temps. Le bâton de Sareth n’est plus là : elle en conclut qu’il a pu marcher, et se met à espérer.
 
-### Scène 3 — Les fantômes du Refuge
+**Deuxième mouvement — La citerne (Jour 1)**
 
-**Fonction :** faire échouer clairement la mission officielle et donner à Valarya une raison émotionnelle et logique d’abandonner les villages.
+3. Sous l’auvent de la citerne, la pluie n’a pas effacé la boue. Valarya y lit le groupe : des pas lourds, des pas d’enfant et, à côté d’eux, le trou rond d’un bâton. Tous avancent sans courir. Aucun ne repart.
+4. Le bâton de Sareth est appuyé contre la margelle, comme si on allait revenir le prendre. Sous le rebord, une flèche vient d’être gravée à la hâte. Ce n’est pas un signe du Refuge ; elle ne sait pas si elle indique une cache, un avertissement ou un dernier trajet.
+5. En passant la main sous la pierre, elle s’entaille l’avant-bras. Elle nettoie la plaie et attend, malgré elle, qu’une fractale apparaisse. Sa peau reste vierge ; elle rabat sa manche.
+6. La corruption pulse au fond. Valarya s’en approche malgré la nausée et les mouvements qu’elle croit voir. Ses symptômes montent moins vite qu’elle ne s’y attendait. Elle compte ses respirations pour savoir quand ressortir.
+7. Près de la source, elle attrape un objet contaminé avec un morceau de tissu. Une trace mauve se dépose sur sa manche et l’odeur métallique s’y accroche. Les vertiges l’obligent à reculer et mettent fin à la recherche pour ce jour-là.
 
-- **Lieu et moment :** dernier village de la zone explorée et ses environs ; Jour 2, après l’examen de Volem.
-- **Point de vue :** Valarya.
-- **Personnages présents :** Valarya ; un écho sonore ou un mouvement impossible à identifier, sans véritable survivant humain ni animal contaminé.
-- **Utilité de chaque personnage :** Valarya doit décider si un signe ambigu constitue une piste réelle ou une projection de son besoin de trouver quelqu’un.
-- **Objectif immédiat de Valarya :** vérifier une dernière fois si un Oracle ou un fidèle du Refuge a survécu.
-- **Obstacle ou conflit :** les signes semblent promettre une présence, mais chaque piste se révèle ancienne, incomplète ou produite par la corruption. L’absence totale de vie et le malaise très intense que Valarya ressent sur place lui font comprendre que les villages ne peuvent plus être sauvés. Des empreintes non humaines suggèrent un enlèvement par des créatures sans fournir de preuve exploitable.
-- **Action principale :** Valarya fouille un lieu où un Oracle devait prêcher, suit une trace qui ressemble à un itinéraire de messager et découvre seulement des restes de campement ou des notes illisibles. Elle s’obstine quelques instants, malgré le malaise, puis admet que les disparus ne peuvent pas être sauvés ici.
-- **Choix effectué :** elle abandonne l’enquête sur les villages au lieu de rester pour satisfaire l’ordre du Père ou son propre besoin de comprendre. Elle choisit de sauver Thenros, qu’elle pense encore pouvoir retrouver et sauver.
-- **Information révélée, cachée ou mal interprétée :** elle ne trouve aucun survivant parmi les Oracles et les fidèles installés dans ces communautés, ni aucune piste exploitable pour les retrouver. Des marques impossibles à attribuer clairement à un animal la conduisent à soupçonner que les habitants ont été enlevés par des créatures. Le lecteur comprend que l’absence de corps est le vrai mystère ; Valarya ne possède pas encore de réponse. L’objet contaminé reste toutefois une piste pour comprendre la corruption, suffisamment distincte pour être reconnue plus tard auprès du Talisman, mais son origine reste inconnue.
-- **Évolution émotionnelle :** espoir prudent, déni, impatience et colère contre son impuissance, puis culpabilité légère lorsqu’elle accepte de partir. Elle sait au fond d’elle qu’il est trop tard pour les villages, mais se justifie en pensant qu’elle pourra revenir enquêter avec Thenros, plus expérimenté qu’elle sur ce sujet.
-- **Élément à décrire :** lieu de culte abandonné, objets rituels immobiles, carte détrempée, marques de passage, silence qui déforme les sons.
-- **Conséquence qui lance la scène suivante :** Valarya ressort du village sans preuve, mais avec la certitude que Thenros est la seule personne qu’elle sait encore vivante et qu’elle peut peut-être sauver.
-- **Dernière image de la scène :** elle efface de sa carte le dernier nom du village, puis conserve seulement le symbole cartographique qui indiquait la présence prévue d’un Oracle.
+**Troisième mouvement — La piste fraîche (matin du Jour 2)**
 
-#### Étapes d’action
+8. Elle a dormi à l’écart. Son contact quotidien avec le Père tient en une phrase : elle n’a encore trouvé personne. Elle refait le tour du village et relève à la lisière des empreintes non humaines, sans trace de lutte.
+9. Un bruit la fait courir vers une remise : elle est vide. Derrière, elle découvre enfin des pas récents et les suit, certaine de tenir un survivant.
+10. La piste la ramène devant la salle commune. Elle pose sa botte dans l’empreinte : ce sont ses propres pas. Elle tourne en rond depuis le matin.
+11. Elle admet qu’elle ne peut sauver personne ici. Elle laisse le bâton de Sareth contre la margelle, raye Volem sur sa carte et décide de partir pour la capitale.
 
-1. Valarya atteint le dernier village en suivant l’indication cartographique d’un ancien lieu de prêche d’un Oracle.
-2. Elle fouille le lieu de réunion ou de prière et découvre que les objets ont été laissés en pleine activité.
-3. Elle suit une trace récente en apparence, mais comprend qu’elle a été déformée par la pluie, la corruption ou ses propres attentes. Elle réalise qu’elle tourne en rond depuis plusieurs jours.
-4. Elle relève des empreintes non humaines à la lisière du village, sans découvrir de trace de lutte.
-5. Un bruit ou un mouvement lui fait croire à la présence d’un survivant, mais elle ne trouve qu’un espace vide.
-6. Elle tente de contacter le Père et lui demande d’abord des nouvelles de Thenros. Dans son compte rendu, elle lui fait part de la disparition de son mentor depuis plusieurs jours et reconnaît qu’elle n’a trouvé aucun survivant dans les villages.
-7. Elle décide de quitter la zone et de rejoindre la capitale pour retrouver Thenros.
+**Vérification :** chaque mouvement change la question que se pose Valarya : où sont-ils allés ? que s’est-il passé à la citerne ? puis : ai-je encore raison de me fier à moi ? La fouille ne se répète pas et l’abandon vient d’une preuve concrète, non d’une simple lassitude.
 
-**Vérification :** la scène modifie l’objectif de Valarya. Elle ne se contente plus de chercher : elle renonce à une enquête et accepte le coût moral de ce renoncement.
-
-### Scène 4 — La route de la capitale
+### Scène 3 — La route de la capitale
 
 **Fonction :** conclure l’introduction de Valarya par sa première désobéissance concrète et préparer son arrivée dans la capitale au chapitre 6.
 

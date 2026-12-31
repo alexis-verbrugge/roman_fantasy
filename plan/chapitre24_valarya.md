@@ -1,6 +1,6 @@
 # Chapitre 24 — Valarya
 
-**Date :** Jour 17, du réveil à la nuit. Valarya se croit au Jour 15. Voir la [chronologie](chronologie.md).
+**Date :** Jour 17, du réveil à la nuit. Valarya se croit au Jour 15. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
@@ -126,7 +126,7 @@
 
 **Étapes observables**
 
-1. À l’échéance, Valarya est arrachée au Refuge sans action de sa part. Après la rupture de repères, elle reconnaît Caelun et constate qu’il fait nuit.
+1. Le fragment, qu’elle croyait mort, tiédit contre elle et s’allume. Valarya est arrachée au Refuge sans action de sa part. Après la rupture de repères, elle reconnaît Caelun et constate qu’il fait nuit.
 2. Trop bouleversée pour marcher tout de suite, elle s’adosse à un mur, s’assied et ramène la tête contre ses genoux. Elle pleure sans parvenir à se calmer ; l’impression d’avoir échoué auprès de Thenros, de Liandro et de Paul revient d’un bloc.
 3. Elle relève la tête et observe la rue. Elle se rappelle l’alerte du palais et renonce à partir au hasard ; retrouver une sortie ne sera pas aussi simple que de prendre la route.
 4. Elle se rappelle ce que Lorian lui a dit sur le transfert de Thenros. Elle reprend appui contre le mur pour se relever, avec l’intention de chercher à reprendre contact avec lui.
@@ -164,13 +164,13 @@
 
 ## 9. Cohérence et questions
 
-- **CRITIQUE — durée du repli :** les fiches des [chapitres 15](chapitre15_valarya.md#L97-L101) et [18](chapitre18_valarya.md#L26-L39) établissent un aller simple et un fragment devenu inerte. Le renvoi automatique montré ici modifie cette règle sans seconde activation : distinguer la consommation du fragment à l’aller de l’extinction ultérieure de l’effet. Borner la durée depuis la fuite et raccorder l’audience de fin de journée au retour nocturne, sans supposer de décalage temporel entre les lieux. **Durée retenue :** quatre jours, du soir du Jour 13 à la nuit du Jour 17. **Proposition :** Valarya croit n’en avoir passé que deux. Si elle connaît la durée du repli, l’échéance arrive donc trop tôt pour elle. Elle l’attribue au fragment abîmé, sans penser aux jours que Theron comptait. Le lecteur peut faire le lien.
+- **CRITIQUE — durée du repli :** les fiches des [chapitres 15](chapitre15_valarya.md#L97-L101) et [18](chapitre18_valarya.md#L26-L39) établissent un aller simple. **Décidé :** Valarya ne peut pas commander de retour, mais le même fragment se réactive automatiquement et l’éjecte. En scène, la pierre éteinte tiédit contre elle, puis s’allume sans qu’elle l’ait touchée. Borner la durée depuis la fuite et raccorder l’audience de fin de journée au retour nocturne, sans supposer de décalage temporel entre les lieux. **Durée retenue :** quatre jours, du soir du Jour 13 à la nuit du Jour 17. **Proposition :** Valarya croit n’en avoir passé que deux. Si elle connaît la durée du repli, l’échéance arrive donc trop tôt pour elle. Elle l’attribue au fragment abîmé, sans penser aux jours que Theron comptait. Le lecteur peut faire le lien.
 - **CRITIQUE — point de retour :** le point initial est le lieu d’activation près de Tomas à la capitale, pas un point sûr choisi à volonté. Aucune mission dans le Nord n’est annoncée : cet élément est supprimé.
 - **CRITIQUE — qui Valarya soupçonne :** quelqu’un à l’intérieur du Refuge, sans nom. Elle ne soupçonne pas le Père. Ne pas lui prêter une colère ou une méfiance envers lui après le rituel ; placer les indices dans ce qu’elle excuse.
 - **IMPORTANT — Liandro :** le sauver et lui trouver un remède est un objectif durable de Valarya. La ressemblance avec la corruption de Volem lui donne une première piste, sans prouver que la cause est la même.
 - **CRITIQUE — chronologie et premier avertissement :** la [fin du chapitre 21](chapitre21_valarya.md#L147-L162) ne montre ni avertissement ni fuite. Option de raccord : placer la première rencontre après la relecture de la note et avant le Jardin, en un rappel court mais situé. Autre possibilité : l’ajouter en amont et le signaler dans la fiche concernée. Ne pas présenter cette rencontre comme déjà racontée. Remplacer le « ce matin » du Père par un repère compatible avec le passage de la veille et l’audience promise après les cloches.
 - **IMPORTANT — ce qui est prouvé :** deux personnes ont contesté la présence de Paul au puits ; ni sa disparition effective ni un effacement ne sont vérifiés. Définir côté auteur ce que provoque le rituel, sans faire d’un malaise ou de la réaction de Merine une preuve de réécriture. Ne pas attribuer au prisme le pouvoir du rituel sans décision distincte.
-- **IMPORTANT — capture à Caelun, auteur seulement :** les deux hommes travaillent pour le Chétif, Walder, qui n’est pas encore apparu. Ils vont la livrer à l’endroit où Oscar se trouve à la fin du [chapitre 22](chapitre22_oscar.md) : elle le reverra là. Dans le texte, ne donner aucun indice sur leur identité ni sur la destination. Suivre la note au chapitre du réveil ; ici, ne pas annoncer qu’elle est perdue ou saisie. La suite est dans les [idées pour plus tard](idees_pour_plus_tard.md).
+- **IMPORTANT — capture à Caelun, auteur seulement :** les deux hommes travaillent pour le Chétif, Walder, qui n’est pas encore apparu. Ils vont la livrer à l’endroit où Oscar se trouve à la fin du [chapitre 22](chapitre22_oscar.md) : elle le reverra là. Dans le texte, ne donner aucun indice sur leur identité ni sur la destination. Suivre la note au chapitre du réveil ; ici, ne pas annoncer qu’elle est perdue ou saisie. La suite est dans les [idées pour plus tard](../ideas/idees_pour_plus_tard.md).
 - **IMPORTANT — amulette et références écartées :** la [communication quotidienne](chapitre3_valarya.md#L45-L62) a déjà été établie. Le Père ne lui remet pas de nouvelle amulette ici. Vérifier si elle a encore celle du chapitre 3 après sa fuite ; si oui, expliquer pourquoi elle ne peut pas l’utiliser après sa capture. Écarter la comparaison avec Willem ; la référence à Berg peut renvoyer à la traversée de Valarya, sans réintroduire le fil de la petite fille.
 - **OPTIONNEL — rôle du Jardin :** ne pas refaire le conflit de rang du chapitre 21. Garder la passe courte et lier son intérêt au silence de Merine après l’audience. Le lien éventuel entre « Shar’ken » et ce silence reste à décider.
 

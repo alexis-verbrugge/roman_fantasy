@@ -1,13 +1,13 @@
 # Chapitre 16 — Oscar
 
-**Date :** Jour 14, toute la journée. Voir la [chronologie](chronologie.md).
+**Date :** Jour 14, toute la journée. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
 - **Intrigue :** reprendre l’enquête d’Aldren après la confrontation nocturne. Le Xelari sauvé par Aldren, qu’Oscar devait enfin interroger, est retrouvé étouffé. Oscar écarte Draven d’une partie des recherches et s’appuie davantage sur Mylenne. Le dépouillement des registres rend enfin possible une vérification au Marché de la Corne, qui débouche sur la capture d’un relais du Syndicat, pas sur l’identification de Walder.
 - **Évolution d’Oscar :** le soupçon de cruauté et de mensonge l’oblige à séparer loyauté personnelle et accès à l’enquête. Il retient sa colère devant Draven, mais cette retenue ne corrige pas ses préjugés envers Valarya ni sa confiance dans Mylenne.
 - **Conséquence :** Oscar fait retenir un homme pour vérification, sans pouvoir lui attribuer un rôle dans le Syndicat. Il obtient une piste vers le Chétif, mais le lot a déjà été remis. Il croit se rapprocher du commanditaire du meurtre. Son usage public de l’Épée de l’Orage révèle que le prince enquête en personne. Le meurtre d’Aldren reste irrésolu.
-- **Question laissée au lecteur :** Oscar a-t-il appris à vérifier les versions qu’on lui donne, ou a-t-il seulement changé la personne à qui il confie le tri des informations ?
+- **Question laissée au lecteur :** qui était l’homme au pendentif jaune, et pourquoi Oscar n’en dit-il rien ? Plus largement, Oscar a-t-il appris à vérifier les versions qu’on lui donne, ou a-t-il seulement changé la personne à qui il confie le tri des informations ?
 
 **Cadre :** focalisation interne stricte sur Oscar, le lendemain de la confrontation du [chapitre 15](chapitre15_valarya.md), du palais au Marché de la Corne. Jour 14. Le nouveau plan prime sur le brouillon rédigé : pas encore de Walder en cellule, de visite à sa taverne ni de remplacement du pendentif.
 
@@ -18,7 +18,7 @@
 - **Obstacle :** il ne dispose que de témoignages partiels sur l’atelier, d’une piste froide sur Valarya et de pseudonymes sans identité confirmée. Son seul témoin de la soirée d’Aldren vient d’être tué. Sa confiance en Mylenne le rend moins exigeant avec ses interprétations qu’avec celles de Draven.
 - **Choix décisif :** limiter l’accès de Draven, vérifier au marché un recoupement issu des registres, puis privilégier une capture vivante plutôt qu’une victoire spectaculaire.
 - **Coût :** il abîme une relation ancienne, confie davantage de poids à Mylenne et révèle publiquement ce que l’Épée peut faire. La capture risque de rendre le réseau plus prudent.
-- **Conséquence finale :** un relais présumé est détenu, mais Oscar découvre qu’il a intercepté la confirmation d’une remise et non le lot lui-même. Ni la destination de Valarya ni une implication de Nutson dans le meurtre ne sont établies.
+- **Conséquence finale :** un porteur est détenu. Oscar arrive trop tard pour le lot, mais l’homme a vu quelqu’un le soir du meurtre, et ce quelqu’un lui ressemble. Il ne fait pas noter ce témoignage. Ni la destination de Valarya ni une implication de Nutson dans le meurtre ne sont établies.
 
 > Oscar veut reprendre l’enquête sans dépendre de Draven, mais sa colère et ses soupçons risquent de lui tenir lieu de preuve. Il limite l’accès de son ami, vérifie une piste au marché et ramène un prisonnier vivant, tout en accordant plus de crédit à Mylenne qu’il ne le croit.
 
@@ -27,13 +27,13 @@
 - **Fonction :** faire payer à Oscar la confiance qu’il accorde à son entourage, et donner une raison immédiate d’écarter Draven.
 - **Lieu et moment :** salle de soins du palais, à l’aube, le matin qui suit l’intrusion de Valarya. Scène courte.
 - **Point de vue :** Oscar.
-- **Personnages présents et utilité :** le guérisseur constate la mort et rapporte les derniers mots du Xelari ; un garde explique son absence ; Oscar vient pour l’entretien prévu au chapitre 13.
+- **Personnages présents et utilité :** le guérisseur constate la mort ; un garde explique son absence ; Oscar vient pour l’entretien prévu au chapitre 13.
 - **Objectif immédiat :** entendre l’un des derniers témoins de la soirée d’Aldren.
 - **Obstacle :** le Xelari est mort dans la nuit. On croit d’abord que ses blessures l’ont emporté.
 - **Action et choix :** Oscar demande un second examen au lieu d’accepter cette explication. Le guérisseur relève des marques autour de la bouche et des fibres de tissu entre les lèvres : on l’a étouffé. Oscar ordonne le silence sur ce résultat.
 - **Information et émotion :** le garde a quitté la porte lorsque l’alerte a été donnée chez Lorian ; n’importe qui a pu entrer. Valarya devient la coupable idéale. Oscar compte pourtant ceux qui savaient que le témoin recommençait à parler : le guérisseur, Draven et Mylenne. Il soupçonne Draven et ne se pose pas la question pour Mylenne. Il ressent d’abord la perte d’une piste ; que cela le gêne est déjà un changement.
-- **Dernier indice :** la veille, le Xelari a dit au guérisseur : « La demoiselle est venue me voir. Elle ne m’a pas reconnu. » Oscar y voit le délire d’un blessé, ou une servante de passage. Il retient la phrase mot pour mot et ne la répète à personne, pas même à Mylenne.
-- **Repère d’auteur :** la fausse Mylenne l’a tué pendant l’alerte. Logée au palais avec sa mère depuis les funérailles, elle pouvait atteindre la salle de soins sans franchir les portes gardées. Lors de sa visite, elle n’a pas reconnu le Xelari que la véritable Mylenne avait vu dans la rue au chapitre 1. Ne pas souligner l’indice ; Oscar ne le comprendra que bien plus tard.
+- **Une réponse incomplète :** Oscar demande ce que le Xelari avait dit. Le guérisseur répond qu’il réclamait surtout à boire, et qu’il n’a rien dit du meurtre. Il ne pense pas à mentionner la visite de la demoiselle : à ses yeux, elle n’a rien à voir avec l’enquête.
+- **Repère d’auteur :** la fausse Mylenne l’a tué pendant l’alerte. Logée au palais avec sa mère depuis les funérailles, elle pouvait atteindre la salle de soins sans franchir les portes gardées. Lors de sa visite, elle n’a pas reconnu le Xelari à qui la véritable Mylenne avait donné son nom au [chapitre 1](chapitre1_oscar.md). Personne d’autre ne lui avait parlé comme à quelqu’un ; il l’attendait. **La phrase du Xelari est déplacée :** « La demoiselle est venue me voir. Elle ne m’a pas reconnu. » Le guérisseur ne la rapporte qu’au chapitre 37 ([trame de l’enquête](../ideas/enquete.md)). Ne rien en laisser paraître ici.
 - **Conséquence et dernière image :** Oscar rabat le drap et fait appeler Draven.
 
 **Étapes observables**
@@ -41,7 +41,7 @@
 1. Oscar se présente pour l’entretien ; le guérisseur lui apprend la mort du Xelari et l’attribue à sa faiblesse.
 2. Oscar s’étonne qu’il soit mort au moment où il recommençait à parler et demande un nouvel examen.
 3. Le guérisseur découvre les marques et les fibres. Le garde admet avoir quitté son poste pendant l’alerte.
-4. Oscar demande ce que le Xelari avait dit. Le guérisseur rapporte la phrase sur la demoiselle.
+4. Oscar demande ce que le Xelari avait dit. Le guérisseur répond qu’il n’a rien dit du meurtre. Dans son registre, il a écrit : « un Xelari ». Oscar demande son nom. « Ilven, dit le guérisseur. Il me l’a répété hier, pour que je vous le dise. Il pensait que vous reviendriez. » Oscar le fait écrire. (**Ilven** est un nom proposé.)
 5. Oscar fait garder le secret sur l’étouffement, puis convoque Draven.
 
 **Vérification :** le meurtre naît d’une fuite, pas du hasard. Le lecteur sait que Valarya n’avait aucune raison de tuer cet homme ; il doit pouvoir se demander qui a parlé.
@@ -85,10 +85,10 @@
 **Étapes observables**
 
 1. Les gardes ont vu Valarya avec Tomas près des locaux de service, puis l’ont perdue. Oscar demande de consulter le registre d’admission et d’entendre Tomas. Il tait que Lorian a indiqué une sortie à Valarya : il protège son frère, mais laisse les gardes attribuer à l’intruse seule la maîtrise de sa fuite.
-2. Oscar rapproche son impression de danger du récit de Rendel. Mylenne lui rappelle que Rendel n’a pas reconnu Valarya ; elle renonce à un rapprochement qui l’arrangerait et gagne du crédit aux yeux d’Oscar. Elle encourage en revanche sa théorie sur le Chétif. Oscar lui apprend que le témoin a été tué ; il ne lui demande pas si elle en avait parlé et ne lui rapporte pas la phrase sur la demoiselle, qu’il tient pour un délire.
+2. Oscar rapproche son impression de danger du récit de Rendel. Mylenne lui rappelle que Rendel n’a pas reconnu Valarya ; elle renonce à un rapprochement qui l’arrangerait et gagne du crédit aux yeux d’Oscar. Elle encourage en revanche sa théorie sur le Chétif. Oscar lui apprend que le témoin a été tué ; il ne lui demande pas si elle en avait parlé.
 3. Le commis montre la référence du Chétif dans les écritures de Rendel, puis l’emplacement correspondant et la pesée du jour dans le registre du marché. Il signale séparément l’entrée du Jongleur. Pour Oscar, l’emplacement est celui où Rendel attendait la réponse du Chétif à propos du Talisman : remonter cette remise, c’est remonter vers l’homme qui a fait tuer Aldren.
-4. Mylenne attire l’attention sur une dispense de contrôle obtenue par Nutson pour maintenir l’approvisionnement d’ateliers modestes. Présentée comme provisoire, elle a été renouvelée sous sa signature. Elle remet aussi à Oscar un carnet de son père, où il lit : « Un homme du Conseil nous ment. Il n’est jamais là quand on le cherche. Je n’écrirai pas son nom avant d’être sûr. » Oscar pense à Nutson, dont personne ne sait où il était le soir du meurtre. Il remarque qu’un feuillet manque ; Mylenne répond que son père arrachait souvent ses pages, et il s’en contente. Au dos de la page précédente restent trois lignes de dépenses : « B., N., V. — frais de route », chacune suivie d’une date. Oscar les prend pour des livraisons de marchands. **Repère d’auteur :** la phrase vise Valorent, toujours en déplacement ; Mylenne a retiré le feuillet qui le désignait. Ce feuillet rapprochait les voyages de Valorent, payés par le Trésor, des villages qui se vidaient. Les initiales sont celles de Berg, Neileim et Volem, que le lecteur connaît depuis le chapitre 3. Des intermédiaires du Syndicat profitent aussi de la dispense. Oscar a une anomalie à vérifier, pas une preuve contre Nutson dans l’affaire Aldren.
-5. Oscar confie la vérification de la piste Tomas au palais et part lui-même à la Corne à cause de la pesée du jour. Il accepte que Mylenne l’accompagne. Dans la cour, son cheval s’écarte au moment où elle vient se placer près de lui. Après le chien du matin, Oscar croit que c’est encore lui qui fait peur aux bêtes.
+4. Mylenne attire l’attention sur une dispense de contrôle obtenue par Nutson pour maintenir l’approvisionnement d’ateliers modestes. Présentée comme provisoire, elle a été renouvelée sous sa signature. Elle remet aussi à Oscar un carnet de son père, où il lit : « Un homme du Conseil nous ment. Je n’écrirai pas son nom avant d’être sûr. » Dans les marges courent de petits dessins à l’encre, un héron, une main, un marchand endormi ; ils s’arrêtent à la dernière page. Il reconnaît presque les mots qu’Aldren lui avait dits, et qu’il a répétés à Mylenne dans la ruelle ([chapitre 7](chapitre7_oscar.md)). Oscar pense à Nutson, dont personne ne sait où il était le soir du meurtre. Au dos de la dernière page se trouvent trois lignes de dépenses : « B., N., V. — frais de route », chacune suivie d’une date. Oscar les prend pour des livraisons de marchands. **Repère d’auteur :** la phrase vise Valorent ; Mylenne a retiré le feuillet qui le désignait. Oscar ne voit pas qu’il manque une page : Valarya s’en apercevra au chapitre 36 ([trame de l’enquête](../ideas/enquete.md)). Elle l’a cherché parce qu’Oscar lui avait confié les soupçons de son père. Ce feuillet rapprochait les voyages de Valorent, payés par le Trésor, des villages qui se vidaient. Les initiales sont celles de Berg, Neileim et Volem, que le lecteur connaît depuis le chapitre 3. Des intermédiaires du Syndicat profitent aussi de la dispense. Oscar a une anomalie à vérifier, pas une preuve contre Nutson dans l’affaire Aldren.
+5. Oscar confie la vérification de la piste Tomas au palais et part lui-même à la Corne à cause de la pesée du jour. Il accepte que Mylenne l’accompagne. Dans la cour, son cheval s’écarte au moment où elle vient se placer près de lui. Après le chien du matin, Oscar croit que c’est encore lui qui fait peur aux bêtes. Il s’en excuse auprès d’elle.
 
 **Vérification :** l’équipe sort à cause d’un résultat nouveau, pas parce que l’intrigue exige une bagarre. Mylenne est compétente sans sembler tout savoir ni disposer seule des originaux.
 
@@ -124,7 +124,7 @@
 - **Action et choix :** attendre la garde risque de faire perdre le seul contact vérifiable ; agir rend l’enquête visible. Oscar attend que les passants s’écartent, puis emploie une seule manifestation de l’Épée. Elle interrompt brièvement la fuite, sans garantir la capture à elle seule. La forme exacte de l’effet doit respecter les règles de l’Artefact et rester distincte des éclairs inhabituels associés au Talisman.
 - **Information et émotion :** la référence entendue a motivé l’intervention ; la pièce récupérée ensuite renforce le lien avec la transaction, sans valoir preuve rétroactive ni établir le rang de l’homme. Oscar ne repart ni avec l’identité de Walder ni avec un aveu sur Aldren.
 - **Élément à décrire :** l’effet de l’Épée vu par la foule, puis la question du garde : « Pour quel motif, mon prince ? » Oscar doit répondre par la référence entendue et le feuillet remis au comptoir, pas par l’appartenance au Syndicat ni par la fuite. Aussitôt, des Crieurs se mettent à hurler des prix absurdes pour couvrir les murmures. Des guildes les paient pour noyer les rumeurs. Celle-ci passe quand même : le prince enquête en personne.
-- **Conséquence et dernière image :** l’homme retenu insiste pour qu’on consigne que le vendeur ne lui a rien remis. La pièce confirme seulement que la remise avait déjà été effectuée. Terminer sur cette rectification, sans déduire du feuillet la fonction du porteur, ni révéler le destinataire ou le nom de Walder.
+- **Conséquence et dernière image :** Oscar cherchait un témoin de la nuit du meurtre. Il l’a trouvé, et ce témoin le décrit. Terminer sur sa main refermée sur le pendentif. Ne pas révéler le nom de Walder.
 
 **Étapes observables**
 
@@ -132,9 +132,11 @@
 2. Mylenne avertit Oscar de la présence des passants et récupère la pièce tombée au cours de l’échange.
 3. Oscar renonce à déployer immédiatement la force de l’Épée et laisse le passage se dégager.
 4. L’Épée interrompt brièvement la fuite ; les gardes trouvent un homme désarmé. Ils n’ont vu ni agression ni remise de marchandise. Avant la retenue, le préposé confirme qu’il a remis le feuillet après que l’homme a cité la référence qu’Oscar a entendue. Les gardes consignent ces faits et l’ordre du prince : identité et transaction à vérifier. Le document n’a pas encore été lu.
-5. Mylenne fait consigner le feuillet qu’elle a ramassé et résume l’entretien. Oscar ne demande pas au vendeur de confirmer son récit : il soumet Draven à un degré de vérification qu’il n’exige pas encore d’elle. Des témoins ont vu l’Artefact ; le Syndicat peut l’apprendre avant l’interrogatoire.
-6. Le détenu demande que le compte rendu précise que le vendeur ne lui a rien remis. Oscar ignore s’il le protège par loyauté ou parce qu’un marchand arrêté parlerait trop.
-7. Oscar lit enfin le feuillet : la remise était déjà effectuée. Il a un homme à entendre et une transaction à recouper, pas le lot ni une preuve d’appartenance. Le renseignement obtenu ne justifie pas après coup la contrainte employée. Il reste pourtant convaincu d’avoir manqué de peu le réseau du commanditaire.
+5. Mylenne fait consigner le feuillet qu’elle a ramassé : la remise était déjà effectuée. Oscar n’a ni le lot ni une preuve, seulement un homme. Des témoins ont vu l’Artefact ; le Syndicat peut l’apprendre avant l’interrogatoire.
+6. Au palais, le Premier Sceau attend au pied de l’escalier. Il ne regarde pas le prisonnier, mais l’Épée, puis la main qui la tient. « Combien de personnes vous ont vu, mon prince ? » Oscar répond qu’il n’a blessé personne. « Ce n’était pas ma question. »
+7. **Le retournement.** Le soir, Oscar interroge seul le prisonnier. L’homme s’appelle Hanno (nom proposé). Il ne sait pas lire : c’est pour cela qu’on le paie. Il porte des plis et répète des mots qu’il ne comprend pas. Il en portait un chez Rendel, le soir où le trésorier est mort.
+8. Oscar se penche. A-t-il vu quelqu’un ? Oui. Il faisait presque nuit. Un homme jeune sortait de la rue basse. Il avait du sang sur les mains et marchait sans rien voir, comme un dormeur. Hanno s’est écarté. « Son visage ? — Je n’ai pas osé. Mais il avait au cou quelque chose de jaune, qui luisait. »
+9. Sous sa chemise, la main d’Oscar s’est refermée sur son pendentif. **Couper ici.**
 
 **Vérification :** la scène n’est pas une démonstration détachable : elle prolonge la vérification commerciale, montre une limite à la force d’Oscar et donne une piste concrète sans résoudre l’enquête.
 
@@ -144,7 +146,7 @@
 - **Draven :** cherche une reconnaissance que son rang ne lui donne pas encore. Il conteste une restriction concrète ; il ne confesse rien et ne devient pas un traître déclaré.
 - **Mylenne :** aide assez bien pour mériter la confiance d’Oscar, puis pèse sur le choix des pistes. Écrire ses actes et ses paroles ; son objectif secret reste un repère d’auteur.
 - **Vendeur de cristaux :** veut continuer à commercer sans être accusé. Son savoir ordinaire rend le recoupement possible et prépare Tilok sans discours de lore.
-- **Relais du Syndicat :** veut obtenir la confirmation d’une remise et préserver sa liberté. Une fois détenu, il veille à ce qu’on ne mette pas la remise au compte du vendeur ; laisser son motif ouvert.
+- **Hanno, le porteur :** ne sait pas lire et porte des plis pour ceux qui le paient. Il craint le prince plus que le Syndicat. Il est le premier témoin sincère de l’enquête, et ce qu’il a vu ne sert qu’à inquiéter Oscar.
 - **Rapporteur et gardes :** transmettent ou constatent des faits précis. Les laisser anonymes sauf nécessité de continuité.
 
 ## 9. Descriptions et dialogues
@@ -159,15 +161,18 @@
 
 ## 10. Cohérence et questions
 
+- **CRITIQUE — ce que Hanno a vu, auteur seulement :** il dit vrai, et Oscar est innocent. Le sang est celui de Tomas, frappé un peu plus tôt au [chapitre 1](chapitre1_oscar.md). Oscar retournait à l’écurie, et Aldren était encore vivant. Oscar pense lui aussi au sang de Tomas. Mais il se rappelle être rentré avec Draven, et l’homme de Hanno était seul. Lui qui n’oublie rien ne se souvient pas de cette marche. Il ne fait pas noter le témoignage. C’est la première fois qu’il cache une pièce de sa propre enquête.
+- **IMPORTANT — Hanno, un homme et non un indice :** il remplace la quittance qui donnait la suite au [chapitre 19](chapitre19_oscar.md). Lui donner une voix, une fatigue et quelqu’un qui l’attend.
 - **CRITIQUE — savoir sur Valarya :** le lecteur connaît son repli, pas Oscar. Il peut juger remarquable qu’elle ait atteint Lorian, mais ignore comment elle a été recrutée, ce que Tomas a dit et la fonction du fragment. S’il reçoit un récit de disparition, le présenter comme témoignage rapporté, pas comme localisation.
-- **CRITIQUE — progression du Syndicat :** le Chétif est déjà repéré ; le Jongleur est un nouveau surnom, pas un chef identifié. Ne pas reprendre la reconnaissance de Walder ni l’interrogatoire de l’ancien brouillon. La capture porte sur un autre membre ; préserver la révélation ultérieure du nom civil et le mystère d’Aldren.
+- **CRITIQUE — progression du Syndicat :** le Chétif est déjà repéré ; le Jongleur est un nouveau surnom, pas un chef identifié. **Auteur seulement :** il vit dans les contrées insulaires et recevra l’Épée de l’Orage, prise à Oscar au chapitre 31 ; c’est une intrigue du tome 2 ([trame](../ideas/enquete.md)). Ici, Oscar lit seulement son nom et le retient. Ne pas reprendre la reconnaissance de Walder ni l’interrogatoire de l’ancien brouillon. La capture porte sur un autre membre ; préserver la révélation ultérieure du nom civil et le mystère d’Aldren.
 - **CRITIQUE — théorie d’Oscar :** le Chétif voulait le Talisman, donc il a fait tuer Aldren. Le raisonnement est logique mais faux : Rendel ne l’a contacté qu’après le meurtre. Laisser la date de la lettre accessible au lecteur sans la commenter. La théorie s’effondre après le chapitre 22.
 - **CRITIQUE — carnet d’Aldren :** il désigne un membre du Conseil sans le nommer et pousse Oscar vers Nutson. Celui-ci ne siégeait pas encore lorsque Aldren écrivait. Garder la date du carnet visible pour le lecteur ; ni Oscar ni Mylenne ne la commentent.
 - **CRITIQUE — mort du témoin :** l’étouffement est connu d’Oscar, du guérisseur, du garde et de Mylenne. Le reste du palais parle seulement d’un Xelari mort la nuit de l’intrusion. La fausse Mylenne était sur place parce que le roi l’héberge avec sa mère depuis le chapitre 4. Oscar connaît ce fait et ne pense pas à le relever : le laisser visible au lecteur en une demi-phrase, sans insister.
+- **IMPORTANT — les dessins du carnet, auteur seulement :** ils sont de la vraie Mylenne. Oscar les regarde avec tendresse et ne les compare pas aux notes sans défaut qu’elle prend depuis le [chapitre 7](chapitre7_oscar.md). Ne pas faire le rapprochement à sa place.
 - **IMPORTANT — Draven et Korenna :** Draven peut vouloir prendre sa place sans qu’existe déjà une procédure de défi ou de transmission de la Hache. Fixer la différence entre son ambition et les règles réelles. Ne pas lui donner accès au récit privé de Korenna sur Noa.
 - **IMPORTANT — Artefact et secrets :** ne pas confondre la manifestation de l’Épée avec la voix d’Oscar, la réaction au Talisman ou l’origine des malédictions. Mylenne ne doit ni deviner sans source ni exhiber une duplicité qu’Oscar ne pourrait manquer.
 - **IMPORTANT — le chien qui recule :** c’est la première fois qu’un animal a peur d’Oscar. Il en est blessé et l’attribue à sa voix. **Auteur seulement :** l’animal sent la bête de la malédiction. Ne donner aucune explication.
-- **IMPORTANT — le cheval et Mylenne, auteur seulement :** second et dernier signe après le [chapitre 7](chapitre7_oscar.md). Le chien a peur de la bête en Oscar, le cheval se méfie de Mylenne : Oscar confond les deux et prend la faute sur lui. Une phrase suffit, sans insister. Oscar n’y repensera qu’après la révélation ([idées pour plus tard](idees_pour_plus_tard.md)).
+- **IMPORTANT — le cheval et Mylenne, auteur seulement :** seul signe du cheval contre elle, et seul indice du chapitre. Le chien a peur de la bête en Oscar, le cheval se méfie de Mylenne : Oscar confond les deux et prend la faute sur lui. Une phrase suffit, sans insister. Oscar n’y repensera qu’après la révélation ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)).
 - **Épée de l’Orage — limite d’auteur :** Oscar peut interrompre un mouvement par un effet bref ; l’Épée ne lie pas l’homme, ne le suit pas dans la foule et ne remplace pas les gardes. Un nouvel usage au milieu des passants mettrait des tiers en danger. Le coût certain est public : Oscar montre l’Artefact, son implication et sa disposition à employer la force. En scène, faire sentir la limite par l’attente du passage libre et l’intervention indispensable des gardes.
 
 **Repères de mise en scène :**
@@ -178,4 +183,4 @@
 
 ## 11. Verdict
 
-**PRÊT À RÉDIGER.** La mort du témoin précipite la mise à l’écart de Draven. La restriction imposée à Draven trouve son contrepoint dans la confiance donnée à Mylenne. Le recoupement justifie la sortie et donne un motif d’intervention, mais la dernière pièce corrige l’interprétation d’Oscar : la remise est passée, le relais reste à interroger. Préserver le mystère d’Aldren, l’identité de Walder et le secret de Mylenne.
+**PRÊT À RÉDIGER.** La mort du témoin précipite la mise à l’écart de Draven. La restriction imposée à Draven trouve son contrepoint dans la confiance donnée à Mylenne. Le recoupement justifie la sortie et donne un motif d’intervention, mais la remise est déjà passée. Le chapitre se retourne sur le témoignage de Hanno : le seul homme vu ce soir-là ressemble à Oscar. Préserver le mystère d’Aldren, l’identité de Walder et le secret de Mylenne.

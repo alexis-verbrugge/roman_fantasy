@@ -1,6 +1,6 @@
 # Chapitre 15 — Valarya
 
-**Date :** Jour 13, soirée. Suite immédiate du chapitre 14. Voir la [chronologie](chronologie.md).
+**Date :** Jour 13, soirée. Suite immédiate du chapitre 14. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
@@ -14,7 +14,7 @@
 ## 2. Colonne vertébrale
 
 - **Objectif :** apprendre où Thenros a été emmené et repartir avec une piste à poursuivre.
-- **Besoin profond :** retrouver quelqu’un qu’elle croit encore pouvoir sauver ; accepter que sa peur pour lui l’ait poussée à prendre une rumeur pour une certitude.
+- **Besoin profond :** retrouver quelqu’un qu’elle croit encore pouvoir sauver ; accepter que sa peur pour lui l’ait poussée à prendre une ligne de registre pour une certitude.
 - **Obstacle :** Lorian ne connaît pas la destination de Thenros ; Oscar surprend une menace contre son frère et l’interprète à travers sa propre enquête. Une fois l’alerte donnée, Valarya n’a pas son moyen de repli sur elle.
 - **Choix décisif :** cesser d’exiger un aveu de Lorian et lui demander un recoupement sur le transfert sans lui livrer ses sources. Puis, plutôt que tenter de sauver son infiltration, récupérer le fragment auprès de Tomas et l’utiliser.
 - **Coût :** elle dépend de la parole d’un prince qu’elle menaçait quelques instants plus tôt. Elle compromet son accès au palais, abîme sa relation avec Tomas et révèle devant des témoins qu’elle dispose d’un moyen de disparaître.
@@ -29,7 +29,7 @@
 - **Point de vue :** Valarya ; elle observe les symptômes de Lorian sans en connaître la cause.
 - **Personnages présents et utilité :** Valarya impose la question du transfert ; Lorian distingue ce qu’il sait de ce qu’il ne peut pas prouver.
 - **Objectif immédiat :** obtenir la destination de Thenros avant que Lorian puisse donner l’alerte.
-- **Obstacle :** l’ordre entendu par Valarya venait des « appartements princiers », pas d’un prince identifié. Lorian peut nier l’avoir donné, pas expliquer qui l’a fait.
+- **Obstacle :** l’ordre lu par Valarya au [chapitre 9](chapitre9_valarya.md) venait des « appartements princiers », pas d’un prince identifié. Lorian peut nier l’avoir donné, pas expliquer qui l’a fait.
 - **Action et choix :** l’aveu de Lorian d’avoir cru Draven fissure son accusation ; la date du départ des geôles lui donne une autre action possible. Elle demande si le témoin a vu partir d’autres Xelaris le même jour. Ils commencent à chercher une réponse ensemble sans que Valarya retire son accusation ni reconnaisse qu’elle s’est peut-être trompée.
 - **Information — quatre niveaux distincts :** Lorian a entendu Draven promettre de ne pas faire de mal à Thenros ; il a retrouvé Thenros aveugle ; il en déduit que Draven est responsable, sans avoir vu ni l’agression ni l’usage du collier ; séparément, Ism lui rapporte qu’un témoin a vu Thenros sortir vivant des geôles à une date donnée. Le transfert n’identifie ni l’auteur de la blessure, ni la destination, ni l’état actuel de Thenros.
 - **Évolution émotionnelle :** assurance agressive, trouble devant la toux, doute face à l’aveu, espoir contenu, puis retour de la méfiance quand Lorian commente son apparence.
@@ -39,7 +39,7 @@
 **Étapes observables**
 
 1. Reprendre avec **le couteau de Lorian sous la gorge de Valarya**. Elle lui ordonne de ne plus bouger et demande où Thenros a été emmené.
-2. La main de Lorian tremble ; une quinte lui coupe la parole. Il tente de finir avant d’avoir repris son souffle. Valarya reconnaît cette obstination, le laisse finir, puis se reprend et expose son meilleur indice : l’ordre venu des appartements princiers, auquel elle a ajouté les rumeurs sur les visites nocturnes.
+2. La main de Lorian tremble ; une quinte lui coupe la parole. Il tente de finir avant d’avoir repris son souffle. Valarya reconnaît cette obstination, le laisse finir, puis se reprend et expose son meilleur indice : l’ordre venu des appartements princiers, auquel elle a ajouté ce qu’on lui a dit des visites nocturnes.
 3. Lorian nie avoir donné l’ordre. Il admet avoir laissé Thenros derrière lui sur la parole de Draven, puis l’avoir retrouvé mutilé et avoir échoué à le secourir avant de perdre connaissance. Il reconnaît avoir cru l’homme qu’il accuse.
 4. Valarya lui demande s’il a vu Draven agir. Lorian répond que non : il distingue le rôle connu du collier, l’état de Thenros à son retour et sa propre conclusion sur Draven. Il pose le couteau pendant l’échange et donne la date à laquelle un témoin a vu Thenros quitter les geôles vivant.
 5. Valarya demande si le témoin a vu partir d’autres Xelaris ce jour-là. Le changement de question rend son doute observable. Lorian ne dévoile pas le témoin et n’invente pas de réponse sur les autres transferts.
@@ -68,7 +68,7 @@
 2. Valarya écarte la lame pour éviter que la confrontation dégénère. Cela ne vaut ni aveu ni reddition.
 3. Oscar lui demande quand elle est entrée dans la capitale. Il s’appuie trop vite sur la piste de Rendel ; Valarya lui demande si le témoin a distingué un visage, sans livrer son propre itinéraire. Oscar ne peut pas répondre par l’affirmative.
 4. Lorian refuse de laisser Oscar transformer la question en arrestation. Il cite la promesse de Draven et reconnaît qu’il n’a vu que les conséquences. Oscar lui demande : « Tu l’as vu faire ? » Puis, après la réponse négative, il lui fait répéter la promesse exacte. La parole de l’intruse ne lui suffit pas ; même son frère peut se tromper sur le responsable. Mais la promesse entendue gêne la version de Draven, et Oscar ne balaie pas ce détail.
-5. Valarya demande à Lorian de faire vérifier si d’autres transferts ont eu lieu le même jour. Elle ne révèle ni la source de sa rumeur ni qui l’aide en ville.
+5. Valarya demande à Lorian de faire vérifier si d’autres transferts ont eu lieu le même jour. Elle ne révèle ni où elle a lu l’ordre ni qui l’aide en ville. Elle tait aussi qu’elle a vendu les sorties de Naelys.
 6. Lorian lui indique le passage de service. Oscar ne s’écarte pas par adhésion : il cesse d’entraver sa sortie après la fin de la menace immédiate. Valarya n’entend pas de second appel qui préciserait sa direction.
 7. Elle quitte la pièce avant l’arrivée des gardes. La trêve tient à trois décisions observables : elle a relâché Lorian, Lorian lui a ouvert une issue, Oscar ne l’a pas poursuivie lui-même.
 
@@ -98,7 +98,7 @@
 6. Les gardes arrivent à portée de vue. Valarya trouve le fragment et lance son activation. Tomas exige encore l’antidote ; elle lui révèle qu’il n’y a jamais eu de poison.
 7. Les gardes interpellent Tomas. Valarya le voit se tourner vers eux et commencer à répondre, mais le fragment l’emporte avant qu’elle puisse entendre ce qu’il leur dit. Pas de langue tirée : la révélation et le fait de lui laisser répondre de leur marché suffisent.
 
-- **Fragment — limite d’auteur :** un seul trajet pour Valarya, vers le couloir du Refuge. Le fragment ne peut ni emporter Tomas, ni ramener Valarya au palais, ni servir une seconde fois. L’usage consume son moyen de repli, ne referme pas sa blessure et compromet sa couverture devant témoins. Ne pas expliquer ces règles au milieu de la fuite : au chapitre 18, elle constate que le fragment est devenu inerte et devra trouver un autre moyen de repartir.
+- **Fragment — règle décidée, auteur seulement :** Valarya ne peut l’activer qu’une fois, pour un aller vers le couloir du Refuge. Il semble ensuite mort. Quatre jours plus tard, il se réactive **de lui-même** et l’éjecte là où elle l’avait utilisé, à Caelun ([chapitre 24](chapitre24_valarya.md)). Elle ne peut ni commander ce retour, ni l’empêcher. Le fragment ne peut pas emporter Tomas. L’usage consume son moyen de repli, ne referme pas sa blessure et compromet sa couverture devant témoins. Ne pas expliquer ces règles au milieu de la fuite : au chapitre 18, elle constate que le fragment est devenu inerte et devra trouver un autre moyen de repartir.
 
 **Vérification :** Valarya choisit la fuite, affronte la conséquence de son mensonge et engage son moyen de repli. La fenêtre et Tomas appartiennent à la même montée de pression. Garder ce mouvement plus court que la confrontation : la disparition clôt le chapitre, mais les choix des trois protagonistes en constituent le basculement.
 

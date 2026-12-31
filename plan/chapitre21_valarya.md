@@ -1,6 +1,6 @@
 # Chapitre 21 — Valarya
 
-**Date :** Jour 16. Valarya se croit au Jour 14 : elle pense être rentrée la veille. **Auteur seulement :** Theron a raison, deux jours lui ont été effacés. Voir la [chronologie](chronologie.md).
+**Date :** Jour 16. Valarya se croit au Jour 14 : elle pense être rentrée la veille. **Auteur seulement :** Theron a raison, deux jours lui ont été effacés. Voir la [chronologie](../ideas/chronologie.md).
 
 ## 1. Fonction du chapitre
 
@@ -146,7 +146,7 @@
 - **Information révélée, cachée ou mal interprétée :** elle a rencontré quelqu’un qui s’est nommé Paul, entendu qu’il voulait lui parler d’une chose importante et compris une invitation à la fontaine ; plus tard **le même jour**, Theron et Elara ont contredit sa présence. Elle ne peut pas écrire que tous les habitants l’ont oublié, que Paul lui a explicitement dit que quelque chose n’allait pas, ni que les démentis ont eu lieu le lendemain.
 - **Évolution émotionnelle :** affolement, tentation de tirer une conclusion certaine, puis effort pour limiter ce qu’elle note et garder une décision à sa portée.
 - **Élément à décrire :** la chaise contre la porte, des formulations corrigées sur la page, le relief discret du pli dans la botte.
-- **Conséquence qui lance la suite :** une condition de départ est posée. Si la fuite est maintenue avant le chapitre 22, son déclencheur et son moyen de sortie devront être montrés ou raccordés sans réactiver le fragment à usage unique.
+- **Conséquence qui lance la suite :** une condition de départ est posée. Si la fuite est maintenue avant le chapitre 22, son déclencheur et son moyen de sortie sont donnés au [chapitre 24](chapitre24_valarya.md) : le fragment se réactive de lui-même et l’éjecte du Refuge.
 - **Dernière image :** Valarya éteint la chandelle après avoir rangé la note, les bottes à portée de sa main. Couper avant le sommeil ou la relecture.
 
 **Étapes observables**
@@ -190,7 +190,7 @@
 ## 10. Cohérence et questions
 
 - **CRITIQUE — chronologie et point de vue :** le chapitre 18 situe le retour et le marché en fin de soirée. Ici, Valarya les place la veille ; Theron donne trois jours selon une information rapportée. Tous les démentis se produisent le soir de la rencontre avec Paul. **Auteur seulement :** Theron a raison. Elle est rentrée au Jour 13, on est au Jour 16. Ne pas le confirmer dans les titres ou la narration. Le passage du jour perçu à la même nuit doit rester lisible.
-- **CRITIQUE — sortie du Refuge et raccord au chapitre 22 :** le plan général attend une fuite et un rapprochement avec l’enquête d’Oscar ; le passage fourni s’arrête sur la note cachée. Cette fiche privilégie cette chute. Le fragment a déjà été consommé ; ni seconde activation ni retour à la capitale hors champ sans repère de trajet ou de temps.
+- **CRITIQUE — sortie du Refuge et raccord au chapitre 22 :** le plan général attend une fuite et un rapprochement avec l’enquête d’Oscar ; le passage fourni s’arrête sur la note cachée. Cette fiche privilégie cette chute. Valarya croit le fragment consommé ; il ne se réactivera, de lui-même, qu’au chapitre 24. Ici, pas de retour à la capitale hors champ sans repère de trajet ou de temps.
 - **IMPORTANT — ce qui reste ouvert :** aucune confirmation du statut de Paul, d’une mémoire réécrite, d’un changement matériel des rues ou d’une implication du Père. Valarya envisage un manipulateur à l’intérieur du Refuge, sans jamais penser au Père ; seul le lecteur peut le faire. Ne pas relier le comportement de Paul aux manifestations de corruption. La ressemblance entre le mal de Liandro et les traces de Volem est une observation de Valarya, pas un fait établi. Rien ne permet de promettre une guérison de Liandro.
 - **IMPORTANT — état physique et passé :** garder la fatigue et la blessure de la fuite, mais ne pas répéter l’effondrement du chapitre 18 à chaque changement de scène. Le souvenir d’arbalète est attribué ici à Liandro, conformément au passage proposé ; le rattacher à un geste d’apprentissage, non à l’affirmation que l’arme est sur Valarya. Vérifier que l’origine de ce souvenir concorde avec le manuscrit.
 - **OPTIONNEL — motifs :** garder une seule répétition verbale forte, et au plus un rapprochement corporel incertain. Éviter la même pause, le même sourire et le même tic chez chaque habitant.
