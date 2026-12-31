@@ -51,7 +51,7 @@
 - **Fonction :** donner un visage à l’alliance et faire de la première rencontre avec Margaux un échange d’actions, pas un portrait à charge de sa famille.
 - **Lieu et moment :** salle du trône, après l’entrée du cortège, dans une réception élargie mais distincte du Conseil.
 - **Point de vue :** Lorian interprète les regards et les gestes. Il peut percevoir que Margaux est tendue ; il ne sait pas si elle s’oppose au mariage, s’en accommode ou les deux.
-- **Personnages présents et utilité :** le roi officialise la présentation ; le seigneur Margath manifeste publiquement le poids de sa maison ; Margaux répond par ses propres gestes ; Lady Margath et le Premier Sceau observent les réactions qui leur serviront dans la scène suivante. Garder Orethis en retrait si elle est présente : ne pas rejouer le débat du Conseil.
+- **Personnages présents et utilité :** le roi officialise la présentation ; Hadric Margath (prénom proposé), le seigneur du Nord, manifeste publiquement le poids de sa maison ; Garran, son fils, se tient derrière lui sans parler ; Margaux répond par ses propres gestes ; Lady Margath et le Premier Sceau observent les réactions qui leur serviront dans la scène suivante. Orethis est présente, en retrait et muette : ne pas rejouer le débat du Conseil.
 - **Objectif immédiat :** satisfaire le protocole sans s’effondrer ni offrir un prétexte pour resserrer encore sa surveillance.
 - **Obstacle :** on lui demande de traverser la salle alors que son souffle se dégrade. Une remarque de son futur beau-père attire précisément l’attention qu’il cherchait à éviter.
 - **Action principale et choix :** Lorian mobilise le protocole pour demander que le père présente lui-même sa fille. Il préserve sa dignité, mais déplace la pression sur Margaux. Lorsqu’elle lui tend ensuite un mouchoir, il accepte son aide au lieu de poursuivre le duel de réparties.
@@ -63,12 +63,13 @@
 
 1. Lorian arrive avec sa canne et situe Margaux auprès de son père. C’est leur première présentation et leur premier échange ; aucun ancien entretien n’est présupposé.
 2. Le roi rappelle l’alliance du Nord et appelle les futurs époux, sans soumettre le mariage à un nouveau vote ni célébrer déjà les noces.
-3. Lorian ne prend pas le risque de traverser la salle d’un seul trait. Le seigneur Margath commente publiquement son hésitation, comme une plaisanterie que Lorian entend comme une humiliation.
-4. Lorian invoque le rôle du père dans la présentation. Le seigneur amène Margaux ; sa prise sur le bras de sa fille se durcit. Lorian voit que sa riposte a eu un coût pour elle.
-5. Lorsque Lorian saigne du nez, Margaux lui offre un mouchoir au lieu d’appeler un serviteur et d’attirer les regards. Il le prend et renonce à relancer l’affrontement.
-6. Margaux demande à être consultée avant que sa suite et son service soient arrêtés. Lorian soutient cette requête étroite ; le roi passe à la présentation publique, et Lady Margath reprend la question du service à la sortie.
+3. **Les sièges vides.** Les places des maisons du Sud sont inoccupées. Le Premier Sceau lit leur lettre : des affaires plus urgentes les retiennent, elles viendront plus tard. Mios demande donc à repousser son mariage avec Romy Margath. Hadric rit le premier, trop fort : « Ma fille attendra. Au Nord, on sait attendre. » Personne ne rit avec lui. Orethis, elle, ne regarde pas Hadric. Elle fixe la lettre. Lorian le remarque sans comprendre.
+4. Lorian ne prend pas le risque de traverser la salle d’un seul trait. Hadric, encore vexé, trouve en lui quelqu’un à qui faire payer l’affront : « Un gendre qui ne vient pas, un autre qui ne marche pas. » La salle rit, cette fois. Lorian cherche malgré lui un visage parmi les servantes, au fond. Garran suit son regard, puis revient à lui.
+5. Lorian invoque le rôle du père dans la présentation. Le seigneur amène Margaux ; sa prise sur le bras de sa fille se durcit. Lorian voit que sa riposte a eu un coût pour elle.
+6. Lorsque Lorian saigne du nez, Margaux lui offre un mouchoir au lieu d’appeler un serviteur et d’attirer les regards. Il le prend et renonce à relancer l’affrontement.
+7. Margaux demande à être consultée avant que sa suite et son service soient arrêtés. Lorian soutient cette requête étroite ; le roi passe à la présentation publique, et Lady Margath reprend la question du service à la sortie.
 
-**Vérification :** Lorian agit, sa riposte a un coût visible et Margaux obtient qu’une demande existe publiquement. Sans cette scène, leur coopération ultérieure n’a pas de fondement. Ne pas dérouler l’arbre Margath ni répéter les motifs du vote.
+**Vérification :** Lorian agit, sa riposte a un coût visible et Margaux obtient qu’une demande existe publiquement. Sans cette scène, leur coopération ultérieure n’a pas de fondement. Ne pas dérouler l’arbre Margath ni répéter les motifs du vote. La lettre du Sud tient en quelques lignes ; ne pas dire quelles sont ces affaires urgentes. Garran n’a droit qu’à ce regard : c’est de là que partira sa découverte de la liaison.
 
 ## 5. Scène 3 développée — Qui pourra demander à voir qui ?
 
@@ -100,13 +101,13 @@
 |---|---|
 | **Lorian** | Veut protéger Naelys et garder sa dignité. Il questionne le service, retourne le protocole puis négocie une garantie générale. Il sait prendre l’avantage, mais ce sont souvent d’autres qui en paient le prix. |
 | **Margaux** | Préserve la dignité de Lorian avec le mouchoir par bonté, non par calcul. Elle négocie ensuite pour garder une personne de confiance du Nord et accepte les contrôles une fois cette garantie obtenue. |
-| **Lady Margath** | Veut rendre l’installation de l’alliance difficile à contester. Elle sollicite l’approbation de son petit-fils plutôt qu’un aveu ; son souci de stabilité est réel, même si la surveillance lui donne du pouvoir. |
+| **Lady Margath** | Veut rendre l’installation de l’alliance difficile à contester. Grand-mère de Margaux, elle appelle déjà Lorian « mon petit-fils ». Elle sollicite son approbation plutôt qu’un aveu ; son souci de stabilité est réel, même si la surveillance lui donne du pouvoir. |
 | **Premier Sceau** | Veut déterminer ce que Lorian est prêt à accepter en échange d’une garantie. Il fait une concession effective, sans confidence ou rapprochement prématuré. |
-| **Seigneur Margath** | Veut une présentation à la hauteur de son rang. Sa remarque et sa manière d’amener sa fille rendent tangible ce que le protocole exige d’elle ; nul besoin de présenter ses autres enfants. |
+| **Hadric Margath** | Veut une présentation à la hauteur de son rang. Le retard de Mios vient de l’humilier devant la cour, et Lorian en paie le prix. Sa remarque et sa manière d’amener sa fille rendent tangible ce que le protocole exige d’elle ; seul Garran est visible, sans réplique. |
 | **Roi** | Veut montrer que la Couronne et le Nord font front ensemble. Il transforme la décision du Conseil en engagement visible, sans arbitrer ici chaque détail du service. |
 | **Garde et servante réaffectée** | L’un filtre et connaît les changements de relève ; l’autre cherche à rejoindre son nouveau poste et rapporte ce qu’elle a vu. Ils distinguent la procédure officielle de ses effets. |
 
-**Absences utiles :** Naelys ne vient pas rassurer Lorian ; Oscar ne lui livre pas de compte rendu de son enquête. Romy, les autres enfants Margath et Orethis ne prennent la parole que si une conséquence propre justifie leur présence.
+**Absences utiles :** Naelys ne vient pas rassurer Lorian ; Oscar ne lui livre pas de compte rendu de son enquête. Romy est restée au Fort. Garran et Orethis sont là, mais ne parlent pas.
 
 ## 7. Descriptions et dialogues
 
@@ -117,7 +118,7 @@
 | Échange | Objectifs et sujet apparent | Sous-texte, information cachée et bascule |
 |---|---|---|
 | Lorian / garde et servante | Comprendre où l’on peut passer et ce qu’il est advenu du personnel. | Lorian pense à Naelys et ne dit pas qu’il a aidé Valarya. Il doit se contenter de la différence entre être convoquée, être déplacée et être emmenée. |
-| Lorian / seigneur Margath, devant Margaux | Régler qui doit parcourir la salle pour la présentation. | Lorian cache sa limite physique ; le seigneur protège son prestige. Lorian reprend l’initiative, mais le geste du père retombe sur Margaux. |
+| Lorian / Hadric Margath, devant Margaux | Régler qui doit parcourir la salle pour la présentation. | Lorian cache sa limite physique ; le seigneur protège son prestige. Lorian reprend l’initiative, mais le geste du père retombe sur Margaux. |
 | Margaux / Lorian, devant la cour | Obtenir qu’elle soit consultée sur sa suite. | Lorian soutient une demande concrète, pas un pacte sentimental. Margaux montre qu’elle veut pouvoir agir dans un mariage déjà décidé. |
 | Lorian et Margaux / Lady Margath et Premier Sceau | Fixer les règles d’affectation et les accès. | Lady Margath recherche une approbation ; le Premier Sceau repère ce qui rend Lorian conciliant. Margaux peut nommer la personne qu’elle veut garder ; Lorian cache que la règle le touche à cause de Naelys. |
 

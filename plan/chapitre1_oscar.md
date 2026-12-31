@@ -135,14 +135,14 @@ Le chapitre ne doit pas se terminer sur la mission confiée à Draven : Oscar lu
 - **Déclencheur :** les cloches incessantes réveillent Oscar ; un intendant entre ensuite pour lui transmettre un message officiel.
 - **Objectif d’Oscar :** comprendre pourquoi le palais est en deuil et ce qui est arrivé à Aldren.
 - **Information révélée :** Aldren a été assassiné. Le meurtrier et les circonstances restent inconnus.
-- **Première version officielle :** l’intendant annonce : « Votre Altesse, le conseiller Aldren a été assassiné cette nuit. Le meurtre a été sanglant, et la ville est en deuil. Le rapport officiel mentionne plusieurs coups de couteau à l’abdomen. » Le rapport ne nomme aucun suspect et ne fait aucun lien avec Tomas ou la menace de la veille.
+- **Première version officielle :** l’intendant annonce : « Votre Altesse, le conseiller Aldren a été assassiné cette nuit. La ville est en deuil, et l’on parle partout d’un meurtre sanglant. Le rapport officiel, lui, mentionne seulement plusieurs coups de couteau à l’abdomen. » Le rapport ne nomme aucun suspect et ne fait aucun lien avec Tomas ou la menace de la veille.
 - **Réaction d’Oscar :** il repense à Aldren et voudrait être triste pour lui, mais son visage reste impassible. Le flash de la veille revient — un bras qui s’abat, une silhouette au sol, la boue sombre — sans livrer son origine. Oscar se souvient de la rage pure qui l’avait traversé, mais ne parvient pas à la retrouver. Ses mains cherchent un geste pour retenir l’image ou faire venir une émotion ; il ne trouve rien. Il ressent un froid sans savoir s’il s’agit du froid habituel, ne pleure pas et constate le vide qui demeure en lui.
 - **Fin :** le chapitre se clôt immédiatement sur ce vide émotionnel et sur le silence d’Oscar. Aucune pensée supplémentaire concernant Draven auprès de Lorian ne vient détourner la dernière image.
 
 #### Étapes d’action
 
 1. Les cloches incessantes arrachent Oscar à un cauchemar sanguinaire. Une étrange migraine lui serre le crâne. Il regarde ses mains : elles tremblent.
-2. Un intendant entre et transmet le message officiel : Aldren a été victime d’un meurtre sanglant et la ville est en deuil.
+2. Un intendant entre et transmet le message officiel : Aldren a été assassiné, la ville est en deuil, et la rumeur parle d’un meurtre sanglant.
 3. L’intendant précise que le rapport officiel mentionne plusieurs coups de couteau à l’abdomen, sans nommer de suspect.
 4. Oscar se rappelle le flash de la veille — un bras qui s’abat, une silhouette au sol, la boue sombre — et la rage qui avait suivi ; il ne parvient pas à la retrouver.
 5. Il repense à Aldren et voudrait éprouver de la tristesse ; son visage reste impassible.
@@ -171,9 +171,9 @@ Les transitions doivent être causées par une décision, un objet ou une consé
 
 | Personnage | Utilité dans le chapitre |
 |---|---|
-| Oscar | Focal ; évite l’entretien royal, intervient contre Tomas, pense à Lorian et reçoit l’annonce du meurtre. |
+| Oscar | Oscar Belastre. Focal ; évite l’entretien royal, intervient contre Tomas, pense à Lorian et reçoit l’annonce du meurtre. |
 | Aldren | Ancien professeur d’Oscar, trésorier du royaume et homme de lettres ; il s’interpose contre Tomas, veut l’exclure des marchés royaux et prend le Xelari sous sa protection pour le conduire au palais et le faire soigner. Il devient ensuite le repère perdu d’Oscar. |
-| Draven | Ami d’enfance issu d’une famille noble proche ; chevalier de la garde royale et jeune capitaine. Il taquine Oscar avec respect, prend en charge les démarches qu’il évite et défend la hiérarchie envers les Xelaris les plus faibles. |
+| Draven | Draven Orsival. Ami d’enfance issu d’une famille noble proche ; chevalier de la garde royale et jeune capitaine. Il taquine Oscar avec respect, prend en charge les démarches qu’il évite et défend la hiérarchie envers les Xelaris les plus faibles. |
 | Mylenne | Fille d’Aldren. Elle demande son nom au Xelari et provoque ainsi la colère de Tomas. Doigts tachés d’encre, dessins dans les marges du carnet de son père, dont elle connaît les maximes par cœur. Elle est pleinement elle-même, sans élément à dissimuler. |
 | Xelari exploité | Rend l’oppression visible et montre les limites de l’intervention d’Oscar. |
 | Tomas | Marchand fortuné et propriétaire du Xelari ; représente la violence ordinaire soutenue par le statut social. |
@@ -315,8 +315,9 @@ Les questions ci-dessous servent à verrouiller la mise en scène avant la réda
 
 - Les cloches incessantes réveillent Oscar avant l’arrivée de l’intendant.
 - L’intendant ne connaît pas personnellement Oscar ; il vient seulement transmettre un message officiel.
-- Il annonce : « Votre Altesse, le conseiller Aldren a été assassiné cette nuit. Le meurtre a été sanglant, et la ville est en deuil. Le rapport officiel mentionne plusieurs coups de couteau à l’abdomen. » Le rapport ne nomme aucun suspect et ne fait aucun lien avec Tomas ou la menace de la veille.
+- Il annonce : « Votre Altesse, le conseiller Aldren a été assassiné cette nuit. La ville est en deuil, et l’on parle partout d’un meurtre sanglant. Le rapport officiel, lui, mentionne seulement plusieurs coups de couteau à l’abdomen. » Le rapport ne nomme aucun suspect et ne fait aucun lien avec Tomas ou la menace de la veille.
 - Il mentionne les coups de couteau à l’abdomen parce qu’il transmet le contenu d’un rapport officiel.
+- **« Sanglant », auteur seulement :** c’est la rumeur, pas le rapport. Aldren a été vidé de son sang, et la ruelle était presque propre ([chapitre 7](chapitre7_oscar.md)). Personne ne doit relever l’écart ici.
 - Après l’annonce, Oscar repense à Aldren et au flash visuel de la veille ; la rage qu’il avait ressentie ne revient pas.
 - Le visage d’Oscar reste impassible. Il ressent un froid sans savoir s’il s’agit du froid habituel et ne pleure pas.
 - Oscar ne ressent pas particulièrement de peur ou de honte face à cette absence de tristesse : il constate simplement le vide en lui.

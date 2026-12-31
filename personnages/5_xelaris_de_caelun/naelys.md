@@ -28,6 +28,8 @@ Professionnelle, prudente, attentive. Sa fractale varie avec ses émotions. Elle
 
 ## Suite prévue
 
+Au chapitre 38 (proposition), Lorian lui apprend que ses compagnes sont dans le centre de pompage. Elle lui en veut d’être remonté sans elles, puis trouve le mouchoir de Margaux.
+
 Jalousie progressive (mouchoir, estime pour Margaux, Sélis, phrase mal comprise), empoisonnement de Margaux, jugement, aveu public de Lorian.
 
 ## À développer

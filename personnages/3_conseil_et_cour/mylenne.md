@@ -19,7 +19,7 @@ Au [ch. 1](../../plan/chapitre1_oscar.md), Tomas s’emporte contre elle et lèv
 
 - « Il t’a dit un nom ? », ses notes aux marges vides, l’alcôve ([ch. 7](../../plan/chapitre7_oscar.md)).
 - Le cheval s’écarte ([ch. 16](../../plan/chapitre16_oscar.md)).
-- Prévus plus tard, dans la [trame de l’enquête](../../ideas/enquete.md) : le feuillet coupé (ch. 36) et « Elle ne m’a pas reconnu » (ch. 37).
+- Prévus plus tard, dans la [trame de l’enquête](../../ideas/enquete.md) : le feuillet coupé (ch. 42) et « Elle ne m’a pas reconnu » (ch. 46).
 
 ## Suite prévue
 

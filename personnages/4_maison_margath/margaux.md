@@ -1,7 +1,7 @@
 # Margaux Margath
 
 **Rôle :** secondaire majeure, fiancée imposée de Lorian  
-**Statut :** fille du seigneur Margath, élevée au Fort du Nord  
+**Statut :** fille de Hadric Margath, élevée au Fort du Nord  
 **Présence :** [ch. 17](../../plan/chapitre17_lorian.md), [ch. 23](../../plan/chapitre23_lorian.md) ; évoquée aux [ch. 11](../../plan/chapitre11_lorian.md), [ch. 14](../../plan/chapitre14_lorian.md) et [ch. 20](../../plan/chapitre20_lorian.md)
 
 ## En une phrase
@@ -21,7 +21,7 @@ Attentive et concrète. Elle tend un mouchoir au lieu d’attirer les regards. E
 ## Relations
 
 - **[Lorian](../1_protagonistes/lorian.md) :** estime naissante, question restée sans réponse.
-- **[Le seigneur Margath](seigneur_margath.md) :** une prise qui se durcit sur son bras ([ch. 17](../../plan/chapitre17_lorian.md)).
+- **[Hadric Margath](seigneur_margath.md) :** son père. Une prise qui se durcit sur son bras ([ch. 17](../../plan/chapitre17_lorian.md)). Il l’aime et l’enferme.
 - **[Naelys](../5_xelaris_de_caelun/naelys.md) :** elles ne se connaissent pas, et l’une tuera l’autre.
 
 ## Suite prévue

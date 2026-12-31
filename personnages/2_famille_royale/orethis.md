@@ -1,8 +1,8 @@
-# Orethis
+# Orethis Belastre, née Morignan
 
 **Rôle :** secondaire majeure, origine cachée des deux malédictions  
-**Statut :** reine, mère d’Oscar et de Lorian  
-**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 5](../../plan/chapitre5_lorian.md), [ch. 10](../../plan/chapitre10_oscar.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 20](../../plan/chapitre20_lorian.md) ; en retrait au [ch. 17](../../plan/chapitre17_lorian.md)
+**Statut :** reine, mère d’Oscar et de Lorian, née dans la famille Morignan, l’une des trois familles influentes du Sud  
+**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 5](../../plan/chapitre5_lorian.md), [ch. 10](../../plan/chapitre10_oscar.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 20](../../plan/chapitre20_lorian.md) ; en retrait au [ch. 17](../../plan/chapitre17_lorian.md), où la lettre du Sud l’inquiète
 
 ## Portrait
 
@@ -21,6 +21,8 @@ Voile noir et visage impassible en public ; gestes précis et tendres au chevet 
 - **[Lady Margath](../4_maison_margath/lady_margath.md) :** rivalité ancienne, ouverte au [ch. 11](../../plan/chapitre11_lorian.md).
 
 ## Suite prévue
+
+**Décidé :** la corruption touche le Sud et les trois familles influentes se querellent. L’affaire est liée à elle : elle part ([ch. 20](../../plan/chapitre20_lorian.md)), après avoir rassuré Lorian. Personne ne la retient, pas même le roi : c’est un électron libre. Elle reviendra avec des Morignan et avec Mios, sans doute au début du tome 2. Le détail est dans les [idées, section 12](../../ideas/idees_pour_plus_tard.md).
 
 Décidé : elle est à l’origine de la maladie de Lorian et de la bête d’Oscar. À choisir : pacte volontaire ou piège.
 

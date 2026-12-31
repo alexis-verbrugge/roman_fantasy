@@ -16,7 +16,7 @@ Personnages à garder courts. Une fiche complète leur donnerait un poids que le
 | **Le détenu de la Corne** | [ch. 16](../plan/chapitre16_oscar.md) | Relais présumé du Syndicat | Oublié ensuite : une phrase au [ch. 19](../plan/chapitre19_oscar.md) dirait ce qu’il devient |
 | **Le relais du dépôt** | [ch. 22](../plan/chapitre22_oscar.md) | Teste Oscar, voit l’Épée | Peut le trahir ensuite |
 | **Le Boucher** | [ch. 13](../plan/chapitre13_oscar.md) | Surnom du Syndicat | À abandonner ou à relier au [Jongleur](7_syndicat/jongleur.md), qui a désormais un rôle |
-| **Romy Margath et Mios** | [ch. 5](../plan/chapitre5_lorian.md), [ch. 11](../plan/chapitre11_lorian.md) | Autre alliance matrimoniale | Ne pas développer dans ce tome |
+| **Romy Margath et Mios** | [ch. 5](../plan/chapitre5_lorian.md), [ch. 11](../plan/chapitre11_lorian.md) | Autre alliance matrimoniale | Mios la retarde, ce qui offense les Margath ([ch. 17](../plan/chapitre17_lorian.md)). Mios reviendra avec Orethis et des Morignan, sans doute au début du tome 2. Romy reste au Fort |
 | **Tilok** | [ch. 16](../plan/chapitre16_oscar.md) (note) | Prévu pour plus tard | À définir |
 | **Le mari de Korenna** | [ch. 13](../plan/chapitre13_oscar.md) | Veuvage | Ne pas développer |
 | **L’enfant sauvé et sa mère** | [ch. 18](../plan/chapitre18_valarya.md) | Montrent le pouvoir du Père | Suffisant |

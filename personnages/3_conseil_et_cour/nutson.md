@@ -16,7 +16,11 @@ Ambitieux et adroit : il minimise, omet et détourne sans mentir frontalement.
 
 ## Suite prévue
 
-Oscar l’accuse intérieurement, puis comprend l’erreur de date.
+**Décidé :** au chapitre 43, Lorian le démasque en plein jugement d’Oscar : cadre du Syndicat, menteur, et responsable du déplacement des Xelaris.
+
+**Décidé :** prévenu par [Ism](ism_veyr.md), il surprend Lorian dans le centre de pompage et le drogue (ch. 29). À son réveil, il est à son chevet et lui ordonne de se taire : « Même le roi est au courant » (ch. 32). Le voir assis près du lit, calme, doit faire plus peur qu’une arme.
+
+Oscar le croit aussi coupable du meurtre, puis comprend son erreur au chapitre 46 : la preuve qui l’a fait tomber est aussi son alibi (proposition).
 
 ## À développer
 

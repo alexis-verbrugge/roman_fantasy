@@ -52,30 +52,34 @@
 
 ## 4. Scène 2 développée — Ce qu’Orethis peut promettre
 
-- **Fonction :** donner à Lorian un appui familial sincère sans annuler la décision du Conseil ni résoudre son état physique.
+- **Fonction :** donner à Lorian un appui familial sincère, puis l’éloigner aussitôt : Orethis part pour le Sud. Ni la décision du Conseil ni son état physique ne sont réglés.
 - **Lieu et moment :** chambre de soin ou appartements d’Orethis, juste après la dernière étape du rituel, dans l’intervalle entre le dépôt du billet et la réponse.
 - **Point de vue :** Lorian. Il peut entendre la détermination de sa mère ; il ne connaît ni ses moyens exacts ni l’issue du conflit avec le roi.
-- **Personnages présents :** Lorian et Orethis.
-- **Utilité de chaque personnage :** Lorian choisit ce qu’il peut confier sans nommer Naelys ; Orethis soigne, écoute puis prend un engagement politique dont elle assume la démarche.
+- **Personnages présents :** Lorian et Orethis ; le roi Emeric, sur le seuil, le temps de quelques répliques.
+- **Utilité de chaque personnage :** Lorian choisit ce qu’il peut confier sans nommer Naelys ; Orethis soigne, écoute puis prend un engagement politique dont elle assume la démarche ; Emeric accepte un départ qu’il sait ne pas pouvoir empêcher.
 - **Objectif immédiat :** retrouver assez de souffle pour tenir debout et dire que le mariage lui devient insupportable.
 - **Obstacle ou conflit :** le répit du rituel ne fait pas disparaître le malaise. Lorian redoute qu’on réduise son refus à sa fragilité physique et ne peut expliquer toute sa peur sans exposer Naelys.
 - **Action principale :** au lieu de prendre congé dès qu’il respire mieux, il confie à Orethis l’aggravation de ses malaises et la crainte de ne plus disposer de sa propre vie. Il parle de la surveillance et du mariage, pas du billet ni de sa liaison.
-- **Choix effectué :** Lorian demande une aide politique plutôt qu’un nouvel apaisement. Orethis lui assure qu’il n’aura pas à épouser Margaux et qu’elle fera tout pour l’en empêcher. Son premier geste sera de demander au roi de différer la prochaine étape officielle. Distinguer l’assurance qu’elle donne à son fils de ce qu’elle a effectivement obtenu : rien encore.
-- **Information révélée, cachée ou mal interprétée :** Orethis est sincère et peut agir sur le calendrier ou négocier, mais le vote du chapitre 11 n’est pas annulé. Lorian retient surtout l’assurance maternelle et risque de la rapporter à Naelys comme une garantie plus forte qu’elle ne l’est. Orethis n’apprend pas qui il aime.
-- **Évolution émotionnelle :** épuisement, appréhension de parler, soulagement d’être entendu, puis confiance prématurée.
-- **Élément à décrire :** le bol écarté et une respiration plus régulière qui ne dispense pas Lorian de reprendre sa canne. Ne pas répéter le protocole du chapitre 5 ni ajouter de propriété au rituel.
+- **Choix effectué :** Lorian demande une aide politique plutôt qu’un nouvel apaisement. Orethis lui assure qu’il n’aura pas à épouser Margaux et qu’elle fera tout pour l’en empêcher. Elle lui apprend qu’elle part le lendemain à l’aube pour le Sud, d’où elle est issue, afin de ramener elle-même les familles qui refusent de venir pour l’instant. Tant qu’elle ne sera pas revenue avec elles, elle compte sur le roi pour ne pas fixer de date. Distinguer l’assurance qu’elle donne à son fils de ce qu’elle a effectivement obtenu : rien encore.
+- **Information révélée, cachée ou mal interprétée :** Orethis est sincère et peut agir sur le calendrier ou négocier, mais le vote du chapitre 11 n’est pas annulé. Lorian retient surtout l’assurance maternelle et risque de la rapporter à Naelys comme une garantie plus forte qu’elle ne l’est. Orethis n’apprend pas qui il aime. Dans le Sud, la corruption a ravivé une querelle entre les trois familles influentes, dont la sienne, les Morignan. Elle reconnaît que cela la concerne, sans dire pourquoi.
+- **L’enjeu physique :** personne d’autre qu’elle ne sait accomplir le rituel. Lorian ne sait pas s’il tiendra sans elle, surtout avec le stress de ce mariage. C’est la première fois qu’il le dit à voix haute.
+- **Évolution émotionnelle :** épuisement, appréhension de parler, soulagement d’être entendu, peur en apprenant son départ, puis confiance prématurée.
+- **Élément à décrire :** un coffre de voyage ouvert près du lit de soin ; la lettre du Sud, trop souvent dépliée ; le bol écarté et une respiration plus régulière qui ne dispense pas Lorian de reprendre sa canne. Ne pas répéter le protocole du chapitre 5 ni ajouter de propriété au rituel.
 - **Conséquence qui lance la scène suivante :** Lorian repart persuadé qu’il a enfin un appui contre les noces. Un appel discret au sortir du soin lui donne une occasion de partager cette assurance avec Naelys avant qu’il ait pu l’éprouver.
-- **Dernière image :** Orethis le laisse partir après lui avoir remis sa canne ; il quitte la pièce soulagé, pas rétabli.
+- **Dernière image :** Orethis lui remet sa canne et sept flacons enveloppés dans un linge. Il quitte la pièce soulagé, pas rétabli, et les compte dans l’escalier.
 
 **Étapes observables**
 
-1. Ouvrir à la fin du soin : Orethis retire le linge ; Lorian essaie de se redresser et doit attendre avant de parler.
+1. Ouvrir à la fin du soin : Orethis retire le linge ; Lorian essaie de se redresser et doit attendre avant de parler. Il remarque un coffre de voyage ouvert. Elle dit qu’elle lui en parlera après.
 2. Il décrit un malaise récent, puis le fait que respirer mieux ne rend pas les préparatifs plus supportables. Orethis cesse de ranger le matériel pour l’écouter.
 3. Lorian avoue qu’il ne veut pas épouser Margaux. Il retient le nom de Naelys et ne transforme pas Margaux en responsable du vote.
-4. Orethis lui assure qu’il n’aura pas à épouser Margaux et s’engage d’abord à demander un report au roi. Lorian lui demande si elle peut revenir sur le vote ; elle ne prétend pas pouvoir l’annuler seule.
-5. Il reprend sa canne. Il sort en gardant surtout en tête la promesse, tandis que le nouveau calendrier, lui, n’a pas encore changé.
+4. Orethis lui assure qu’il n’aura pas à épouser Margaux. Lorian lui demande si elle peut revenir sur le vote ; elle ne prétend pas pouvoir l’annuler seule. Mais on ne marie pas un prince devant des sièges vides, et ceux du Sud le sont encore. Elle part demain à l’aube les chercher.
+5. Lorian lui rappelle la lettre : des affaires plus urgentes. Lesquelles ? La corruption a gagné leurs terres, répond-elle, et les trois familles s’accusent entre elles. « Et pourquoi vous ? » Elle replie la lettre. « Parce que je suis une Morignan. » Ce n’est pas toute la réponse. Lorian voit sa main se poser sur son pendentif.
+6. **Le roi, sur le seuil.** Emeric s’arrête à la porte et regarde le coffre. « Je pourrais vous l’interdire. — Vous pourriez. — Et demain matin, votre chambre serait vide. » Il sourit presque. « Prenez au moins une escorte. » Elle lui demande de ne rien fixer pour les noces avant son retour. « Revenez vite », dit-il : ce n’est pas une réponse. Il voit le bol, puis Lorian. Il cherche une phrase, ne la trouve pas et s’en va.
+7. Lorian regarde le bol vide. Il demande qui fera le rituel. Personne. Il avoue qu’il ne sait pas s’il tiendra, avec les noces, les essayages, les regards. Elle s’assied près de lui, prend sa main et la referme sur un premier flacon. Il y en a sept. Ils ne remplacent pas le rituel, mais ils calment les crises. « Un seul quand tu ne peux plus faire autrement. Je serai rentrée avant le dernier. »
+8. Il reprend sa canne et la croit, parce qu’il en a besoin. Il sort en gardant surtout en tête la promesse. Le calendrier, lui, n’a pas encore changé.
 
-**Vérification :** le rituel prépare la confidence, il n’en tient pas lieu. Sans la scène, la conviction que Lorian affiche ensuite devant Naelys n’aurait aucun appui. Couper avant une éventuelle démarche d’Orethis auprès du roi.
+**Vérification :** le rituel prépare la confidence, il n’en tient pas lieu. Sans la scène, la conviction que Lorian affiche ensuite devant Naelys n’aurait aucun appui. Orethis est sincèrement inquiète et sincèrement tendre ; son silence sur le Sud tient en un geste. Le roi ne doit pas paraître faible : il connaît sa femme, et c’est sa façon de l’aimer. Garder son passage très court.
 
 ## 5. Scène 3 développée — Trente minutes
 
@@ -129,7 +133,7 @@
 4. Lorian lui dit qu’elle n’est responsable ni de la décision de Valarya ni des détentions. Il ne promet pas que les femmes reviendront et ne confond pas l’intrusion avec les transferts dont Ism lui a parlé. Naelys évoque alors le Xelari mort dans la salle de soins la même nuit, dont tout le service parle. Lorian lui avoue ce qu’il n’a dit à personne : il a montré une sortie à Valarya. Il ne la croit pas coupable, mais si elle l’est, il a aidé une meurtrière à fuir. Naelys ne le rassure pas à bon compte ; elle lui rappelle qu’un des leurs est mort et que personne ne cherche à savoir comment. Lorian promet de poser la question à Valarya s’il la revoit.
 5. Naelys sort alors de son panier une chemise roulée. Elle l’a trouvée la veille dans un sac de linge qui n’était inscrit sur aucun registre. Une manche est tachée d’un bleu que Lorian reconnaît aussitôt : il l’a mélangé lui-même, le matin où Thenros posait pour lui. Sur le sac, on a tracé deux traits penchés, les mêmes que les entailles de la cellule vide ([chapitre 5](chapitre5_lorian.md)). Naelys ne sait pas d’où viennent ces sacs. Ils sont déjà posés devant la porte du linge avant l’aube, et personne ne voit qui les laisse. Lorian suppose qu’une charrette les apporte de la ville. Lorian n’ose pas demander si Thenros est mort. Elle répond quand même : « On ne lave pas les chemises des morts. »
 6. Il avoue avoir sollicité Ism pour cette rencontre et mentionne l’engagement d’Orethis. Porté par ces deux aides d’ampleur différente, il promet d’empêcher le mariage et de trouver comment partir loin avec Naelys, sans prétendre avoir déjà un plan.
-7. Naelys lui demande ce que sa mère a réellement obtenu, puis lui fait promettre de ne pas modifier son poste et de lui parler avant de prendre un engagement en son nom. Lorian reconnaît que le mariage reste en vigueur et accepte ses conditions.
+7. Naelys lui demande ce que sa mère a réellement obtenu. Rien encore ; elle part demain. « Et qui va te soigner ? » Il montre les flacons. Elle les compte aussi, puis lui fait promettre de ne pas modifier son poste et de lui parler avant de prendre un engagement en son nom. Lorian reconnaît que le mariage reste en vigueur et accepte ses conditions.
 8. Le signal de fin les oblige à interrompre l’échange. Naelys reprend ce qu’elle avait apporté pour son travail et se prépare à repartir séparément ; Lorian la laisse reprendre sa tournée.
 
 **Vérification :** les retrouvailles produisent une décision nouvelle et pas seulement des larmes : Naelys fixe les limites de la protection qu’elle accepte, Lorian maintient sa promesse de chercher une issue et renonce à agir seul pour elle. La scène s’arrête quand le délai imposé reprend ses droits.
@@ -140,7 +144,8 @@
 | --- | --- |
 | **Lorian** | Veut revoir Naelys et reprendre la main sur le mariage. Il dépose le billet, confie une partie de son malaise à Orethis puis accepte que Naelys fixe elle-même les conditions de leur projet. |
 | **Naelys** | Veut revoir Lorian sans perdre l’affectation qu’elle a choisie. Elle nomme sa culpabilité, rectifie ce qu’il suppose sur son éloignement et ne consent pas à une fuite décidée à l’avance. |
-| **Orethis** | Veut soulager et protéger son fils. Elle le soigne puis s’engage à agir sur les noces ; sa volonté constitue un appui réel, son succès reste incertain. |
+| **Orethis** | Veut soulager et protéger son fils. Elle le soigne, promet d’agir sur les noces, puis part pour le Sud, dont le silence l’inquiète. Son appui est réel, son succès incertain, et son absence dangereuse pour lui. |
+| **Emeric** | Veut montrer qu’il consent, alors qu’il sait qu’Orethis partirait de toute façon. Il parle à sa femme avec une complicité que Lorian voit rarement, et ne trouve rien à dire à son fils. |
 | **Le Premier Sceau** | Veut que Lorian cautionne publiquement la règle des affectations en échange d’un accès aux réexamens. Il offre un levier réel et rend visible son prix politique ; il n’a pas identifié Naelys comme l’enjeu intime. |
 | **Le garçon** | Veut accomplir sa commission sans s’attarder. Il guide Lorian, transmet le délai et donne une voix concrète à l’intervention d’Ism. Le laisser anonyme ; ne pas ajouter de biographie du réseau. |
 | **Ism, hors scène** | A laissé un moyen de le joindre et rend cette rencontre possible. Il confirme l’utilité de son réseau, n’exige pas encore de contrepartie explicite et ne s’engage pas contre les noces. |
@@ -170,6 +175,9 @@
 - **IMPORTANT — articulation avec le chapitre 17 :** Naelys est passée au linge à sa demande. Ses tâches ordinaires lui permettent d’être dans la salle sans appel hors affectation ; le rendez-vous que lui ménage Ism reste risqué. Le registre n’a pas disparu. Naelys n’est ni amenée de force ni sommairement rassurée sur les absentes.
 - **IMPORTANT — distribution du récit :** conserver la première rencontre brève et publique, puis réserver les confidences à la salle. Ni le soin ni les retrouvailles ne refont le rituel du chapitre 5 ou le tête-à-tête du chapitre 8. La peur d’un piège royal reste une lecture de Lorian.
 
+- **IMPORTANT — Orethis et le Sud :** la reine est née Morignan, l’une des trois familles influentes du Sud. Elle est peu proche de celle de Mios ([chapitre 11](chapitre11_lorian.md)). La lettre a été lue devant la cour au [chapitre 17](chapitre17_lorian.md). Orethis quitte Caelun à l’aube du Jour 17 et reste absente pendant la suite du tome.
+- **IMPORTANT — les flacons, auteur seulement :** ils soulagent sans soigner. Ce qui manque est ce qu’elle seule apporte : les paroles et le pendentif ([chapitre 5](chapitre5_lorian.md)). Lorian croit que ce sont les herbes. Ne pas l’expliquer.
+
 **Décisions bloquantes**
 
 - Aucune dans cette version : le billet, le délai de trente minutes et l’engagement limité d’Orethis suffisent à la progression. Ne pas ajouter de garantie de libération des servantes ou d’annulation du mariage pour résoudre la scène. La chemise ouvre une piste ; elle ne prouve pas que Thenros est encore vivant.
@@ -177,7 +185,7 @@
 **Décisions importantes**
 
 1. Veut-on semer explicitement l’instruction de la troisième statue à la fin de l’entretien du chapitre 14, ou conserver le rappel bref au premier usage ? Cette fiche adopte le rappel ; elle ne modifie pas le chapitre 14.
-2. Quelle étape officielle Orethis demandera-t-elle de différer dans la suite : annonce de la date, signature d’un accord ou autre jalon déjà prévu ? Ne pas la présenter comme différée ici.
+2. **Tranché :** Orethis ne demande pas un simple report. Elle part chercher les familles du Sud, et espère que le mariage attendra leur venue. Ce qui les retient : la corruption et une querelle entre les trois familles.
 3. Quelle contrepartie Ism tentera-t-il éventuellement de tirer du service rendu, et à quel moment le Premier Sceau redemandera-t-il à Lorian sa caution publique ? Ne pas faire converger leurs démarches sans scène qui l’établisse.
 
 **Détails secondaires**

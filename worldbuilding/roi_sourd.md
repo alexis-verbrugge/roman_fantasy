@@ -1,6 +1,6 @@
 # Le Roi Sourd
 
-Jeu de taverne de Caelun, joué au [chapitre 28](../ideas/enquete.md). Les règles sont une **proposition**.
+Jeu de taverne de Caelun, joué au [chapitre 34](../ideas/enquete.md). Les règles sont une **proposition**.
 
 ## En une phrase
 
@@ -44,4 +44,4 @@ Le jeu est l’enquête en miniature, sans que personne ne le souligne.
 - Parfois, le Roi a lui-même le Démon : c’est la peur d’Oscar au mouvement 4.
 - Parfois, le Démon est dans le sac : le coupable est celui que personne n’a pensé à regarder.
 
-Oscar peut repenser au sac au [chapitre 52](../ideas/enquete.md), une seule phrase, au moment où il comprend pour Mylenne.
+Oscar peut repenser au sac au [chapitre 55](../ideas/enquete.md), une seule phrase, au moment où il comprend pour Mylenne.

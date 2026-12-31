@@ -56,7 +56,7 @@ Des touches de quelques lignes, sans nouvelle scène, sauf mention contraire.
 | **Haute** | [Walder](7_syndicat/walder.md) | Une entrée qui déjoue l’attente | Annoncé depuis le [ch. 13](../plan/chapitre13_oscar.md) |
 | **Haute** | [Sélis](5_xelaris_de_caelun/selis.md) | Un rôle de témoin | Elle peut relier la fausse Mylenne au palais |
 | **Haute** | [Mylenne](3_conseil_et_cour/mylenne.md) (la fausse) | Un nom, une volonté | Elle existe au-delà du masque |
-| **Haute** | [Draven](3_conseil_et_cour/draven.md) | Un aboutissement | Aucune suite n’est écrite pour lui |
+| **Haute** | [Draven](3_conseil_et_cour/draven.md) | Un aboutissement après son réveil (ch. 47) | Rejeté par les siens, il a vu la bête |
 | Moyenne | [Korenna](3_conseil_et_cour/korenna.md) | Choisir autrement que pour Noa | Le jugement de Naelys s’y prête |
 | Moyenne | [Tomas](7_syndicat/tomas.md) | Sortir de cellule, un geste coûteux | Annoncé au [ch. 9](../plan/chapitre9_valarya.md) |
 | Moyenne | [Merine](6_refuge/merine.md) | Devenir une alliée | Seul appui possible au Refuge |
@@ -83,13 +83,9 @@ Des touches de quelques lignes, sans nouvelle scène, sauf mention contraire.
 | Sujet | Problème | Fiches |
 |---|---|---|
 | **Korenna** | Écrite « Korenne » | [ch. 4](../plan/chapitre4_oscar.md) |
-| **Lady Margath** | Grand-mère de Lorian, dont le mariage avec Margaux devient alors une union entre parents ; ailleurs, elle semble l’épouse du seigneur | [ch. 11](../plan/chapitre11_lorian.md), [ch. 17](../plan/chapitre17_lorian.md), [ch. 22](../plan/chapitre22_oscar.md) |
-| **Second du roi** | Absent de la première partie du Conseil, il mène la suite : son arrivée n’est pas montrée | [ch. 10](../plan/chapitre10_oscar.md), [ch. 11](../plan/chapitre11_lorian.md) |
-| **Titres** | Premier Sceau, chancelier, bras droit : à unifier | [ch. 4](../plan/chapitre4_oscar.md), [ch. 11](../plan/chapitre11_lorian.md), [ch. 17](../plan/chapitre17_lorian.md), [ch. 20](../plan/chapitre20_lorian.md) |
-| **Fragment de Valarya** | Trajet unique sans retour, puis renvoi automatique (raccord déjà signalé dans la fiche) | [ch. 15](../plan/chapitre15_valarya.md), [ch. 18](../plan/chapitre18_valarya.md), [ch. 24](../plan/chapitre24_valarya.md) |
 | **Apprentissage de Valarya** | Première arme avec Thenros, premier tir avec Liandro | [ch. 3](../plan/chapitre3_valarya.md), [ch. 21](../plan/chapitre21_valarya.md) |
 | **Avertissement de l’inconnu** | Rappelé, mais jamais montré avant | [ch. 24](../plan/chapitre24_valarya.md) |
 
 ## 5. Noms à trouver
 
-Le roi, le Premier Sceau, la Voix de la Voie, le seigneur Margath, l’homme cicatrisé, le Xelari sauvé par Aldren, la mère de Mylenne et la change-peau.
+Le Premier Sceau (proposé : Ulric Ferrand), le seigneur Margath (proposé : Hadric), l’homme cicatrisé, le Xelari sauvé par Aldren (proposé : Ilven), la mère de Mylenne et la change-peau.

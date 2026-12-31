@@ -1,4 +1,4 @@
-# Lorian
+# Lorian Belastre
 
 **Rôle :** protagoniste, point de vue (8 chapitres)  
 **Statut :** fils aîné du roi, artiste, héritier naturel écarté. Âge à fixer (plus de 20 ans)  
@@ -39,6 +39,7 @@ Un prince malade qui croyait protéger les autres par l’art et la parole déco
 - **[Orethis](../2_famille_royale/orethis.md) :** soin et affection réels, sur un mensonge qu’il ignore.
 - **[Ism Veyr](../3_conseil_et_cour/ism_veyr.md) :** le premier conseiller qui le lit vraiment, et qui l’utilise.
 - **[Margaux Margath](../4_maison_margath/margaux.md) :** de l’ironie au respect.
+- **[Les Margath](../4_maison_margath/lorian_et_les_margath.md) :** une humiliation publique, puis un lien qu’il n’attendait pas avec Hadric, le père de Margaux.
 - **[Valarya](valarya.md) :** alliance de circonstance ; il l’a aidée à fuir.
 
 ## Secrets d’auteur
@@ -48,7 +49,9 @@ Un prince malade qui croyait protéger les autres par l’art et la parole déco
 
 ## Suite prévue
 
-Il découvre les centres de pompage et y retrouve Thenros vivant. Ism fait tuer l’aîné Margath pour le protéger : ce choc clôt ses chapitres. Plus tard viennent le mariage, l’empoisonnement de Margaux, l’aveu public et la révolution.
+**Décidé :** il interrompt le jugement d’Oscar et accuse Nutson, preuves en main (ch. 43). C’est la première fois qu’il se sert de sa parole devant le Conseil et qu’elle sauve quelqu’un.
+
+Sa mère part pour le Sud au [ch. 20](../../plan/chapitre20_lorian.md). Il doit tenir sans le rituel. Il découvre les centres de pompage et y retrouve Thenros vivant. Ism fait tuer l’aîné Margath pour le protéger : ce choc clôt ses chapitres. Plus tard viennent le mariage, l’empoisonnement de Margaux, l’aveu public et la révolution.
 
 ## À développer
 

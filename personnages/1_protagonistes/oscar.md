@@ -1,4 +1,4 @@
-# Oscar
+# Oscar Belastre
 
 **Rôle :** protagoniste, point de vue (8 chapitres)  
 **Statut :** 20 ans, fils cadet du roi, chevalier de la garde royale, héritier désigné au [ch. 4](../../plan/chapitre4_oscar.md)  
@@ -33,7 +33,7 @@ Un homme qui voulait élever des bêtes loin de tout reçoit un trône qu’il n
 ## Relations
 
 - **[Lorian](lorian.md) :** amour, honte et préjugés mêlés. Leur seule vraie confrontation est au [ch. 15](../../plan/chapitre15_valarya.md).
-- **[Draven](../3_conseil_et_cour/draven.md) :** confiance automatique, puis suspendue, puis rendue trop vite au chapitre 28, contre un demi-aveu.
+- **[Draven](../3_conseil_et_cour/draven.md) :** confiance automatique, puis suspendue, puis rendue trop vite au chapitre 31, contre un demi-aveu.
 - **[Mylenne](../3_conseil_et_cour/mylenne.md) :** il lui donne le crédit qu’il retire à Draven. C’est son angle mort.
 - **[Korenna](../3_conseil_et_cour/korenna.md) :** modèle de force et figure parentale de fait.
 - **[Valorent](../2_famille_royale/valorent.md) :** ressemblance troublante et malaise inexpliqué.
@@ -46,6 +46,8 @@ Un homme qui voulait élever des bêtes loin de tout reçoit un trône qu’il n
 - Le souvenir du flash (un bras qui s’abat, une silhouette au sol, la boue sombre) n’est expliqué nulle part.
 
 ## Suite prévue
+
+**Décidé :** après le massacre, le Premier Sceau le fait arrêter et juger pour la mort d’Aldren (ch. 43). Il se croit presque coupable. Lorian et Korenna le sauvent sans l’innocenter tout à fait.
 
 Capturé par Walder, il perd l’Épée de l’Orage, envoyée au [Jongleur](../7_syndicat/jongleur.md) ; il ne la cherche vraiment que dans le tome 2. Il démasque la fausse Mylenne grâce à la phrase d’Aldren, puis remonte jusqu’à Valorent par les comptes du Trésor. Il avoue à Lorian : « Je n’en ai jamais voulu. » Idée : les animaux le fuient de plus en plus.
 

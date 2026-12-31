@@ -42,7 +42,7 @@
 1. Le chapitre reprend au regard croisé avec Oscar, sans répéter son entrée ni les événements du chapitre 10.
 2. Oscar prend congé ; son regard froid, mêlé de doute, n’apprend pas à Lorian ce qu’il sait.
 3. La canne, l’essoufflement et la fatigue rendent visible l’effort de Lorian sans en faire son état le plus grave.
-4. Le Premier Sceau rappelle que la séance précédente s’est prolongée, puis reprend son rôle de meneur des débats et de transition entre les sujets. L’ordre personnel du roi a convoqué Lorian, mais celui-ci ne s’attendait pas à comparaître devant presque tout le Conseil.
+4. Le Premier Sceau rappelle que la séance précédente s’est prolongée. Il ne propose pas de siège à Lorian et ne le plaint pas. Il lit l’ordre du jour, plus lentement que nécessaire. Quand il a fini, Lorian a retrouvé son souffle. Il n’a pas levé les yeux de sa feuille, et Lorian n’y voit qu’une lourdeur de plus. L’ordre personnel du roi a convoqué Lorian, mais celui-ci ne s’attendait pas à comparaître devant presque tout le Conseil.
 5. Lorian ravale sa peur, ne poursuit pas Oscar et reste face au Conseil.
 
 **Vérification de la scène :** elle est indispensable au raccord des points de vue et à la tension fraternelle, mais doit commencer après le regard final du chapitre 10 pour éviter la répétition.
@@ -70,9 +70,11 @@
 **Étapes d’action observables :**
 
 1. Lorian évoque les Xelaris disparus, nomme Thenros et accuse Draven, qu’il sait coupable ; le Conseil préfère croire Draven et esquive le sujet.
-2. Le père de Draven intervient avant Ism : il reproche à Lorian de nommer ces créatures et condamne sa volonté de se lier aux Xelaris.
+   - **La leçon du Premier Sceau :** il l’arrête d’un geste. « Vous dites “coupable”. Avez-vous vu le coup ? — Non. — Alors dites “je crois”. Cela s’écrit aussi. » Lorian prend la phrase pour une gifle. Il la répète pourtant avec le mot juste, et le greffier l’écrit.
+2. Le père de Draven intervient avant Ism : il reproche à Lorian de nommer ces créatures et condamne sa volonté de se lier aux Xelaris. Il demande qu’on raye ce nom du registre.
+   - **Le nom reste :** « Le registre garde ce qui a été dit, pas ce qu’il aurait convenu de dire », répond le Premier Sceau. Il ne défend ni Lorian ni Thenros. Il défend le registre. Le nom de Thenros est désormais écrit dans un document officiel, et personne dans la salle n’y prête attention.
 3. Le Conseil réduit les disparitions à des rumeurs ou à des Xelaris jugés inutiles ; il ne reconnaît pas l’existence d’un phénomène plus large.
-4. Le Premier Sceau reprend la conduite de la séance et passe habilement à d’autres sujets. Lorian le trouve froid et constate qu’il ne va jamais dans son sens ; Valorent l’intrigue également, sans que cela constitue une preuve contre eux.
+4. Le Premier Sceau reprend la conduite de la séance et clôt le sujet : « Revenez avec un fait, prince Lorian. Une douleur n’en est pas un. » Il le regarde en face en le disant, puis passe à la suite. Lorian le trouve froid et constate qu’il ne va jamais dans son sens ; Valorent l’intrigue également, sans que cela constitue une preuve contre eux.
 5. Après l’intervention religieuse, Ism propose de surveiller les Xelaris dits « défectueux » pour voir si cette piste est exploitable. Son tact, son charme et la formule « toujours un plaisir d’aider un membre de la famille royale » rendent l’offre persuasive, sans dissiper la méfiance de Lorian.
 6. Le roi interdit à Lorian de fréquenter les Xelaris ; cette interdiction est la sanction. La transition vers le mariage doit ensuite le présenter comme une alliance politique, non comme une punition.
 7. Ism et le conseiller religieux ignorent la relation secrète entre Lorian et Naelys ; seul Oscar la connaît.
@@ -82,7 +84,7 @@
 ## 5. Scène 3 développée — Héritier écarté, mariage imposé
 
 - **Fonction :** faire passer les remontrances à un vote devant le Conseil sur le mariage de Lorian et Margaux, alliance dynastique destinée à établir une puissance politique et militaire avec l’une des familles les plus influentes du royaume. Ce mariage n’est pas une sanction : l’interdiction de fréquenter les Xelaris en est une.
-- **Lieu et moment :** même salle du Conseil et même séance continue. Lady Margath, grand-mère de Lorian, rejoint l’assemblée lorsque le débat matrimonial commence. Elle est escortée par des Xelaris zombifiés ; leur présence provoque la révulsion de plusieurs conseillers et le roi rappelle que leur présence est interdite. Ne pas réintroduire le convoi militaire complet du brouillon.
+- **Lieu et moment :** même salle du Conseil et même séance continue. Lady Margath, mère de Hadric et grand-mère de Margaux, rejoint l’assemblée lorsque le débat matrimonial commence. Elle est escortée par des Xelaris zombifiés ; leur présence provoque la révulsion de plusieurs conseillers et le roi rappelle que leur présence est interdite. Ne pas réintroduire le convoi militaire complet du brouillon.
 - **Point de vue :** Lorian.
 - **Personnages présents :** Lorian, le roi, Orethis, Lady Margath, le conseiller religieux et les conseillers. Margaux n’est pas présente ; Romy et Mios ne sont pas non plus à la capitale, leur engagement peut seulement être annoncé. Il n’y a pas d’audience élargie : seuls le Conseil et Lady Margath participent à cette scène.
 - **Utilité de chaque personnage :** le Conseil vote sur le mariage de Lorian et Margaux, cette fois devant Lorian ; Lady Margath soutient l’union proposée par les Margath ; Orethis dénonce le scandale d’imposer cette union à un prince physiquement épuisé et juge dangereuse son affiliation au Nord. Le roi défend l’alliance politique et militaire avec une des familles les plus influentes du royaume. Lorian comprend que son avenir fait partie d’un accord qui le dépasse.
@@ -98,14 +100,16 @@
 
 **Étapes d’action observables :**
 
-1. Le débat matrimonial commence dans la même séance du Conseil ; Lady Margath rejoint l’assemblée, escortée de Xelaris zombifiés, dont la présence révulse plusieurs conseillers et est interdite par le roi.
+1. Le débat matrimonial commence dans la même séance du Conseil ; Lady Margath rejoint l’assemblée, escortée de Xelaris zombifiés, dont la présence révulse plusieurs conseillers et est interdite par le roi. Le Premier Sceau fait inscrire l’infraction, avec le nom de Lady Margath, avant de lui donner la parole. Elle sourit. Lui non.
 2. Le vote antérieur qui a fait d’Oscar l’héritier peut être rappelé, sans refaire l’annonce du chapitre 5 : le roi avait annoncé son choix publiquement après la cérémonie d’Aldren, sans concertation.
 3. La proposition des Margath concernant Lorian et Margaux est soutenue par Lady Margath ; Orethis s’y était opposée.
-4. Le Conseil vote devant Lorian et confirme le mariage comme une obligation.
+4. Le Conseil vote devant Lorian et confirme le mariage comme une obligation. Le Premier Sceau vote pour : l’alliance est légale, et le royaume en a besoin. Il demande ensuite à Lorian s’il a une objection à faire noter. Lorian pense à Naelys et se tait. « Notez que le prince n’a pas répondu. Un silence n’est pas un accord. » Lorian y entend une humiliation. Le vote reste valable.
 5. Le roi défend l’alliance pour sa puissance politique et militaire : les Margath possèdent l’armée la plus puissante et tiennent les Forts du Nord, de grande importance stratégique. Il invoque aussi l’unité du royaume.
 6. La promesse de Romy Margath à Mios est rappelée comme un autre lien entre les régions ; ni Romy ni Mios ne sont présents.
 7. Lorian protège son secret avec Naelys et ne révèle rien de leur relation. Au moment du vote, il pense à ce qu’elle a dit : « Un roi, on me l’aurait pris. » Il n’est plus héritier, et on le lui prend quand même.
 8. Ne pas faire du discours sur Aldren une résolution de l’enquête ; le meurtre reste non élucidé.
+
+**Auteur seulement — le Premier Sceau et les deux frères :** il est aussi froid avec Lorian qu’avec Oscar, et vote contre lui. Mais à Lorian il corrige un mot, laisse le temps de respirer et dit ce qui lui manque. À Oscar, au [chapitre 10](chapitre10_oscar.md), il n’a rien expliqué. Il pense que le défaut de l’aîné peut se corriger, et que celui du cadet est dangereux. Lorian ne le perçoit pas : ne jamais le lui faire remarquer. Le nom inscrit et le silence noté serviront plus tard ([fiche](../personnages/3_conseil_et_cour/premier_sceau.md)).
 
 **Vérification de la scène :** le vote a une conséquence concrète : Lorian est obligé d’épouser Margaux. Le conflit avec Lady Margath ne doit pas répéter mot pour mot l’échange surpris au chapitre 5 ; il faut ici une conséquence visible devant le Conseil et politique.
 
@@ -126,12 +130,12 @@
 
 - **Lorian :** veut comprendre la convocation, faire entendre la disparition des Xelaris et retrouver Thenros. Il entre à l’aide d’une canne, essoufflé et fatigué ; il craint qu’Oscar ait révélé son secret. Il sait que Draven est responsable de ce qui est arrivé à Thenros et le dit au Conseil, qui préfère croire Draven. Il se méfie du Premier Sceau et reste intrigué par Valorent, sans disposer de preuve contre eux.
 - **Oscar :** après le regard croisé qui ouvre le chapitre, il prend congé. Son visage est froid, mais Lorian y perçoit aussi du doute ; cela ne prouve pas qu’il ait révélé le secret.
-- **Le Premier Sceau :** dirige les débats et assure les transitions entre les sujets. Il explique que la séance précédente avec Oscar s’est prolongée à cause des nombreux sujets et de la difficulté du Conseil à débattre et à trancher ; Lorian le trouve froid et constate qu’il ne soutient jamais son point de vue.
+- **Le Premier Sceau (nom proposé : Ulric Ferrand) :** dirige les débats et assure les transitions entre les sujets. Il explique que la séance avec Oscar s’est prolongée. Froid et sévère, il reprend Lorian comme on reprend un élève, et vote pour le mariage. Lorian constate qu’il ne soutient jamais son point de vue ; il ne voit pas que c’est le seul à lui avoir dit comment se faire entendre.
 - **Le roi :** préside la séance continue, interdit à Lorian de fréquenter les Xelaris et rappelle que les « bons » Xelaris sont une ressource rare, tout en menaçant de s’en débarrasser si Lorian commet de nouvelles erreurs. Il défend l’alliance avec les Margath par leur puissance militaire — l’armée la plus puissante et les Forts du Nord stratégiques — et invoque aussi l’unité du royaume.
 - **Ism Veyr :** maître des Chuchoteurs, il fixe Lorian d’un regard intimidant et d’un grand sourire, puis propose de surveiller les Xelaris dits « défectueux » afin de voir si cette piste est exploitable. Il dit que c’est toujours un plaisir d’aider un membre de la famille royale et ne demande pas de contrepartie notable. Lorian reste méfiant ; ne pas révéler ses motivations ni ses méthodes.
 - **Le conseiller religieux, père de Draven :** condamne l’amitié de Lorian avec les Xelaris, qu’il considère comme des démons destinés à servir les humains, en s’appuyant notamment sur l’incident de l’atelier et d’autres incidents passés. Il ne connaît pas la liaison de Lorian avec Naelys ; seul Oscar la connaît.
-- **Orethis :** voulait renforcer les liens avec le Sud et le Nord pour protéger son fils, mais juge dangereuse son affiliation au Nord. Moins proche de la famille de Mios, elle préserve aussi ses intérêts en confiant l’alliance à quelqu’un qu’elle apprécie peu, tout en consolidant des liens solides ; elle trouve scandaleux d’imposer cette union à un prince physiquement épuisé.
-- **Lady Margath :** grand-mère de Lorian et soutien du mariage proposé par les Margath. Elle rejoint le Conseil pour le débat matrimonial, escortée de Xelaris zombifiés malgré l’interdiction royale ; leur présence suscite la révulsion de plusieurs conseillers.
+- **Orethis :** née Morignan, l’une des trois familles influentes du Sud, elle voulait renforcer les liens avec le Sud et le Nord pour protéger son fils, mais juge dangereuse son affiliation au Nord. Moins proche de la famille de Mios, elle préserve aussi ses intérêts en confiant l’alliance à quelqu’un qu’elle apprécie peu, tout en consolidant des liens solides ; elle trouve scandaleux d’imposer cette union à un prince physiquement épuisé.
+- **Lady Margath :** mère de Hadric Margath, grand-mère de Margaux et soutien du mariage proposé par les Margath. Elle rejoint le Conseil pour le débat matrimonial, escortée de Xelaris zombifiés malgré l’interdiction royale ; leur présence suscite la révulsion de plusieurs conseillers.
 - **Margaux :** Lorian se souvient vaguement d’elle lors de la dernière venue des Margath, mais ne la connaît pas vraiment. Ne pas lui prêter une volonté ou un savoir qui ne sont pas établis ni la réduire à une antagoniste.
 - **Mios et Romy :** Romy Margath est promise à Mios. Ni l’un ni l’autre n’est encore à la capitale ; leur union est mentionnée comme un autre moyen de renforcer les alliances.
 - **Les autres conseillers :** ne garder que ceux qui participent aux décisions ou montrent un rapport de force utile ; éviter une foule de réactions sans fonction.
@@ -174,7 +178,7 @@ Ne pas rédiger les dialogues intégralement.
 - **Talisman et Conseil précédent :** le vote de Valorent a déjà maintenu le Talisman sous confinement au chapitre 10. Ne pas rouvrir ce vote ni refaire le rapport d’Oscar ; Lorian n’a pas assisté à la scène chez Rendel.
 - **Secret de Naelys :** Naelys est l’amante secrète de Lorian ; seul Oscar connaît leur relation. Le conseiller religieux et Ism ne la connaissent pas. Lorian peut craindre qu’Oscar l’ait dénoncée, mais cette peur demeure subjective. Le rituel qui soulage Lorian est accompli par Orethis, la reine, et n’a aucun lien avec Naelys.
 - **Ism Veyr :** il propose de surveiller les Xelaris qualifiés de « défectueux » afin de voir si cette piste est exploitable. Il dit aider avec plaisir un membre de la famille royale, sans demander de contrepartie notable. Lorian reste méfiant ; ne pas dévoiler les intentions véritables d’Ism ni la destination réelle des Xelaris. Cette piste conduira Lorian vers les centres de pompage dans les chapitres suivants, mais ceux-ci ne sont pas connus dans le chapitre 11. **Auteur seulement :** Ism est un Xelari change-peau qui vit sous une forme humaine. Personne au Conseil ne le sait et Lorian ne remarque rien ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)).
-- **Conseiller religieux :** père de Draven, il dirige la religion du Guerrier Sauveur sous le titre de Voix de la Voie. Son nom reste à choisir.
+- **Conseiller religieux :** père de Draven, il dirige la religion du Guerrier Sauveur sous le titre de Voix de la Voie. Il s’appelle Anselme Orsival.
 - **Tournoi et calendrier :** le roi s’emporte et veut voir les choses en grand ; le tournoi et les célébrations sont seulement évoqués comme un teasing. Rien n’est fixé à ce stade : ni date, ni calendrier, ni lien arrêté avec le mariage.
 - **Fausses pistes et meurtre :** le roi est confiant parce que l’enquête a progressé grâce à la piste du Syndicat et à la mystérieuse substance. Le meurtre d’Aldren demeure irrésolu ; aucun coupable n’est identifié.
 

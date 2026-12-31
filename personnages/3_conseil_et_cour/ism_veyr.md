@@ -23,6 +23,10 @@ Regard intimidant, grand sourire, tact et charme. Il écoute mieux que tout le m
 
 ## Suite prévue
 
+**Décidé :** quand Lorian interrompt le jugement d’Oscar, il lui sourit, fier de lui (ch. 43). **Proposition :** Oscar voit ce sourire, et c’est ce qui l’amène plus tard à le soupçonner.
+
+**Décidé :** il suggère à Lorian la piste du centre de pompage, puis prévient [Nutson](nutson.md) (ch. 29). Confronté, il admet qu’il savait, dit vouloir changer cela et avoir besoin de lui (ch. 32). **Proposition :** il n’avoue la dénonciation qu’au chapitre 50.
+
 Il fait assassiner l’aîné Margath, qui a découvert la liaison. Ce choc clôt les chapitres de Lorian.
 
 ## À développer

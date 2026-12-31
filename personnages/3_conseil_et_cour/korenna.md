@@ -20,6 +20,8 @@ Son fils [Noa](noa.md), seize ans, a été pendu pour rébellion. Elle n’a pas
 
 ## Suite prévue
 
+**Décidé :** au jugement d’Oscar (ch. 43), elle prend la parole et montre que la bête n’a pas pu tuer Aldren. **Proposition :** elle s’était tue pour [Noa](noa.md), elle ne se tait pas deux fois.
+
 Son remplacement par Lady Margath est annoncé au [ch. 10](../../plan/chapitre10_oscar.md), sans autre précision.
 
 ## À développer

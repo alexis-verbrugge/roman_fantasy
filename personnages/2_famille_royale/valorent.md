@@ -1,4 +1,4 @@
-# Valorent, « la Flèche »
+# Valorent Belastre, « la Flèche »
 
 **Rôle :** antagoniste principal caché  
 **Statut :** oncle d’Oscar et de Lorian, membre du Conseil, voyageur au service de la Couronne  

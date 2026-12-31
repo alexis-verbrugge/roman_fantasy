@@ -273,7 +273,7 @@ Le manuscrit mentionne le palais, le marché, les jardins, les écuries, les tav
 
 ### La Hiérarchie du Culte (modéré)
 
-> **Décision :** la religion du Guerrier Sauveur est dirigée par le père de Draven, membre du Conseil, sous le titre de Voix de la Voie. « L'Éveilleur » n'est pas retenu : il occupe cette place dans le schéma.
+> **Décision :** la religion du Guerrier Sauveur est dirigée par Anselme Orsival, père de Draven et membre du Conseil, sous le titre de Voix de la Voie. « L'Éveilleur » n'est pas retenu : il occupe cette place dans le schéma.
 
 ```text
                     LE GUERRIER-SAUVEUR (absent/dormant)

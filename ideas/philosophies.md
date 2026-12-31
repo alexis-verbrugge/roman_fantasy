@@ -106,20 +106,19 @@ La troisième marche retourne le chapitre 1. Il s’accusait de laisser faire ; 
 - Le meurtre de l’aîné des Margath par Ism le choque et le plonge dans un profond malaise. Il déteste pourtant cette famille, sauf Margaux.
 - Voir Margaux dévastée aggrave sa culpabilité.
 - Il devient peu à peu plus sombre, au nom d’un monde plus juste pour les Xelaris.
-- À la fin du tome, il a l’occasion de tuer Draven. Il est prêt à le faire, hésite, puis est interrompu.
+- Au chapitre 47, il vient tuer Draven, puis lui laisse la vie parce qu’il souffrira davantage.
 
 **La limite vient de Naelys.** Au chapitre 8, elle lui dit : « Ne fais pas ça en mon nom. » C’est pourtant elle qui empoisonnera Margaux par jalousie ([idées, section 9](idees_pour_plus_tard.md)). Lorian aura alors à défendre celle qui lui demandait de ne pas tuer.
 
 **Propositions**
 
-- **La scène avec Draven.** Draven a mutilé Thenros en trahissant sa parole ([chapitre 2](../plan/chapitre2_lorian.md)) : le lecteur doit presque souhaiter sa mort. L’interruption arrive pendant l’hésitation. Lorian ne saura donc jamais s’il l’aurait fait, et ce doute peut le hanter plus qu’un acte.
+- **La scène avec Draven.** Draven a mutilé Thenros en trahissant sa parole ([chapitre 2](../plan/chapitre2_lorian.md)) : le lecteur doit presque souhaiter sa mort. Puis sa famille l’accable, et la pitié arrive trop tard pour être confortable. Lorian renonce à tuer, mais pas à faire souffrir : c’est la première fois qu’il ressemble à ce qu’il combat.
 - **Le retour en arrière.** Il reste possible après Draven, car aucun sang n’a coulé de sa main. Il se ferme le jour où Lorian tue, ou laisse tuer en le sachant.
 - **Le glissement par les mots.** Il dit d’abord « un meurtre », puis « un mal nécessaire », puis « un obstacle ».
 
-**À décider**
+**Tranché**
 
-- Qui interrompt la scène. Conseil : Oscar, pour que les deux arcs se croisent, ou Naelys, pour qu’elle incarne encore la limite.
-- L’ordre des événements. Les [idées, section 4](idees_pour_plus_tard.md) terminent les chapitres de Lorian sur le meurtre de l’aîné Margath. Si la scène avec Draven vient après, il faut modifier cette règle. Si elle vient avant, sa cause ne peut pas être ce meurtre.
+- La famille de Draven interrompt la scène, au chapitre 47. Le meurtre de l’aîné Margath vient après, au chapitre 56, et clôt toujours les chapitres de Lorian ([liste des chapitres](liste_chapitres.md)).
 
 ## 4. Valarya : sortir de la caverne
 
@@ -193,6 +192,5 @@ Propositions, sauf mention contraire.
 ## 8. Questions à trancher en premier
 
 1. Quel est le lien entre Lorian et la mort de l’ami dans le Sud ?
-2. La scène avec Draven vient-elle avant ou après le meurtre de l’aîné Margath ?
-3. Qui accompagne Valarya, et que lui a donné le Père de vrai ?
-4. Que fait Oscar face à Lorian à la fin ?
+2. Qui accompagne Valarya, et que lui a donné le Père de vrai ?
+3. Que fait Oscar face à Lorian à la fin ?

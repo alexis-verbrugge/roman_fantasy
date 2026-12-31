@@ -8,33 +8,34 @@ Fiches établies d’après le dossier `plan/`. Elles contiennent des **secrets 
 
 ### Protagonistes
 
-- [Oscar](1_protagonistes/oscar.md) : protagoniste, point de vue (8 chapitres)
-- [Lorian](1_protagonistes/lorian.md) : protagoniste, point de vue (8 chapitres)
+- [Oscar Belastre](1_protagonistes/oscar.md) : protagoniste, point de vue (8 chapitres)
+- [Lorian Belastre](1_protagonistes/lorian.md) : protagoniste, point de vue (8 chapitres)
 - [Valarya](1_protagonistes/valarya.md) : protagoniste, point de vue (8 chapitres)
 
-### Famille royale
+### Famille royale : les Belastre
 
-- [Le roi](2_famille_royale/roi.md) : secondaire majeur, source des décisions qui enferment ses deux fils
-- [Orethis](2_famille_royale/orethis.md) : secondaire majeure, origine cachée des deux malédictions
-- [Valorent, « la Flèche »](2_famille_royale/valorent.md) : antagoniste principal caché
+- [Le roi Emeric Belastre](2_famille_royale/roi.md) : secondaire majeur, source des décisions qui enferment ses deux fils
+- [Orethis Belastre, née Morignan](2_famille_royale/orethis.md) : secondaire majeure, origine cachée des deux malédictions
+- [Valorent Belastre, « la Flèche »](2_famille_royale/valorent.md) : antagoniste principal caché
 
 ### Conseil et cour
 
 - [Aldren](3_conseil_et_cour/aldren.md) : victime dont la mort lance la saga
 - [Mylenne (la vraie et la fausse)](3_conseil_et_cour/mylenne.md) : deux personnages sous un seul nom : une victime et une antagoniste cachée
-- [Draven](3_conseil_et_cour/draven.md) : secondaire majeur, antagoniste intime
+- [Draven Orsival](3_conseil_et_cour/draven.md) : secondaire majeur, antagoniste intime
 - [Korenna](3_conseil_et_cour/korenna.md) : secondaire, mentor d’Oscar
 - [Ism Veyr](3_conseil_et_cour/ism_veyr.md) : secondaire majeur, allié dangereux
 - [Nutson](3_conseil_et_cour/nutson.md) : secondaire, fausse piste
-- [Le Premier Sceau](3_conseil_et_cour/premier_sceau.md) : secondaire, conscience procédurière de la cour
-- [La Voix de la Voie](3_conseil_et_cour/voix_de_la_voie.md) : secondaire, visage de la doctrine
+- [Ulric Ferrand (nom proposé), le Premier Sceau](3_conseil_et_cour/premier_sceau.md) : secondaire, conscience procédurière de la cour
+- [Anselme Orsival, la Voix de la Voie](3_conseil_et_cour/voix_de_la_voie.md) : secondaire, visage de la doctrine
 - [Noa](3_conseil_et_cour/noa.md) : figure du passé
 
 ### Maison Margath
 
 - [Margaux Margath](4_maison_margath/margaux.md) : secondaire majeure, fiancée imposée de Lorian
 - [Lady Margath](4_maison_margath/lady_margath.md) : secondaire, antagoniste politique
-- [Le seigneur Margath](4_maison_margath/seigneur_margath.md) : tertiaire
+- [Hadric Margath](4_maison_margath/seigneur_margath.md) : secondaire, père de Margaux et seigneur du Nord
+- [Lorian et les Margath](4_maison_margath/lorian_et_les_margath.md) : évolution de leur relation
 - [Garran Margath](4_maison_margath/garran.md) : secondaire, victime désignée si c’est bien lui l’aîné
 
 ### Xelaris de Caelun

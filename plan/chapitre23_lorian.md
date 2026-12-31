@@ -9,7 +9,7 @@
 - **Conséquence :** Lorian ne peut plus chercher à défaire le mariage en supposant que Margaux le désire. Elle lui a posé une question dont elle n’a pas reçu la réponse.
 - **Question laissée au lecteur :** qui a recopié le billet, et que veut cette personne ? Lorian répondra-t-il à Margaux lorsqu’ils pourront parler sans témoins, ou laissera-t-il son silence tenir lieu de réponse ?
 
-**Cadre de travail :** une seule visite, après les retrouvailles avec Naelys du [chapitre 20](chapitre20_lorian.md). Domaine où loge Margaux et jardin intérieur ; Jour 17 ; personne à l’initiative de la visite et position du domaine par rapport à Caelun à fixer. Focalisation interne stricte sur Lorian. Le chapitre ne présuppose aucune nouvelle d’Oscar ni de Valarya.
+**Cadre de travail :** une seule visite, après les retrouvailles avec Naelys du [chapitre 20](chapitre20_lorian.md). Domaine où loge Margaux et jardin intérieur ; Jour 17 ; visite demandée par Hadric Margath, le père de Margaux ; position du domaine par rapport à Caelun à fixer. Focalisation interne stricte sur Lorian. Le chapitre ne présuppose aucune nouvelle d’Oscar ni de Valarya.
 
 ## 2. Colonne vertébrale
 
@@ -27,7 +27,7 @@
 - **Fonction :** faire passer les fiancés de la courtoisie surveillée à un désaccord formulé par l’un d’eux. L’art rend la confidence possible ; la question du mariage en révèle le risque.
 - **Lieu et moment :** du seuil gardé au jardin intérieur, pendant une même visite ; revenir à l’escorte à la sortie, sans seconde scène.
 - **Point de vue :** Lorian. Les mains, les hésitations et les changements de voix de Margaux sont observables ; sa peur, sa déception ou sa sincérité restent ses interprétations. La porte qui se ferme ne suffit pas à identifier un témoin.
-- **Personnages présents :** Lorian, Margaux, gardes Margath et soldats royaux. Oscar ne figure que dans un souvenir éventuel, sans dialogue développé.
+- **Personnages présents :** Lorian, Hadric Margath au seuil seulement, Margaux, gardes Margath et soldats royaux. Garran est absent : il accompagne Oscar ([chapitre 22](chapitre22_oscar.md)). Oscar ne figure que dans un souvenir éventuel, sans dialogue développé.
 - **Utilité de chaque personnage :** Margaux conduit l’échange jusqu’à une question qu’elle a choisi de poser ; Lorian décide ce qu’il peut lui accorder ; la double escorte montre que ni la maison Margath ni la Couronne ne leur laissent disposer librement de cette visite.
 - **Objectif immédiat du personnage focal :** comprendre si Margaux l’interroge pour son propre compte et prendre congé sans lui livrer de renseignement sur Naelys.
 - **Obstacle ou conflit :** son premier réflexe est de lire la question sur l’art comme une moquerie ou un sondage. Quand Margaux se déclare sur le mariage, le risque politique devient réel, indépendamment de ses intentions.
@@ -41,15 +41,17 @@
 
 **Étapes observables**
 
-1. En quittant le palais avec son escorte, Lorian demande d’un ton léger au garde de la porte à quelle heure arrivent les charrettes de linge. Le garde s’étonne : aucune n’entre jamais, tout se lave sur place. Les sacs de Naelys ne viennent donc pas de la ville. Lorian se retourne vers le palais. Il n’a pas le temps d’aller plus loin : l’escorte avance. Elle le mène ensuite au jardin. Il aperçoit une porte de galerie se refermer sans identifier qui que ce soit, puis repère la distance des gardes avant de saluer Margaux.
-2. Margaux évoque le mouchoir de la présentation. Lorian répond par l’ironie pour minimiser le saignement du nez. Elle ne rit pas et marque qu’elle a compris son besoin de discrétion.
-3. Margaux lui demande s’il peint. Lorian lui demande d’où vient cette question ; elle se reprend et s’excuse. Il l’invite à se redresser et lui laisse reprendre, plutôt que d’insister comme s’il l’interrogeait.
-4. Margaux oppose les teintes du Fort à une couleur précise qui l’a frappée en chemin, puis évoque le temps qu’elle passe enfermée dans sa chambre. Lorian l’écoute sans couper et sans prendre cette confidence pour la preuve qu’elle lui fait entièrement confiance.
-5. Margaux demande s’il déteste lui aussi ce mariage. Lorian vérifie la position de l’escorte et lui indique que le lieu ne leur permet pas d’en parler librement. Elle maintient sa question ; il ne la désavoue pas, mais ne répond pas sur le fond.
-6. Si le souvenir d’enfance est retenu, réduire l’irruption au salut échangé devant les uniformes et au geste d’Oscar qui l’entraîne plus loin. Margaux pose sa main sur celle de Lorian ; une quinte l’oblige à interrompre l’entretien. Ne pas faire du toucher la cause de la crise.
-7. Lorian prend congé et lui baise la main. Le geste respecte le protocole tout en marquant un respect devenu sincère. Il ne dit rien qui ressemble à une acceptation du mariage.
-8. Margaux le rappelle et lui tend le mouchoir propre. Lorian le prend, remercie sans détour et lui sourit ; l’escorte le raccompagne. Il rejoint l’escorte.
-9. **Le retournement.** En voiture, seul, Lorian déplie le mouchoir. Un papier y est glissé. Il reconnaît les mots avant de reconnaître la chose : c’est sa demande à Ism, celle où il a écrit le nom de Naelys ([chapitre 20](chapitre20_lorian.md)). Mais ce n’est pas son écriture. Quelqu’un l’a recopiée, d’une main nette, sans une rature. Dessous, Margaux a ajouté : « On l’a glissé sous ma porte hier soir. Je n’ai rien dit à ma mère. » **Couper ici.**
+1. En quittant le palais avec son escorte, Lorian demande d’un ton léger au garde de la porte à quelle heure arrivent les charrettes de linge. Le garde s’étonne : aucune n’entre jamais, tout se lave sur place. Les sacs de Naelys ne viennent donc pas de la ville. Lorian se retourne vers le palais. Il n’a pas le temps d’aller plus loin : l’escorte avance. Sa mère est partie à l’aube ; il sent les flacons contre sa poitrine.
+2. **Hadric, au seuil.** Le seigneur du Nord le reçoit lui-même. Depuis l’affront de Mios, il veut que la ville voie un prince venir chez lui. Il marche trop vite, s’aperçoit que Lorian ne suit pas et ralentit sans le dire. Puis, sans témoin proche : « Combien de temps vous reste-t-il ? » Personne ne pose jamais cette question à Lorian. « Je ne sais pas. » Hadric hoche la tête. « Au moins, vous ne mentez pas. J’ai assez de veuves au Nord. Je ne veux pas que ma fille en devienne une ici, au milieu de gens qui rient. » Il s’arrête à la porte du jardin et n’entre pas.
+3. Lorian aperçoit une porte de galerie se refermer sans identifier qui que ce soit, puis repère la distance des gardes avant de saluer Margaux.
+4. Margaux évoque le mouchoir de la présentation. Lorian répond par l’ironie pour minimiser le saignement du nez. Elle ne rit pas et marque qu’elle a compris son besoin de discrétion.
+5. Margaux lui demande s’il peint. Lorian lui demande d’où vient cette question ; elle se reprend et s’excuse. Il l’invite à se redresser et lui laisse reprendre, plutôt que d’insister comme s’il l’interrogeait.
+6. Margaux oppose les teintes du Fort à une couleur précise qui l’a frappée en chemin, puis évoque le temps qu’elle passe enfermée dans sa chambre. Lorian l’écoute sans couper et sans prendre cette confidence pour la preuve qu’elle lui fait entièrement confiance.
+7. Margaux demande s’il déteste lui aussi ce mariage. Lorian vérifie la position de l’escorte et lui indique que le lieu ne leur permet pas d’en parler librement. Elle maintient sa question ; il ne la désavoue pas, mais ne répond pas sur le fond.
+8. Si le souvenir d’enfance est retenu, réduire l’irruption au salut échangé devant les uniformes et au geste d’Oscar qui l’entraîne plus loin. Margaux pose sa main sur celle de Lorian ; une quinte l’oblige à interrompre l’entretien. C’est la première crise depuis le départ de sa mère. Ne pas faire du toucher la cause de la crise.
+9. Lorian prend congé et lui baise la main. Le geste respecte le protocole tout en marquant un respect devenu sincère. Il ne dit rien qui ressemble à une acceptation du mariage.
+10. Margaux le rappelle et lui tend le mouchoir propre. Lorian le prend, remercie sans détour et lui sourit ; l’escorte le raccompagne. Il rejoint l’escorte.
+11. **Le retournement.** En voiture, seul, Lorian boit le premier flacon. Il en reste six. Puis il déplie le mouchoir. Un papier y est glissé. Il reconnaît les mots avant de reconnaître la chose : c’est sa demande à Ism, celle où il a écrit le nom de Naelys ([chapitre 20](chapitre20_lorian.md)). Mais ce n’est pas son écriture. Quelqu’un l’a recopiée, d’une main nette, sans une rature. Dessous, Margaux a ajouté : « On l’a glissé sous ma porte hier soir. Je n’ai rien dit à mon père. » **Couper ici.**
 
 **Vérification :** Lorian agit en cessant de se défendre par l’ironie, puis en refusant de répondre sous surveillance ; ce second geste lui coûte une réciprocité que Margaux réclamait. Sans la scène, son refus à elle resterait une supposition et la courtoisie du chapitre 17 serait leur dernier état connu. Commencer au seuil, finir à la sortie du jardin. L’art, le mariage et le mouchoir sont trois temps du même échange, pas trois scènes. Le papier se découvre en quelques lignes, dans la voiture.
 
@@ -59,6 +61,7 @@
 | --- | --- |
 | **Lorian** | Veut protéger ses secrets et rester maître de ce que la visite signifie. Il teste la parole de Margaux, choisit de ne pas répondre devant témoins, puis accepte son geste sans sarcasme. |
 | **Margaux Margath** | Veut que Lorian lui dise ce qu’il pense de leur mariage, pas qu’il la délivre sur-le-champ. Elle fait de l’art une entrée dans la conversation, pose la question malgré le risque et choisit elle-même de le rappeler au moment du départ. |
+| **Hadric Margath** | Veut montrer à la ville qu’un prince vient chez lui, et savoir si sa fille sera bientôt veuve. Il est brutal parce qu’il a peur pour elle. Il ne sait rien du refus de Margaux ni du billet. |
 | **Gardes Margath et soldats royaux** | Encadrent l’accès et se tiennent à une distance compatible avec le protocole, mais pas avec la certitude d’une confidence. Aucun n’a besoin d’être nommé ni d’annoncer un rapport. |
 
 ## 5. Descriptions et dialogues
@@ -91,7 +94,7 @@
 
 **Décisions importantes**
 
-1. Qui a demandé la visite, sous quel prétexte, et à quel moment des préparatifs ? L’invitation doit expliquer la présence de Lorian et celle de la double escorte sans nécessiter un prologue au palais.
+1. **Tranché :** Hadric Margath a demandé la visite. Mios fait attendre Romy ; il veut que l’on voie Lorian honorer sa maison.
 2. Comment Margaux a-t-elle appris que Lorian peint ? Retenir une source ordinaire liée à sa réputation ou une information transmise à dessein ; ne pas laisser ce doute prendre le pas sur sa question si la source ne doit jamais avoir de conséquence.
 3. Choisir le raccord du mouchoir. Déterminer aussi si Lorian reprend plus tard la conversation de sa propre initiative ou si Margaux lui demande de nouveau une réponse.
 

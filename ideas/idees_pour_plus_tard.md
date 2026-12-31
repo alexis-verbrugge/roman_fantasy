@@ -16,7 +16,7 @@ Les croyances des personnages sont dans [philosophies](philosophies.md), et les 
 **À décider**
 
 - Où et quand a lieu la scène, et ce que devient la change-peau ensuite.
-- Un oubli peut s’expliquer par le deuil : prévoir une seconde vérification avant qu’Oscar soit certain. L’autre souvenir à utiliser est la phrase du Xelari étouffé, rapportée par le guérisseur au chapitre 37 ([enquête](enquete.md)) : « La demoiselle est venue me voir. Elle ne m’a pas reconnu. » Elle lui avait pourtant donné son nom ; Oscar l’avait excusée à cause du deuil.
+- Un oubli peut s’expliquer par le deuil : prévoir une seconde vérification avant qu’Oscar soit certain. L’autre souvenir à utiliser est la phrase du Xelari étouffé, rapportée par le guérisseur au chapitre 46 ([enquête](enquete.md)) : « La demoiselle est venue me voir. Elle ne m’a pas reconnu. » Elle lui avait pourtant donné son nom ; Oscar l’avait excusée à cause du deuil.
 
 ## 2. L’enquête sur Aldren remonte jusqu’à Valorent
 
@@ -34,12 +34,55 @@ Les croyances des personnages sont dans [philosophies](philosophies.md), et les 
 
 - L’ordre des révélations. Conseil : Mylenne d’abord, Valorent ensuite.
 
+### La scène du jugement d’Oscar (chapitre 43)
+
+Les points marqués ◇ sont des propositions. Les autres sont **décidés**. La valeur de chaque argument est dans [l’enquête, section 6](enquete.md).
+
+1. **L’arrestation.** Oscar est arrêté sur ordre du Premier Sceau (fin du 42). Un jugement se met en place.
+   - ◇ Il se tient à huis clos, devant le roi et le Conseil. La ville n’en sait rien.
+   - ◇ La place de l’Épée est vide à sa ceinture. Le Premier Sceau la regarde, puis regarde ses mains.
+2. **L’accusation.** Le Premier Sceau explique pourquoi le Talisman est corrompu : à cause de l’affreuse malédiction d’Oscar. « Je suis sûr qu’elle est à l’origine de nos maux dans la capitale. »
+   - ◇ Il ne hausse pas la voix. Plus c’est grave, plus il parle bas.
+3. **L’ami d’Aldren.** Il dit qu’Aldren était aussi un ami proche. Il s’est senti obligé d’enquêter de son côté.
+   - ◇ C’est la seule phrase où sa voix change. Oscar comprend qu’il n’était pas le seul à le pleurer.
+4. **Le père.** Le roi a approuvé cette enquête en secret, à cause des doutes de son second. Oscar est déçu par lui. Au fond, il le comprend : sa rage intérieure est incontrôlable.
+   - ◇ Il cherche le regard de son père. Le roi regarde la table.
+5. **Les faits.** ◇ Le Premier Sceau pose trois questions, et Oscar ne peut répondre à aucune.
+   - ◇ Où est l’Épée de l’Orage ?
+   - ◇ Pourquoi avoir libéré Hanno sans rien faire noter de son témoignage ? Il est maintenant parmi les morts.
+   - ◇ Où étiez-vous à la tombée de la nuit, le soir du meurtre ? Oscar, qui n’oublie rien, ne sait pas.
+6. **La culpabilité.** Oscar repense à tout et se sent coupable.
+   - ◇ Rendel : « Ce n’était pas humain. » Hanno : un jeune homme, du sang sur les mains, un pendentif jaune. Valarya : « Il n’y avait que vous. »
+   - ◇ Il est le seul à savoir ce que Hanno a vu. Il se lève pour le dire. Pour lui, c’est un aveu.
+7. **Lorian.** Il interrompt le jugement, à la fin. Il a des preuves à charge contre Nutson : c’est un cadre du Syndicat, il a menti, et c’est lui qui a ordonné le déplacement des Xelaris.
+   - ◇ Il pose sur la table le bordereau volé près de l’arche (38), puis les papiers du repaire (28). Même marque, même main.
+   - ◇ Il est essoufflé, mais il ne tousse pas une seule fois.
+   - ◇ Il va dire où on emmène les Xelaris. Il croise le regard du roi, qui fait aussitôt arrêter Nutson. Les deux frères comprennent que leur père savait.
+8. **Le sourire d’Ism.** En voyant cela, Ism sourit à Lorian, fier de lui.
+   - ◇ Oscar voit ce sourire. Il s’en souviendra quand il soupçonnera Ism (52).
+9. **Le massacre.** Oscar n’est pas innocenté pour autant : il vient aussi de commettre un massacre.
+   - ◇ La Voix de la Voie le rappelle, la première. Son fils est dans le coma.
+10. **Korenna.** Elle prend la parole : c’est impossible. Si c’était vraiment la bête, « venez voir l’état des cadavres ». Ils ont été charcutés. Aldren, lui, a seulement été poignardé, puis vidé de son sang, méticuleusement.
+    - ◇ Pour sauver Oscar, elle doit avouer ce qu’elle avait caché : elle a vu l’œuvre de la bête (39).
+    - ◇ Elle s’était tue quand on a pendu son fils Noa. Cette fois, elle parle.
+11. **Les corps.** ◇ Le Conseil descend les voir. Oscar découvre ce qu’il a fait, et Hanno parmi les morts. Dans sa poche, un seul caillou. Sa fille en posait un par nuit d’absence ([chapitre 19](../plan/chapitre19_oscar.md)) ; elle lui en avait donné un.
+12. **Le verdict.** ◇ Jugement suspendu. Oscar perd l’enquête et reste sous la garde de Korenna.
+    - ◇ **Dernière image :** Korenna a innocenté la bête, pas l’homme. Oscar regarde ses mains. Un couteau, il sait s’en servir.
+
+**Proposition — ce que cette scène doit faire**
+
+- **Le lecteur doit croire Oscar coupable.** Chaque argument du Premier Sceau est juste. Seule sa conclusion est fausse.
+- **Le Premier Sceau n’est pas un ennemi.** Il fait ce qu’Oscar aurait dû faire : enquêter aussi sur le prince.
+- **Les deux frères s’inversent.** Oscar, l’héritier fort, est à terre. Lorian, le malade qu’on n’écoute pas, fait taire le Conseil.
+- **Oscar n’a pas pu avouer.** Lorian l’interrompt au mauvais moment autant qu’au bon : il garde le témoignage de Hanno pour lui, et la peur continue jusqu’au chapitre 49.
+
 ## 3. Lorian découvre les centres de pompage
 
 **Décidé**
 
 - Cet arc passe surtout par Lorian. Pendant ce temps, Oscar reste concentré sur son enquête (section 10).
 - Thenros a été mené directement des geôles au centre situé sous le palais. Lorian le croit loin alors qu’il est sous ses pieds depuis le début.
+- **Décidé :** Ism met Lorian sur la piste au chapitre 29, puis prévient Nutson. Nutson drogue Lorian, puis le menace à son réveil : même le roi serait au courant ([liste des chapitres](liste_chapitres.md)).
 - **À décider — le signataire :** l’ordre de transfert portait la mention « appartements princiers » ([chapitre 9](../plan/chapitre9_valarya.md)). Choisir qui l’a donné ou qui a utilisé ce sceau. Orethis savait que Thenros était transféré ([chapitre 5](../plan/chapitre5_lorian.md)).
 - Lorian y retrouve Thenros vivant, attaché et vidé en continu de son énergie vitale, transformée en énergie magique.
 - Le plus grand centre se trouve sous le palais, derrière l’arche murée ([Caelun](../worldbuilding/caelun.md)). Il chauffe tout le bâtiment. Indices déjà placés : chaleur sans feu (chapitres 1, 10 et 20), arche évitée par les Xelaris (5 et 12), odeur de métal sous l’encens (4 et 17).
@@ -63,7 +106,7 @@ Les croyances des personnages sont dans [philosophies](philosophies.md), et les 
 - Ism est un Xelari. C’est un change-peau : il a le pouvoir de se métamorphoser en humain, et c’est sous cette forme qu’il siège au Conseil.
 - **La réaction de Lorian :** il est choqué et plongé dans un profond malaise, alors qu’il déteste les Margath, sauf Margaux. La voir dévastée aggrave sa culpabilité.
 - **La suite :** il devient peu à peu plus sombre, au nom d’un monde plus juste pour les Xelaris.
-- **Lorian et Draven :** à la fin du tome, Lorian a l’occasion de tuer Draven. Il est prêt à le faire, hésite, puis est interrompu. C’est son premier acte sombre, même s’il reste une intention.
+- **Lorian et Draven :** Lorian vient tuer Draven dans son coma, puis lui laisse la vie (chapitre 47). Le détail est à la fin de cette section.
 
 **Ce que les fiches préparent déjà**
 
@@ -72,13 +115,43 @@ Les croyances des personnages sont dans [philosophies](philosophies.md), et les 
 
 **À décider**
 
-- L’aîné est-il Garran Margath, présent au [chapitre 22](../plan/chapitre22_oscar.md) ? Ce choix paraît naturel, mais les fiches ne disent pas qu’il est l’aîné.
+- L’aîné est-il Garran Margath, qui suit le regard de Lorian au [chapitre 17](../plan/chapitre17_lorian.md) et qu’on retrouve au [chapitre 22](../plan/chapitre22_oscar.md) ? Ce choix paraît naturel, mais les fiches ne disent pas qu’il est l’aîné.
 - Comment il découvre la liaison, et ce qu’il compte en faire.
 - Ce que Lorian apprend à la fin : seulement la mort, le rôle d’Ism, ou aussi sa vraie nature.
 - Le pouvoir d’Ism est-il le même que celui de la fausse Mylenne, qui absorbe le corps de sa victime ? Si oui, il a pris la place d’un vrai Ism Veyr. Se connaissent-ils ?
 - L’ordre avec la découverte des centres de pompage : elle doit venir avant, si ce meurtre est la dernière scène de Lorian.
-- **L’ordre avec la scène de Draven :** les deux sont prévues à la fin du tome. Si Draven vient après le meurtre, les chapitres de Lorian ne se terminent plus sur ce choc. S’il vient avant, le meurtre ne peut pas expliquer son geste.
-- Qui interrompt Lorian face à Draven. Pistes : Oscar ou Naelys.
+
+### La scène au chevet de Draven (chapitre 47)
+
+Les points marqués ◇ sont des propositions. Les autres sont **décidés**.
+
+1. **La rage.** Après l’incident, Draven est dans le coma. Lorian se rend auprès de lui, plein de rage, pour le tuer.
+   - ◇ Il a pris le couteau de l’atelier (14-15). Il pense aux yeux de Thenros.
+2. **L’interruption.** Il est prêt à frapper. Du bruit l’arrête : quelqu’un arrive.
+   - ◇ Il se cache et étouffe sa toux dans son mouchoir. Il est obligé de tout écouter.
+3. **La famille.** Les Orsival viennent voir Draven, mais personne ne le plaint. Ils le critiquent lourdement.
+   - **Son père, Anselme,** a honte de lui et de sa faiblesse. ◇ « À genoux devant des voleurs. Et avant cela, un Xelari qui te tenait tête. » Lorian comprend pourquoi Thenros a perdu ses yeux.
+   - **Théobald, son frère,** a honte de lui aussi. ◇ Il parle de l’honneur de la famille, pas de ses blessures.
+   - **Isaure, sa sœur,** se joint aux autres. ◇ Elle l’avait toujours défendu : c’est elle qui lui fait le plus mal.
+4. **Le départ.** Ils s’en vont et le laissent seul.
+   - ◇ Aucun ne lui a touché la main.
+5. **Les larmes.** Draven se réveille en larmes. Il voudrait qu’on ait pitié de lui.
+   - ◇ Il était réveillé depuis le début : il a tout entendu.
+6. **La bête.** Un bref souvenir de la bête lui revient et le terrifie.
+   - ◇ Une image, un son, pas plus. Lorian le voit seulement fixer le vide et reculer dans le lit.
+7. **La lame.** Lorian sort devant lui, la lame à la main. Il n’a plus besoin de s’en servir : « Pas besoin de le faire. Je pense que te laisser en vie te fera plus souffrir. »
+   - ◇ Il croit que c’est la lame qui terrifie Draven. Il se trompe.
+8. **La sortie.** Il part en toussotant.
+   - ◇ Draven ne le dénoncera pas : il devrait avouer qu’il pleurait.
+
+**Proposition — ce que cette scène doit faire**
+
+- **Le lecteur a pitié de Draven, et cela le dérange.** Il a aveuglé Thenros par peur de ce père. Comprendre n’excuse pas.
+- **Lorian ne pardonne pas.** Il croit choisir la clémence, et choisit la cruauté. C’est son premier acte sombre. Le laisser le découvrir seul, dans le couloir.
+- **Deux fils honteux face à face.** Lorian aussi a été jugé trop faible par son père. Il le voit, et cela ne l’arrête pas.
+- **La bête (décidé) :** un bref souvenir revient à Draven et le terrifie. **Proposition :** une image, un son, pas plus. Lorian voit la peur et se trompe de cause.
+- **Draven ne dénonce pas Lorian.** Il devrait avouer qu’il pleurait. Lorian le sait.
+- **Le meurtre de l’aîné Margath (56) répond à cette scène.** Lorian épargne celui qu’il hait, et Ism tue pour lui quelqu’un d’autre.
 
 ## 5. Oscar et Lorian se parlent enfin
 
@@ -252,3 +325,33 @@ Le détail est dans [philosophies, section 2](philosophies.md).
 - Qui est le Jongleur, et ce qu’il veut faire de l’Épée ([fiche](../personnages/7_syndicat/jongleur.md)).
 - Si Orethis a un talisman officiel, puisqu’elle siège au Conseil.
 - Les autres questions sont dans [talismans, section 8](../worldbuilding/talismans.md).
+
+## 12. Le Sud et le départ d’Orethis
+
+**Décidé**
+
+- Les familles du Sud ne souhaitent pas venir tout de suite à la capitale : des affaires plus urgentes sont en cours.
+- Ces affaires sont liées à la corruption, et à des querelles entre les trois familles influentes du Sud.
+- Orethis est née **Morignan**, l’une de ces familles. Elle décide d’y aller elle-même, car l’affaire est liée à elle.
+- Le roi accepte. Il fait comprendre qu’il n’aurait pas pu la retenir de toute façon : elle est un électron libre.
+- Elle reviendra avec des membres de la famille Morignan et avec Mios.
+- Lorian a peur de ne pas tenir sans le rituel, surtout avec le stress du mariage. Elle le rassure avant de partir ([chapitre 20](../plan/chapitre20_lorian.md)).
+- Mios retarde son mariage avec Romy. Les Margath sont offensés ([chapitre 17](../plan/chapitre17_lorian.md)).
+
+**Propositions**
+
+- **Elle revient au début du tome 2.** C’est la piste préférée de l’auteur, pour ne pas présenter trop de personnages à la fin du tome 1. Les malédictions de ses deux fils s’aggravent pendant son absence : la bête d’Oscar se libère, et Lorian compte ses flacons.
+- **Sept flacons.** Un est bu au chapitre 23, un autre au chapitre 32, le dernier au chapitre 53. Au chapitre 56, Lorian veille un mort sans rien pour l’aider.
+- **Elle n’a pas dit au revoir à Oscar.** Il l’apprend par un domestique. Il ne s’en étonne pas, et c’est le plus triste.
+- **L’affront compte pour la suite.** Le Nord et le Sud s’éloignent l’un de l’autre, et la Couronne a besoin des deux. Après la mort de l’aîné Margath, Hadric pourrait accuser le Sud.
+
+**À décider**
+
+- **Le retour d’Orethis :** fin du tome 1 ou début du tome 2.
+- **Le lien entre Orethis et l’affaire du Sud.** Pistes :
+  1. Le pacte ou le piège à l’origine des malédictions a eu lieu là-bas ([section 8](#8-orethis-est-à-lorigine-des-malédictions-de-ses-enfants)). La corruption en serait une conséquence, et une des familles l’a compris.
+  2. Son mariage avec Emeric a rompu un accord entre les trois familles, et la corruption rouvre la querelle.
+  3. On accuse les Morignan d’avoir apporté la corruption, et elle est la seule à pouvoir répondre.
+- Le nom de la famille de Mios et celui de la troisième famille.
+- Mios retarde-t-il son mariage à cause de ces affaires, ou s’en sert-il comme excuse ?
+- Ce qu’elle trouve là-bas, et ce qu’elle en dit à ses fils à son retour.

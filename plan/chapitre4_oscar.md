@@ -60,7 +60,7 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 7. Aux portes de la salle, la Voix de la Voie attend l’heure d’officier. Il salue Oscar, puis redresse l’agrafe de cape de son fils. À voix basse : « On m’a dit qu’il ne s’était pas agenouillé. » Draven ne répond pas. Il baisse les yeux. Oscar ne l’avait jamais vu faire cela devant personne.
 8. Oscar ne sait pas de qui ils parlent et ne pose pas la question. Il connaît ce ton : son père a le même. Les portes s’ouvrent, et ils rejoignent les funérailles ; l’enquête reste sans conclusion.
 
-**Auteur seulement — la réplique de la Voix :** il parle de Thenros, qui a refusé le Signe de la Main gardienne ([chapitre 2](chapitre2_lorian.md)). Ce refus figure dans le rapport de Draven ; la punition et le serment rompu n’y sont pas. La Voix ne reproche pas à son fils sa violence, mais de ne pas avoir été obéi. Draven baisse les yeux, le geste même que Thenros lui a refusé : ne pas le souligner. Oscar, qui n’oublie rien, se rappellera cette phrase pendant l’aveu du chapitre 28 ([trame](../ideas/enquete.md)).
+**Auteur seulement — la réplique de la Voix :** il parle de Thenros, qui a refusé le Signe de la Main gardienne ([chapitre 2](chapitre2_lorian.md)). Ce refus figure dans le rapport de Draven ; la punition et le serment rompu n’y sont pas. La Voix ne reproche pas à son fils sa violence, mais de ne pas avoir été obéi. Draven baisse les yeux, le geste même que Thenros lui a refusé : ne pas le souligner. Oscar, qui n’oublie rien, se rappellera cette phrase pendant l’aveu du chapitre 31 ([trame](../ideas/enquete.md)).
 
 **Conseil :** ne pas faire confirmer le mensonge par la narration. Le lecteur reste avec Oscar ; la vérité connue du dossier d’auteur ne devient pas un point de vue omniscient.
 
@@ -167,11 +167,11 @@ Le chapitre se déroule au **Jour 4**, après plusieurs jours de délai justifi�
 |---|---|
 | Oscar | Point de vue et centre de la cérémonie ; découvre l’absence du Talisman, impose une condition au mandat, demande un délai pour Lorian ; tente sans succès de jouer les apparences du deuil, se remémore Aldren et accepte l’héritage politique. |
 | Draven | Présente son récit mensonger de l’agression de Thenros comme une légitime défense ; demeure le compagnon auquel Oscar fait confiance. Pendant la cérémonie, il sourit en voyant Oscar lever l’épée, avec une pointe de jalousie. |
-| Le roi | Père d’Oscar et ami sincèrement endeuillé d’Aldren ; transforme le deuil en mandat d’enquête et en succession. |
+| Le roi | Emeric Belastre. Père d’Oscar et ami sincèrement endeuillé d’Aldren ; transforme le deuil en mandat d’enquête et en succession. |
 | Orethis | Mère et reine ; pressée par Oscar, elle lui avoue la disparition du Talisman. Elle ne conteste pas la décision du roi : ce silence lui sera reproché par Lorian au [chapitre 5](chapitre5_lorian.md). Son regard passe brièvement vers la place vide de Lorian, puis elle garde les apparences. Le geste reste ambigu et n’est pas expliqué. |
 | Mylenne | Fille d’Aldren, auprès de sa famille ; paraît froide et semble en vouloir à Oscar. Il attribue cette distance au deuil et l’ignore à son tour, sans soupçonner la substitution. |
 | Aldren | Absent, mais au centre des rites, de l’éloge et des divergences politiques. |
-| La Voix de la Voie | Père de Draven, chef de la religion du Guerrier Sauveur et membre du Conseil. Il conduit les rites et les hommages avant le roi. C’est le même homme que le « chef religieux » des chapitres 10 à 14. Aux portes, une seule réplique à son fils montre la pression qu’il exerce sur lui. |
+| La Voix de la Voie | Anselme Orsival, père de Draven, chef de la religion du Guerrier Sauveur et membre du Conseil. Il conduit les rites et les hommages avant le roi. C’est le même homme que le « chef religieux » des chapitres 10 à 14. Aux portes, une seule réplique à son fils montre la pression qu’il exerce sur lui. |
 | Nutson | Brièvement présenté comme nouvel argentier ; son développement est réservé à la suite. |
 | Le Premier Sceau | Second personnage de l’État ; première impression froide, antipathique et cynique, sans confirmation de sa moralité réelle. |
 | Korenne | Présente en tant qu’actuelle Maître d’armes du Conseil ; ne pas inventer d’intervention précise. |

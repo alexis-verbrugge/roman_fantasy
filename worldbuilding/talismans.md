@@ -123,7 +123,8 @@
 - **Proposition — forme :** une boucle de ceinture ou une plaque d’armure, transmise dans la famille.
 - **Proposition — pouvoir :** celui qui tient un seuil ne peut pas en être délogé. Il convient aux gardiens des Forts du Nord.
 - **Proposition — prix :** le porteur supporte de moins en moins qu’on quitte la maison. Margaux décrit la « protection » du Fort comme un enfermement ([chapitre 23](../plan/chapitre23_lorian.md)).
-- **À décider :** qui le porte, et qui en hérite après le meurtre de l’aîné.
+- **Proposition — porteur :** [Hadric Margath](../personnages/4_maison_margath/seigneur_margath.md), le père de Margaux.
+- **À décider :** qui en hérite après le meurtre de l’aîné.
 
 ### 9. La Conque des noyés* — contrées insulaires, tome 2
 

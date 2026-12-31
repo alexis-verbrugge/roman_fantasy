@@ -76,9 +76,9 @@
 5. Oscar comprend ce que l’homme croit. Il ouvre la bouche, puis signe l’ordre de libération.
 6. À la porte, Mylenne lui glisse que le trafic du village passe par la dispense de Nutson. La phrase du carnet d’Aldren lui revient. Il envisage que Nutson soit, au Conseil, le protecteur du Chétif : ses deux fausses pistes semblent n’en faire qu’une.
 
-**Auteur seulement :** Hanno revient à la taverne, au chapitre 28. Reconnaissant, il offre une bière à Oscar. Au chapitre 31, Oscar le trouve parmi les morts ([trame de l’enquête](../ideas/enquete.md)). Au chapitre 43, le Premier Sceau lui reproche d’avoir libéré le seul témoin qui l’avait vu.
+**Auteur seulement :** Hanno revient à la taverne, au chapitre 34. Reconnaissant, il offre une bière à Oscar. Au chapitre 37, il meurt avec les autres ([trame de l’enquête](../ideas/enquete.md)). Au chapitre 43, pendant le jugement d’Oscar, le Premier Sceau lui reproche d’avoir libéré Hanno sans rien faire noter. Il ignore ce que Hanno avait vu : Oscar est seul à le savoir.
 
-**Vérification :** Hanno n’est pas un informateur commode. S’il n’a pas de vie en dehors de l’enquête, la scène du chapitre 31 ne vaudra rien.
+**Vérification :** Hanno n’est pas un informateur commode. S’il n’a pas de vie en dehors de l’enquête, sa mort ne vaudra rien.
 
 ## 5. Scène 3 développée — La parole de Tomas derrière la grille
 

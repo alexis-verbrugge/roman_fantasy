@@ -47,11 +47,11 @@ Le Jour 0 est le soir du meurtre d’Aldren. L’histoire commence au début de 
 | 10 et 11 | Valarya apprend les rondes. Les experts étudient les registres. Ism enquête. |
 | 12 | Oscar parle avec Korenna. Le Xelari sauvé par Aldren recommence à parler ; Oscar vient à son chevet. |
 | 13 | Visite d’Ism à Lorian. Le soir, intrusion et fuite de Valarya ; le Xelari est étouffé ; Tomas est arrêté. Valarya arrive au Refuge. |
-| 14 | Servantes contrôlées et emmenées. Présentation de Margaux. Oscar enquête au marché de la Corne et arrête Hanno, qui a vu un homme le soir du meurtre. |
+| 14 | Servantes contrôlées et emmenées. Présentation de Margaux ; une lettre annonce que les familles du Sud ne viendront pas tout de suite. Oscar enquête au marché de la Corne et arrête Hanno, qui a vu un homme le soir du meurtre. |
 | 14 et 15 | Les deux jours effacés de la mémoire de Valarya (auteur seulement). |
 | 15 | Conseil bref. Oscar libère Hanno, puis interroge Tomas une seconde fois. |
-| 16 | Lorian retrouve Naelys, qui lui montre la chemise de Thenros. Au Refuge, Valarya rencontre Paul. |
-| 17 | Oscar est reçu par un homme cicatrisé qui agit pour le Chétif. Walder n’apparaît pas encore. Lorian rend visite à Margaux, qui a reçu la copie de son billet. Valarya voit le Père, puis le fragment se réactive seul et l’éjecte à Caelun, où elle est capturée dans la nuit. |
+| 16 | Orethis annonce à Lorian qu’elle part pour le Sud. Lorian retrouve Naelys, qui lui montre la chemise de Thenros. Au Refuge, Valarya rencontre Paul. |
+| 17 | À l’aube, Orethis quitte Caelun. Oscar est reçu par un homme cicatrisé qui agit pour le Chétif. Walder n’apparaît pas encore. Lorian rend visite à Margaux, qui a reçu la copie de son billet. Valarya voit le Père, puis le fragment se réactive seul et l’éjecte à Caelun, où elle est capturée dans la nuit. |
 
 ## Durées à retenir
 
