@@ -7,6 +7,7 @@ Les points marqués ◇ sont des **propositions**. Les autres viennent de l’au
 **25. Oscar**
 - Infiltration du Syndicat avec Valorent et Garran.
 - ◇ L’homme cicatrisé échange une réponse contre un souvenir vrai. Oscar parle du Sud pour la première fois.
+- Il faudra une vraie premiere demonstration de force de l'épée de l'Orage 
 
 **26. Lorian**
 - Chez les Margath.
@@ -16,6 +17,9 @@ Les points marqués ◇ sont des **propositions**. Les autres viennent de l’au
 **27. Valarya**
 - Captive avec d’autres Xelaris.
 - ◇ Une captive sait où partent ceux qu’on marque de deux traits : au palais.
+- Elle retrouve une partie des Xelari du palais dont la rivale => developper un peu ce personnage   
+- Elles la confrontent et lui dise que c'est à cause d'elle qu'elles sont ici
+- Elle promet de tout faire pour les liberer 
 - Fin : elle voit Oscar.
 
 **28. Oscar**
@@ -71,9 +75,7 @@ Les points marqués ◇ sont des **propositions**. Les autres viennent de l’au
 - ◇ Fin : Valarya l’attend dans son atelier.
 
 **36. Valarya**
-- ◇ Lorian lui apprend que Thenros est vivant sous le palais. Il lui demande de retrouver son frère.
-- ◇ Seul l’héritier peut faire ouvrir l’arche : pour sauver Thenros, elle doit sauver Oscar.
-- ◇ Elle suit la piste du Syndicat et prévient Korenna, à contrecœur.
+- ◇ Elle retrouve la piste d'Oscar et laisse une lettre à Korenna 
 
 ## 3. La bête (37 à 42)
 
@@ -84,15 +86,14 @@ Les points marqués ◇ sont des **propositions**. Les autres viennent de l’au
 - Fin : la bête se réveille et tue tout le monde, sauf Walder.
 
 **38. Lorian — la scène avec Naelys**
-- ◇ Il retourne à l’arche. Elle est gardée par les hommes de Nutson. Il ne peut pas entrer, mais vole un bordereau de livraison.
+- ◇ Il retourne à l’arche. Elle est gardée par les hommes de Nutson.
 - ◇ **Naelys :** il lui dit la vérité. Ses compagnes sont en bas, et il n’a pu en sauver aucune. Elle veut y aller tout de suite ; il la retient. C’est la première fois qu’elle lui en veut.
 - ◇ Elle trouve le mouchoir de Margaux. Il répond maladroitement.
-- ◇ Garran les a vus. Il lui laisse une chance : « Dis-le à ma sœur, ou je le dirai à mon père. »
 
 **39. Valarya**
 - Elle découvre Oscar au milieu des morts et a peur de lui. Elle le libère quand même.
 - Korenna arrive à son tour et ramène Oscar et Draven.
-- ◇ Korenna a tout vu. Elle dit au palais qu’elle n’a trouvé que des morts, et se tait sur la bête.
+- ◇ Korenna a tout vu et choisit de se taire.
 
 **40. Oscar**
 - ◇ Il se réveille avec un trou de mémoire. Hanno est mort, l’Épée a disparu.
@@ -105,48 +106,22 @@ Les points marqués ◇ sont des **propositions**. Les autres viennent de l’au
 - Lorian lui révèle les centres de pompage. ◇ Il répète la menace de Nutson : le roi sait.
 - Oscar trouve lui aussi Nutson très étrange. ◇ Ils en concluent qu’il a tué Aldren. Il est coupable des centres, pas du meurtre.
 - ◇ Chacun cache l’essentiel : Oscar le massacre, Lorian le rôle d’Ism.
-- ◇ Lorian demande à voir les papiers saisis dans le repaire (28), sans dire pourquoi.
 - Oscar lui dit que Draven est encore dans le coma. **La phrase résonne dans la tête de Lorian.** ◇ Couper là-dessus.
 
 **42. Valarya** ◇
 - Elle retrouve Oscar en secret et lui apprend sa méthode : ce que j’ai vu, ce qu’on m’a dit, ce que j’en déduis.
 - « B., N., V. » : Berg, Neileim, Volem. Les affaires d’Aldren sentent Volem, et un feuillet du carnet a été coupé.
-- Il lui demande ce qu’elle a vu là-bas. « C’est vous. Il n’y avait que vous. »
-- Fin : on frappe à la porte. Oscar est arrêté sur ordre du Premier Sceau.
+- Il lui demande ce qu’elle a vu là-bas. Fin : « C’est vous. Il n’y avait que vous. »
 
-## 4. Et si c’était moi ? (43 à 49)
+## 4. Et si c’était moi ? (43 à 49) ◇
 
-Le jugement (43) et la scène au chevet de Draven (47) viennent de l’auteur. Le reste des chapitres 44 à 49 est une proposition ◇.
-
-**43. Oscar — Le jugement** ([scène détaillée](idees_pour_plus_tard.md))
-
-*L’accusation*
-- ◇ Huis clos : le roi et le Conseil. La ville n’en sait rien.
-- Le Premier Sceau : le Talisman est corrompu à cause de l’affreuse malédiction d’Oscar, « et je suis sûr qu’elle est à l’origine de nos maux dans la capitale ».
-- Aldren était aussi un ami proche. Il s’est senti obligé d’enquêter de son côté.
-- Le roi avait approuvé en secret, à cause des doutes de son second. Oscar est déçu par son père. Au fond, il le comprend : sa rage est incontrôlable.
-- ◇ Les faits : l’Épée a disparu, et Oscar a libéré Hanno sans rien faire noter de son témoignage. Hanno est parmi les morts du massacre.
-
-*La culpabilité*
-- ◇ « Où étiez-vous à la tombée de la nuit ? » Oscar, qui n’oublie rien, ne sait pas.
-- Il repense à tout et se sent coupable : Rendel, Hanno, le sang sur ses mains. ◇ Il se lève pour avouer ce que Hanno avait vu.
-
-*Lorian*
-- Lorian interrompt le jugement. Il a des preuves contre Nutson : c’est un cadre du Syndicat, il a menti, et c’est lui qui a ordonné le déplacement des Xelaris.
-- ◇ Il va dire où on les emmène. Il croise le regard du roi, qui fait aussitôt arrêter Nutson.
-- Ism sourit à Lorian, fier de lui. ◇ Oscar voit ce sourire et s’en souviendra.
-
-*Korenna*
-- Cela n’innocente pas Oscar, qui vient de commettre un massacre.
-- Korenna prend la parole : la bête n’a pas pu tuer Aldren. « Venez voir l’état des cadavres. » Ceux du massacre ont été charcutés. Aldren a été poignardé, puis vidé de son sang, méticuleusement.
-- ◇ Le Conseil descend voir les corps. Oscar aussi : il voit pour la première fois ce qu’il a fait, et Hanno parmi les morts.
-- ◇ Verdict : jugement suspendu. Oscar perd l’enquête et reste sous la garde de Korenna.
-- ◇ Fin : elle a innocenté la bête, pas l’homme. Un couteau, Oscar sait s’en servir.
+**43. Oscar**
+- La réponse de Nutson arrive, et elle est fausse. Oscar l’arrête, la ville fait la fête.
+- Le roi laisse tomber Nutson pour garder le secret. Le centre reste ouvert.
+- Le guérisseur rapporte la phrase d’Ilven : « La demoiselle ne m’a pas reconnu. » Oscar l’excuse.
 
 **44. Lorian**
-- La ville fête l’arrestation de Nutson. Le roi demande à Lorian de se taire : le centre reste ouvert.
-- Lorian a entendu le mot « malédiction ». Il pense à ses propres poumons, et sa mère n’est pas là pour répondre.
-- Tomas n’a plus de protecteur. Il avoue son vrai alibi : il livrait des Xelaris devant l’arche.
+- Tomas avoue son vrai alibi : il livrait des Xelaris devant l’arche.
 - À l’atelier, Lorian trouve une page d’Aldren. Il la confie à Mylenne.
 
 **45. Valarya**
@@ -155,35 +130,20 @@ Le jugement (43) et la scène au chevet de Draven (47) viennent de l’auteur. L
 
 **46. Oscar**
 - Tomas est mort dans sa cellule.
-- Oscar relit le bordereau de Lorian : il date du soir du meurtre. Nutson était devant l’arche. **La preuve qui l’a fait tomber est aussi son alibi.**
-- Le guérisseur rapporte la phrase d’Ilven : « La demoiselle ne m’a pas reconnu. » Oscar l’excuse.
-- Fin : il refait la liste des suspects. Il ne reste qu’un nom, le sien.
+- Nutson ne siégeait pas quand Aldren a écrit son carnet : ce n’est pas lui.
+- Il fouille le cabinet du Premier Sceau. Fin : un dossier, à son propre nom.
 
-**47. Lorian — Au chevet de Draven**
-
-*La dispute* ◇
-- Oscar lui demande qui l’a aidé à trouver ses preuves. Lorian refuse de nommer Ism. Oscar l’interroge alors comme un suspect sur la mort de Tomas.
-- Oscar défend Draven : il a failli mourir. Lorian vient de voir les yeux de Thenros (45). Puis ils se déchirent sur la mort de l’ami dans le Sud.
+**47. Lorian**
+- Oscar l’interroge comme un suspect sur la mort de Tomas.
+- Ils se disputent sur Draven, puis sur la mort de l’ami dans le Sud.
 - Il repart sans avoir livré ce que Thenros a entendu : « Une jeune femme. Elle pleurait comme on récite. »
-
-*Le chevet* ([scène détaillée](idees_pour_plus_tard.md))
-- Plein de rage, Lorian se rend auprès de Draven, dans le coma, pour le tuer. ◇ Il a pris le couteau de l’atelier (14-15).
-- Du bruit l’interrompt. ◇ Il se cache et étouffe sa toux dans son mouchoir.
-- La famille de Draven entre. Son père a honte de lui et de sa faiblesse. Son frère Théobald et sa sœur Isaure le critiquent aussi, lourdement.
-- ◇ La Voix : « À genoux devant des voleurs. Et avant cela, un Xelari qui te tenait tête. » Lorian comprend pourquoi Thenros a perdu ses yeux.
-- Ils partent. Draven se réveille en larmes, pour qu’on ait pitié de lui. ◇ Il était réveillé depuis le début : il a tout entendu.
-- Un bref souvenir de la bête lui revient et le terrifie. ◇ Lorian le voit fixer le vide derrière lui et reculer dans le lit. Il croit que c’est la lame qui lui fait peur.
-- Lorian sort de l’ombre devant lui, la lame à la main : « Pas besoin de le faire. Je crois que te laisser en vie te fera plus souffrir. »
-- Il part en toussotant.
 
 **48. Valarya**
 - Oscar lui demande de le surveiller une nuit, et de le tuer s’il le faut. Elle reste.
 
 **49. Oscar**
-- Il va voir Draven, enfin réveillé. Draven recule, comme les animaux, et dit ne se souvenir de rien. Oscar comprend qu’il ment.
-- Le Premier Sceau vient le voir, seul. Pour lui, un jugement suspendu n’est pas un jugement : il a continué à chercher.
-- Il a trouvé un palefrenier. Ce soir-là, Oscar était à l’écurie, contre son cheval. L’accusateur apporte lui-même la preuve de l’innocence.
-- Le vrai souvenir du Sud revient. Le Premier Sceau ne s’excuse pas. Il rend l’enquête à Oscar et devient son allié.
+- Le Premier Sceau l’accuse : « Où étiez-vous à la tombée de la nuit ? »
+- Un palefrenier l’innocente. Le vrai souvenir du Sud revient. Le Premier Sceau devient son allié.
 
 ## 5. La mauvaise porte (50 à 57) ◇
 
@@ -194,7 +154,7 @@ Le jugement (43) et la scène au chevet de Draven (47) viennent de l’auteur. L
 - Elle découvre la nature d’Ism et la révèle à Oscar.
 
 **52. Oscar**
-- Il repense au sourire d’Ism pendant le jugement. Il va l’arrêter, et envoie Valarya se cacher chez Mylenne.
+- Il va arrêter Ism, et envoie Valarya se cacher chez Mylenne.
 
 **53. Lorian**
 - Il boit le dernier flacon et donne à Ism un alibi qui le compromet.
@@ -209,8 +169,7 @@ Le jugement (43) et la scène au chevet de Draven (47) viennent de l’auteur. L
 
 **56. Lorian**
 - Ism fait tuer l’aîné Margath. Hadric demande à Lorian de veiller le corps avec lui.
-- Il n’a plus de flacon, et le souffle lui manque toute la nuit.
-- Il apprend qu’Ism a tué pour le protéger. Il avait épargné l’homme qu’il haïssait ; un autre est mort à cause de lui.
+- Draven est toujours dans le coma, sans garde. Lorian est prêt à le tuer, hésite. Il est interrompu : Draven ouvre les yeux.
 
 **57. Valarya**
 - Elle compare ses notes et le carnet. Un seul voyageur, payé par le Trésor.
