@@ -5,7 +5,7 @@
 ## 1. Fonction du chapitre
 
 - **Intrigue :** vérifier le premier dépôt rural indiqué par Hanno et par Tomas au [chapitre 19](chapitre19_oscar.md), puis atteindre un premier interlocuteur : un homme cicatrisé qui reçoit au nom du Chétif. Walder, le Chétif, n’apparaît pas encore. Oscar croit se rapprocher de l’homme qui a fait tuer Aldren pour obtenir le Talisman.
-- **Évolution d’Oscar :** il maintient Draven à l’écart sans aborder le fond de leur conflit. Lui qui respire mieux loin du palais doit ensuite laisser Valorent parler pour lui et accepter d’être jugé sans son titre.
+- **Évolution d’Oscar :** il maintient Draven à l’écart sans aborder le fond de leur conflit. Lui qui respire mieux loin du palais doit ensuite laisser Valorent parler pour lui et accepter d’être jugé sans son titre. En chemin, il demande conseil à Valorent pour désamorcer le conflit avec Lorian : c’est la première fois qu’il en parle à quelqu’un.
 - **Conséquence :** Oscar obtient une audience sous couverture, pas une admission dans le Syndicat, une preuve sur Aldren ou une piste confirmée sur Valarya.
 - **Question laissée au lecteur :** Qui est l’homme cicatrisé, et mènera-t-il Oscar au Chétif ? Qu’attend-il de ces recrues, et jusqu’où connaît-il déjà la Flèche ?
 
@@ -22,10 +22,27 @@
 
 > Oscar veut vérifier la piste du Chétif, mais son titre lui fermerait l’accès au Syndicat. Il choisit de se présenter comme recrue et de poursuivre malgré une couverture fragilisée, ce qui lui ouvre une audience avec un homme du Chétif sans résoudre l’affaire Aldren.
 
+### Passage bref — Orethis, à l’aube
+
+- **Fonction :** développer légèrement le lien entre Oscar et sa mère, juste avant qu’elle parte pour le Sud. Une page et demie au plus.
+- **Lieu et moment :** ◇ les écuries du palais, avant le jour. Lorian dort encore.
+- **Personnages présents :** Oscar et Orethis. Le cocher attend dehors.
+
+**Étapes observables**
+
+1. ◇ Oscar selle son cheval lui-même. Une voiture chargée de coffres attend dans la cour : il apprend ainsi que sa mère s’en va. Elle le trouve là. « Tu pars ? — Vous aussi. » Aucun des deux n’avait prévenu l’autre.
+2. ◇ Elle demande à voir le pendentif qu’elle lui a donné. Elle le garde un moment dans sa paume. « Ne l’enlève jamais. — Pourquoi ? — Parce qu’il vient de moi. » Ce n’est pas une réponse. Oscar le sait, et n’insiste pas.
+3. ◇ « Veille sur ton frère. — Il ne veut pas de moi. — Il ne te le dira pas. » Oscar attend un mot pour lui. Elle lève la main vers sa joue, puis remet seulement le pendentif sous son col.
+4. ◇ « Toi, tu n’as jamais eu besoin de moi. » Elle le dit comme un compliment. Il ne la détrompe pas. La voiture passe la porte.
+
+- **Sous-entendu :** elle aime Oscar et se sent coupable devant lui. Il entend seulement qu’elle préfère Lorian.
+- **Préparé pour la suite :** la demande d’Orethis le pousse à consulter Valorent, plus bas. Au chapitre 37, on lui prend le pendentif, et la bête se réveille.
+- **Auteur seulement :** elle est à l’origine de la bête, et le pendentif la retient. Ne rien expliquer. Ne pas lui faire toucher son propre pendentif.
+
 ## 3. Scène 1 développée — La route du premier dépôt
 
 - **Fonction :** faire découler l’expédition du recoupement du chapitre 19 et transformer les compagnons de route en contrainte politique et pratique.
-- **Lieu et moment :** route boueuse hors de la capitale, jusqu’au premier aperçu des toits ; bref retour en mémoire sur le départ, sans scène supplémentaire au palais.
+- **Lieu et moment :** route boueuse hors de la capitale, jusqu’au premier aperçu des toits ; bref retour en mémoire sur le refus opposé à Draven. Le seul passage au palais est celui d’Orethis, juste avant.
 - **Point de vue :** Oscar. Le caractère de Garran est jugé à travers ce qu’il dit et fait ; les perceptions incertaines d’Oscar ne prouvent ni l’effet de la bague ni la présence de corruption.
 - **Personnages présents :** Oscar, Valorent, Garran Margath ; Draven dans le bref rappel du départ.
 - **Utilité de chaque personnage :** Oscar confirme la destination et choisit la couverture ; Valorent propose une autre manière d’approcher le dépôt ; Garran rend visible l’appui encombrant des Margath ; Draven donne un coût au départ.
@@ -41,12 +58,19 @@
 
 **Étapes observables**
 
-1. Ouvrir à cheval. En se répétant les mots de Hanno, Oscar se rappelle la demande pressante de Draven et son propre refus, sans rejouer la mise à l’écart du chapitre 16. Une phrase rappelle ce qu’il vient chercher : l’homme à qui Rendel voulait vendre le Talisman et qui, selon lui, a commandité le meurtre. Seul avec le pas de sa monture, il respire mieux qu’au palais et retrouve un instant la vie qu’il voulait : une route, des bêtes, personne à qui répondre.
+1. Reprendre à cheval. En se répétant les mots de Hanno, Oscar se rappelle la demande pressante de Draven et son propre refus, sans rejouer la mise à l’écart du chapitre 16. ◇ Il le revoit à genoux devant son père ([chapitre 19](chapitre19_oscar.md)) : il sait ce que ce refus va lui coûter. Une phrase rappelle ce qu’il vient chercher : l’homme à qui Rendel voulait vendre le Talisman et qui, selon lui, a commandité le meurtre. Seul avec le pas de sa monture, il respire mieux qu’au palais et retrouve un instant la vie qu’il voulait : une route, des bêtes, personne à qui répondre.
 2. Garran vante les châtiments infligés à des Xelaris qui tentaient de quitter le Fort. N’en retenir qu’une allusion : la désinvolture et la nausée d’Oscar importent plus que le récit des sévices. Oscar coupe court.
+   - **Ce que Garran est venu chercher :** ◇ il demande à Oscar si c’est vrai, pour l’intruse : la peau comme du cuivre, les cheveux d’argent. « On n’en a pas, au Nord. » Il la décrit comme une prise rare. Oscar répond qu’il faisait sombre. Il croit que Garran veut la prime.
 3. Le trio aperçoit des maisons sans signe de vie, puis la fumée du village recherché. Oscar entend l’Épée sous son enveloppe et croit discerner un mouvement sur la route sans pouvoir le confirmer. Garran tousse et se plaint de l’air.
 4. Valorent propose de ne pas s’arrêter dans les hameaux traversés. Il connaît la route mieux qu’Oscar ne s’y attendait et l’explique par ses voyages pour la Couronne. Oscar maintient la destination faute d’indice vérifiable ailleurs et rappelle le signe à chercher sur le dépôt.
 5. À l’écart du porche, Valorent donne sa tenue à Oscar, expose le rôle des deux recrues et montre sa bague. Garran lui oppose le souvenir que son père garde de ses visites au Fort ; Valorent désamorce la pique en riant, sans confirmer ce récit.
-6. Le cheval de Garran, mené trop vite, tremble sous la sangle. Oscar descend, la desserre et le laisse souffler, malgré les moqueries. Il accepte ensuite de laisser Valorent les présenter, demande à Garran de s’en tenir au rôle convenu et franchit le porche avec eux.
+6. Le cheval de Garran, mené trop vite, tremble sous la sangle. Oscar descend, la desserre et le laisse souffler, malgré les moqueries. ◇ Valorent descend à son tour et fait boire la bête dans son chapeau, avec l’eau de sa gourde. Oscar montrait le puits du hameau. « Elle a mauvais goût, par ici. » Garran s’éloigne pour tousser.
+7. **Le conseil.** Pendant que le cheval souffle, Oscar demande à son oncle comment on parle à un frère avec qui tout tourne au conflit. Il ne dit rien de ce qu’il a vu chez Lorian ([chapitre 7](chapitre7_oscar.md)), ni de l’aide apportée à Valarya ([chapitre 15](chapitre15_valarya.md)).
+   - **Ce qui le met en confiance :** Valorent a des traits de Lorian. ◇ Il plaisante d’abord, comme Lorian quand une question le touche. ◇ Il s’interrompt pour regarder la couleur du ciel. ◇ Le roi l’a toujours jugé faible, et il en rit avant les autres.
+   - **Pensée :** ◇ Oscar croit comprendre son malaise des geôles ([chapitre 19](chapitre19_oscar.md)) : son oncle lui rappelle son frère. Il se trompe de raison, et cela le rassure.
+   - **Réplique :** ◇ « Pose-lui une question. Une vraie. Puis tais-toi jusqu’au bout, même si c’est long. Ceux qu’on n’écoute pas mettent du temps à commencer. »
+   - **Préparé pour la suite :** le conseil est bon, et il marche. Oscar le suit au chapitre 41, et Lorian lui parle enfin.
+8. Oscar accepte ensuite de laisser Valorent les présenter, demande à Garran de s’en tenir au rôle convenu et franchit le porche avec eux.
 
 **Vérification :** Oscar choisit sa priorité et accepte une contrainte qui gouvernera les deux scènes suivantes. Sans cette scène, l’escorte et la couverture seraient improvisées au porche. Entrer en cours de trajet ; couper dès que le choix engage le trio.
 
@@ -111,8 +135,9 @@
 | Personnage | Ce qu’il veut, ce qu’il fait, pourquoi il est nécessaire |
 | --- | --- |
 | **Oscar** | Veut vérifier une piste sans titre apparent. Il confirme le dépôt, choisit la retenue et accepte de répondre sous couverture. Son malaise devant Garran ne gomme pas ses propres préjugés. |
-| **Valorent** | Veut faire admettre les deux hommes à l’entretien. Il propose la tenue, porte le nom de la Flèche et maintient l’échange malgré les accrocs. Jouer son humour et sa compétence sans surligner de duplicité. |
-| **Garran Margath** | Veut être pris au sérieux et représenter sa maison. Ses vantardises et sa réaction à la présentation menacent la couverture ; sa retenue à l’audience montre qu’il peut suivre un accord. |
+| **Valorent** | Veut faire admettre les deux hommes à l’entretien. Il propose la tenue, porte le nom de la Flèche et maintient l’échange malgré les accrocs. Jouer son humour et sa compétence sans surligner de duplicité. Sur la route, il donne à Oscar un bon conseil sur Lorian : il y met une part de vrai, et gagne ainsi sa confiance. |
+| **Orethis** | Part pour le Sud. Elle confie Lorian à Oscar et ne sait pas lui dire qu’elle tient à lui. |
+| **Garran Margath** | Veut être pris au sérieux et représenter sa maison. Ses vantardises et sa réaction à la présentation menacent la couverture ; sa retenue à l’audience montre qu’il peut suivre un accord. **Auteur seulement :** Oscar ne le fascine pas. Il désire les Xelaris, et n’en a jamais vu de la teinte de Valarya. C’est pour elle qu’il est du voyage. |
 | **Le relais** | Veut répondre de ceux qu’il introduit. Il teste la présentation, constate ce qu’Oscar vaut, puis conduit lui-même le trio. Inutile de lui donner un nom si le chapitre suivant ne le retrouve pas. |
 | **L’homme cicatrisé** | Veut juger les recrues avant de leur faire confiance. Il reçoit plutôt qu’il ne se confie ; il donne un visage à la piste commerciale. Il agit pour le Chétif, mais ce n’est pas Walder. Son nom reste à choisir. |
 | **Draven, au rappel** | Veut rester associé à l’enquête. Sa demande rend visible le coût du départ ; pas de dialogue complet ni d’aveu anticipé. |
@@ -127,6 +152,7 @@
 | --- | --- | --- |
 | **Oscar / Draven** | Demander une place dans l’expédition ; pour Oscar, maintenir la restriction. | Draven réclame aussi un signe de confiance. Oscar tait ce qu’il lui reproche sur Thenros et obtient son départ, pas une résolution. |
 | **Oscar / Valorent / Garran** | Convenir du rôle des deux recrues ; Valorent veut qu’ils acceptent sa présentation, Oscar veut préserver l’enquête, Garran veut conserver sa dignité. | La pique sur le Fort mesure leur autorité respective. Le rire de Valorent y met fin sans confirmer le passé que Garran lui prête. Au porche, c’est Valorent qui conduit l’échange. |
+| **Oscar / Valorent, à l’arrêt** | Laisser souffler un cheval ; Oscar veut savoir comment parler à Lorian. | Oscar avoue que son frère lui manque, sans le dire ainsi. Il tait la liaison. Il cherchait un guide pour la route, il trouve quelqu’un à qui parler. |
 | **La Flèche / relais / recrues** | Présenter les candidats ; le relais veut savoir s’il peut les introduire, Oscar veut atteindre le Chétif et Garran refuse d’être rabaissé. | La demande de recrutement couvre la recherche d’informations. La retenue d’Oscar permet au relais de reprendre son rôle, mais le crépitement de l’Épée fragilise l’anonymat. |
 | **L’homme cicatrisé / la Flèche / Oscar** | Présenter les recrues et leur faire accepter le cadre de l’entretien. | Oscar cache Aldren ; la familiarité entre cet homme et la Flèche suggère une histoire sans l’expliquer. L’homme s’adresse enfin à Oscar : celui-ci gagne le droit de parler, pas celui de mener l’interrogatoire. |
 
@@ -135,6 +161,7 @@
 - **CRITIQUE — raccord d’enquête :** partir du premier dépôt corroboré au [chapitre 19](chapitre19_oscar.md), pas du second village rapporté par ouï-dire. Hanno, le porteur du marché de la Corne, reste distinct de celui du village. Oscar ne connaît toujours que le surnom du Chétif : le nom de Walder n’est pas donné ici.
 - **CRITIQUE — suite de l’enquête, auteur seulement :** l’effondrement de la théorie d’Oscar, la chute de Mylenne et le souvenir du cheval sont décrits dans les [idées pour plus tard](../ideas/idees_pour_plus_tard.md). Ne rien en annoncer ici. La phrase sur Rendel crée un premier doute, pas une révélation : le Chétif n’a appris l’existence du Talisman qu’après le meurtre, et c’est Walder qui le dira plus tard.
 - **CRITIQUE — le vrai commanditaire, auteur seulement :** Oscar croit faire face au commanditaire du meurtre alors que celui-ci, Valorent, se tient à ses côtés et mène l’échange. Cette ironie ne doit apparaître qu’à la relecture. Valorent a intérêt à ce que la piste du Chétif dure ; ne montrer que sa compétence et son humour.
+- **CRITIQUE — doser Valorent, auteur seulement :** il est l’antagoniste suprême de la saga. Aucune révélation sur lui dans le tome 1, même à la fin. Il veut semer la discorde dans la famille royale, et mener ainsi l’humanité à sa perte. Il reste pourtant sympathique, et son conseil sur Lorian contient une part de vrai : lui aussi a été le frère qu’on n’écoute pas. Mais il le donne aussi pour gagner la confiance d’Oscar. Ne montrer que la part de vrai ; le calcul ne se voit pas. Un seul indice nouveau ici, très léger : ◇ l’eau du puits, qu’il sait mauvaise et dont il ne dit pas pourquoi. Ne pas y revenir.
 - **CRITIQUE — incognito et magie :** au [chapitre 16](chapitre16_oscar.md), l’Épée a déjà été vue en public avec Oscar. Si le relais reconnaît le prince, son silence doit avoir une raison et une conséquence. S’il ne reconnaît que l’étrangeté de l’arme, ne pas expliquer après coup que la bague a automatiquement effacé le risque.
 - **CRITIQUE — raccord Valarya, auteur seulement :** à la fin du [chapitre 24](chapitre24_valarya.md), des hommes du Chétif capturent Valarya à Caelun et la livrent ici. Oscar et elle se reverront donc à cet endroit. Ne rien annoncer dans ce chapitre. La nuit de la capture doit s’accorder avec la durée de l’entretien d’Oscar ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)).
 - **IMPORTANT — continuité des personnages :** retenir **Valorent** et prendre **Garran** comme identification de travail, d’après la [fiche de Lorian](../intrigues/lorian.md#L3-L13). Le soutien de Lord et Lady Margath ne précise pas à lui seul qui peut donner des ordres à Oscar. Draven reste écarté de l’enquête de terrain, sans destitution. Ne pas transposer sa présence ni celle de Mylenne et de Kuthor depuis l’autre brouillon. **Auteur seulement :** Garran pourrait être l’aîné Margath qu’Ism fera assassiner ([idées pour plus tard](../ideas/idees_pour_plus_tard.md)) ; à confirmer.

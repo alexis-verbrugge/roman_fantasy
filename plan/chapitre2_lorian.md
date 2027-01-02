@@ -89,6 +89,8 @@ La conséquence centrale est la découverte de Thenros aveuglé ; l’agression 
 
 1. Les cloches cessent ; Thenros a le pressentiment que quelqu’un va entrer, puis Draven fait irruption seul.
 2. Draven transmet sèchement à Lorian la missive d’Oscar et lui demande de le suivre. Sa mission officielle ne concerne que Lorian.
+   - **Le nom d’Aldren :** ◇ quand Draven dit qui est mort, Thenros baisse la tête. C’est la seule fois de la scène. Il la relève avant que Draven s’intéresse à lui. Lorian croit qu’il a peur.
+   - **Auteur seulement :** le Père avait envoyé Thenros au palais pour protéger Aldren, qu’un membre du Conseil menaçait. Il ne pouvait pas l’assister ce soir-là, et vient d’apprendre qu’il a échoué. Ne rien expliquer : Lorian ne le comprendra qu’après l’avoir retrouvé ([idées, section 13](../ideas/idees_pour_plus_tard.md)).
 3. En découvrant Thenros et les toiles, Draven s’irrite et inspecte les œuvres sans y avoir été envoyé.
 4. Il rappelle à Lorian qu’il est interdit de parler en privé aux Xelaris et de les représenter ; il traite Thenros de créature vile.
 5. Draven rabaisse Lorian à cause de sa maladie, de sa faiblesse au combat et de son échec à devenir chevalier, malgré l’enseignement qu’il a reçu. Il conteste qu’un prince qu’il juge indigne porte un titre supérieur au sien.

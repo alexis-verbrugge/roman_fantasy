@@ -36,7 +36,7 @@ Fiches établies d’après le dossier `plan/`. Elles contiennent des **secrets 
 - [Lady Margath](4_maison_margath/lady_margath.md) : secondaire, antagoniste politique
 - [Hadric Margath](4_maison_margath/seigneur_margath.md) : secondaire, père de Margaux et seigneur du Nord
 - [Lorian et les Margath](4_maison_margath/lorian_et_les_margath.md) : évolution de leur relation
-- [Garran Margath](4_maison_margath/garran.md) : secondaire, victime désignée si c’est bien lui l’aîné
+- [Garran Margath](4_maison_margath/garran.md) : secondaire, fils aîné, victime d’Ism à la fin du tome
 
 ### Xelaris de Caelun
 

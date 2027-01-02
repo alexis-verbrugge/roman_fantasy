@@ -2,7 +2,7 @@
 
 **Rôle :** secondaire majeure, origine cachée des deux malédictions  
 **Statut :** reine, mère d’Oscar et de Lorian, née dans la famille Morignan, l’une des trois familles influentes du Sud  
-**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 5](../../plan/chapitre5_lorian.md), [ch. 10](../../plan/chapitre10_oscar.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 20](../../plan/chapitre20_lorian.md) ; en retrait au [ch. 17](../../plan/chapitre17_lorian.md), où la lettre du Sud l’inquiète
+**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 5](../../plan/chapitre5_lorian.md), [ch. 10](../../plan/chapitre10_oscar.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 20](../../plan/chapitre20_lorian.md), [ch. 22](../../plan/chapitre22_oscar.md) ; en retrait au [ch. 17](../../plan/chapitre17_lorian.md), où la lettre du Sud l’inquiète
 
 ## Portrait
 
@@ -17,7 +17,7 @@ Voile noir et visage impassible en public ; gestes précis et tendres au chevet 
 ## Relations
 
 - **[Lorian](../1_protagonistes/lorian.md) :** sa préférence est nette ; elle le soigne elle-même.
-- **[Oscar](../1_protagonistes/oscar.md) :** elle lui a donné son pendentif. Leur lien est presque absent des fiches.
+- **[Oscar](../1_protagonistes/oscar.md) :** elle lui a donné son pendentif, et elle l’aime. Ils se croisent à l’aube de son départ ([ch. 22](../../plan/chapitre22_oscar.md)) : « Ne l’enlève jamais », « Veille sur ton frère ». **Proposition :** « Toi, tu n’as jamais eu besoin de moi. » Elle le dit comme un compliment.
 - **[Lady Margath](../4_maison_margath/lady_margath.md) :** rivalité ancienne, ouverte au [ch. 11](../../plan/chapitre11_lorian.md).
 
 ## Suite prévue
@@ -28,6 +28,7 @@ Décidé : elle est à l’origine de la maladie de Lorian et de la bête d’Os
 
 ## À développer
 
-- **Dans les chapitres actuels (priorité haute) :** aucune scène ne la montre avec Oscar seul. Au [ch. 4](../../plan/chapitre4_oscar.md), elle lui signale le vol du Talisman en une réplique : y ajouter un regard ou un geste vers le pendentif qu’il cache.
+- **Fait :** la scène avec Oscar seul, au [ch. 22](../../plan/chapitre22_oscar.md).
+- **Dans les chapitres actuels (facultatif) :** au [ch. 4](../../plan/chapitre4_oscar.md), un regard vers le pendentif qu’il cache préparerait cette scène.
 - **Dans la suite :** la révélation doit la montrer coupable **et** aimante. Prévoir le moment où un des fils refuse le soin.
 - **À décider :** pacte ou piège, lien avec Valorent, ce que sait le roi.

@@ -15,6 +15,15 @@ Excentrique, maladroit, attachant. Longs cheveux ondulés et cernes : il ressemb
 - Il est passé à Berg, Neileim et Volem, aux frais du Trésor, avant qu’ils ne se vident.
 - Il profite de la piste du Chétif, qui éloigne Oscar de lui.
 
+## Ce qu’il veut (auteur seulement)
+
+**Décidé**
+
+- Créer la discorde dans la famille royale, et mener ainsi l’humanité à sa perte. C’est pour cela qu’il fait accuser Oscar.
+- Son conseil sur Lorian ([ch. 22](../../plan/chapitre22_oscar.md)) contient une part de vrai, mais sert aussi à gagner la confiance d’Oscar. Il réconcilie pourtant les deux frères (ch. 41).
+
+**Proposition :** la part de vrai, c’est que lui aussi a été le frère qu’on n’écoute pas.
+
 ## Indices déjà placés
 
 - Son vote garde le Talisman au palais ([ch. 10](../../plan/chapitre10_oscar.md)).
@@ -24,16 +33,21 @@ Excentrique, maladroit, attachant. Longs cheveux ondulés et cernes : il ressemb
 
 ## Relations
 
-- **[Oscar](../1_protagonistes/oscar.md) :** oncle qui l’aide et le fait douter. Le malaise d’Oscar n’est pas expliqué.
-- **[Le roi](roi.md) :** méprisé comme faible depuis toujours : une piste de mobile.
+- **[Oscar](../1_protagonistes/oscar.md) :** oncle qui l’aide et gagne sa confiance. Il a des traits communs avec Lorian. Le malaise d’Oscar n’est pas expliqué.
+- **[Le roi](roi.md) :** il juge Valorent faible depuis toujours : une piste de mobile.
 - **[Garran Margath](../4_maison_margath/garran.md) :** celui-ci évoque des visites au Fort, qu’il élude en riant.
 
 ## Suite prévue
 
-Oscar comprend que Nutson ne siégeait pas encore quand Aldren écrivait, puis retrouve les voyages dans les comptes. Révélation à placer après celle de Mylenne.
+**Décidé :** aucune révélation sur lui dans le tome 1, même à la fin. De très légers indices seulement. Il garde son allure sympathique.
+
+**Propositions**
+
+- **Ch. 28 :** il tue [l’homme cicatrisé](../7_syndicat/homme_cicatrise.md) « pour sauver Oscar ». C’était le seul à pouvoir dire depuis quand il connaît la Flèche.
+- **Ch. 57 :** Valarya découvre qu’un seul conseiller a fait les trois voyages. Son nom manque.
+- **Dans un tome suivant :** les comptes du Trésor et les notes de Valarya mènent à lui. Son alibi pour le meurtre, un voyage dans le Nord, est la preuve de son autre crime.
 
 ## À développer
 
-- **Dans les chapitres actuels (priorité haute) :** il n’apparaît qu’au [ch. 10](../../plan/chapitre10_oscar.md), et le lecteur a peu de raisons de l’aimer avant de le perdre. Lui donner un geste généreux et gratuit envers Oscar au [ch. 22](../../plan/chapitre22_oscar.md), par exemple à propos des bêtes. Une place vide au Conseil pendant les funérailles ([ch. 4](../../plan/chapitre4_oscar.md)) suffirait à préparer ses absences.
-- **Dans la suite :** son mobile. Sans lui, la révélation n’aura qu’un coupable, pas un sens.
-- **À décider :** ce qu’il veut, de quel côté il est l’oncle, son lien avec les malédictions, les centres et le Père.
+- **Fait :** au [ch. 22](../../plan/chapitre22_oscar.md), il fait boire le cheval dans son chapeau et conseille Oscar. Le lecteur a de quoi l’aimer.
+- **À décider :** pourquoi il veut la perte de l’humanité ; de quel côté il est l’oncle ; son lien avec les malédictions, les centres et le Père ; le tome où il est démasqué.

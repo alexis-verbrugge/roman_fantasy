@@ -13,17 +13,30 @@ Déjà borgne de l’œil gauche au [ch. 2](../../plan/chapitre2_lorian.md), pui
 - **[Lorian](../1_protagonistes/lorian.md) :** amitié prudente ; modèle du portrait.
 - **[Valarya](../1_protagonistes/valarya.md) :** il parle d’elle sans la nommer, avec un attachement que chacun peut lire à sa façon.
 - **[Draven](../3_conseil_et_cour/draven.md) :** son bourreau, à cause d’un regard.
+- **[Aldren](../3_conseil_et_cour/aldren.md) :** l’homme qu’il devait protéger.
+- **[Le Père](../6_refuge/pere.md) :** celui qui l’a envoyé.
 
 ## Secrets d’auteur
 
-Vivant, attaché et vidé de son énergie dans le centre situé sous le palais, derrière l’arche murée.
+- Vivant, attaché et vidé de son énergie dans le centre situé sous le palais, derrière l’arche murée.
+- **Sa mission (décidé) :** le Père l’a envoyé au palais pour protéger Aldren, qu’un membre du Conseil menaçait. Il ne pouvait pas l’assister ce soir-là. Sa culpabilité doit se sentir.
+- Il avait tout rapporté au Père : Aldren, les villages, les dates.
+- **Proposition :** au [ch. 2](../../plan/chapitre2_lorian.md), il ne baisse la tête qu’une fois, au nom d’Aldren.
 
 ## Suite prévue
 
-Lorian le retrouve. Rien n’est décidé ensuite.
+**Décidé**
+
+- **Ch. 29 :** Lorian le retrouve.
+- **Ch. 45 :** il dit à Valarya sa mission et sa faute.
+
+**Propositions**
+
+- Il croit mériter le centre. Il demande seulement si la fille d’Aldren est vivante.
+- Il a vu Aldren quitter le palais seul. Le suivre, c’était se trahir.
 
 ## À développer
 
 - **Dans les chapitres actuels (priorité moyenne) :** les souvenirs de Valarya restent vagues : « un doux souvenir » au [ch. 6](../../plan/chapitre6_valarya.md). Le remplacer par une scène précise de deux lignes, avec une phrase de lui.
-- **Dans la suite (priorité haute) :** il ne doit pas être seulement sauvé. Il sait des choses sur le palais et sur le Père. Sa réaction à Lorian, qui l’a laissé avec Draven, est une scène à ne pas manquer.
-- **À décider :** son deuil, et la nature de son lien avec Valarya.
+- **Dans la suite :** sa réaction à Lorian, qui l’a laissé avec Draven, est une scène à ne pas manquer. Chacun des deux se sent coupable d’une mort ou d’une blessure.
+- **À décider :** s’il sera sauvé (s’il meurt, il doit avoir parlé avant) ; son deuil ; la nature de son lien avec Valarya.

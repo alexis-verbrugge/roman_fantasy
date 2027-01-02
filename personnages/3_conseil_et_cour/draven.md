@@ -2,7 +2,7 @@
 
 **Rôle :** secondaire majeur, antagoniste intime  
 **Statut :** jeune capitaine de la garde royale, fils d’Anselme Orsival, la Voix de la Voie, ami d’enfance d’Oscar  
-**Présence :** [ch. 1](../../plan/chapitre1_oscar.md), [ch. 2](../../plan/chapitre2_lorian.md), [ch. 4](../../plan/chapitre4_oscar.md), [ch. 7](../../plan/chapitre7_oscar.md), [ch. 16](../../plan/chapitre16_oscar.md) ; évoqué aux [ch. 5](../../plan/chapitre5_lorian.md), [ch. 8](../../plan/chapitre8_lorian.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 15](../../plan/chapitre15_valarya.md) et [ch. 22](../../plan/chapitre22_oscar.md)
+**Présence :** [ch. 1](../../plan/chapitre1_oscar.md), [ch. 2](../../plan/chapitre2_lorian.md), [ch. 4](../../plan/chapitre4_oscar.md), [ch. 7](../../plan/chapitre7_oscar.md), [ch. 10](../../plan/chapitre10_oscar.md), [ch. 16](../../plan/chapitre16_oscar.md), [ch. 19](../../plan/chapitre19_oscar.md) ; évoqué aux [ch. 5](../../plan/chapitre5_lorian.md), [ch. 8](../../plan/chapitre8_lorian.md), [ch. 11](../../plan/chapitre11_lorian.md), [ch. 15](../../plan/chapitre15_valarya.md) et [ch. 22](../../plan/chapitre22_oscar.md)
 
 ## En une phrase
 
@@ -26,7 +26,7 @@ Il maîtrise Oscar sans le blesser ([ch. 1](../../plan/chapitre1_oscar.md)). Il 
 
 - **[Oscar](../1_protagonistes/oscar.md) :** « mon frère ». Dévotion, jalousie, besoin de reconnaissance.
 - **[Lorian](../1_protagonistes/lorian.md) :** mépris pur, qui veut sa mort en retour.
-- **[Anselme Orsival, la Voix de la Voie](voix_de_la_voie.md) :** son père. Une réplique de son père suffit à lui faire baisser les yeux ([ch. 4](../../plan/chapitre4_oscar.md)).
+- **[Anselme Orsival, la Voix de la Voie](voix_de_la_voie.md) :** son père. Une réplique de son père suffit à lui faire baisser les yeux ([ch. 4](../../plan/chapitre4_oscar.md)). Il lui fait une remarque désobligeante devant le Conseil ([ch. 10](../../plan/chapitre10_oscar.md)), puis l’humilie à genoux devant Oscar ([ch. 19](../../plan/chapitre19_oscar.md)).
 - **Théobald et Isaure Orsival :** son frère aîné et sa sœur cadette ([fiche du père](voix_de_la_voie.md)).
 
 ## Suite prévue
@@ -41,5 +41,5 @@ Le détail de l’aveu est dans la [trame de l’enquête, section 6](../../idea
 
 ## À développer
 
-- **Dans les chapitres actuels (priorité haute) :** il quitte la scène au [ch. 16](../../plan/chapitre16_oscar.md) et n’est plus qu’un souvenir au [ch. 22](../../plan/chapitre22_oscar.md). Au [ch. 19](../../plan/chapitre19_oscar.md), Oscar pourrait le croiser en pleine conversation avec la Voix, qui se taisent à son approche : la menace resterait vivante et l’emprise du père visible.
+- **Fait :** ses failles montent en trois marches, toujours devant son père : [ch. 4](../../plan/chapitre4_oscar.md), [ch. 10](../../plan/chapitre10_oscar.md) et [ch. 19](../../plan/chapitre19_oscar.md). Au ch. 10, Oscar le défend ; au ch. 19, il ne dit rien.
 - **Dans la suite :** sa famille l’a rejeté et son ennemi l’a vu pleurer. Il peut chercher le pardon, ou devenir pire. Conseil : la part qu’il a tue revient à Oscar par Thenros et Lorian, et Draven doit choisir entre sa doctrine et son ami.

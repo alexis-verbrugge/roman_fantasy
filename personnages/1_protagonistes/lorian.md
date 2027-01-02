@@ -38,20 +38,33 @@ Un prince malade qui croyait protéger les autres par l’art et la parole déco
 - **[Oscar](oscar.md) :** jalousie, rancune et attachement.
 - **[Orethis](../2_famille_royale/orethis.md) :** soin et affection réels, sur un mensonge qu’il ignore.
 - **[Ism Veyr](../3_conseil_et_cour/ism_veyr.md) :** le premier conseiller qui le lit vraiment, et qui l’utilise.
-- **[Margaux Margath](../4_maison_margath/margaux.md) :** de l’ironie au respect.
+- **[Margaux Margath](../4_maison_margath/margaux.md) :** de l’ironie au respect, puis à l’amitié. Elle l’aide à revenir dans son atelier (ch. 26).
 - **[Les Margath](../4_maison_margath/lorian_et_les_margath.md) :** une humiliation publique, puis un lien qu’il n’attendait pas avec Hadric, le père de Margaux.
 - **[Valarya](valarya.md) :** alliance de circonstance ; il l’a aidée à fuir.
 
 ## Secrets d’auteur
 
 - Sa maladie est une malédiction dont Orethis est l’origine.
-- Thenros est sous ses pieds, dans le centre situé sous le palais.
+- Thenros est sous ses pieds, dans le centre situé sous le palais. Il y était venu protéger Aldren.
+- Les flacons d’Orethis soulagent sans soigner. Ce qui manque, ce sont ses paroles et son pendentif.
 
 ## Suite prévue
 
-**Décidé :** il interrompt le jugement d’Oscar et accuse Nutson, preuves en main (ch. 43). C’est la première fois qu’il se sert de sa parole devant le Conseil et qu’elle sauve quelqu’un.
+**Décidé**
 
-Sa mère part pour le Sud au [ch. 20](../../plan/chapitre20_lorian.md). Il doit tenir sans le rituel. Il découvre les centres de pompage et y retrouve Thenros vivant. Ism fait tuer l’aîné Margath pour le protéger : ce choc clôt ses chapitres. Plus tard viennent le mariage, l’empoisonnement de Margaux, l’aveu public et la révolution.
+- Sa mère part pour le Sud au [ch. 20](../../plan/chapitre20_lorian.md). Il doit tenir sans le rituel.
+- **Ch. 26 :** il emmène Margaux dans l’atelier du [ch. 2](../../plan/chapitre2_lorian.md) et lui raconte son traumatisme. Elle l’aide à le surmonter, et ils peignent ensemble.
+- **Ch. 29 :** il trouve le centre de pompage, et Thenros vivant. Nutson le drogue, puis le menace (ch. 32).
+- **Ch. 41 :** il révèle les centres à Oscar.
+- **Ch. 43 :** il interrompt le jugement d’Oscar et accuse Nutson, preuves en main. Pour la première fois, sa parole devant le Conseil sauve quelqu’un.
+- **Ch. 47 :** il vient tuer Draven dans son coma, puis lui laisse la vie, parce qu’il souffrira davantage.
+- **Ch. 56 :** Ism fait tuer [Garran](../4_maison_margath/garran.md) pour le protéger. Ce choc clôt ses chapitres. Il devient peu à peu plus sombre.
+- **Plus tard :** le mariage, l’empoisonnement de Margaux, l’aveu public et la révolution.
+
+**Propositions**
+
+- **Ch. 32 :** il ne trouve rien à répondre au calcul de Nutson, et s’en veut.
+- **Ch. 50 à 53 :** il garde le secret d’Ism, puis lui donne un alibi qui le compromet.
 
 ## À développer
 

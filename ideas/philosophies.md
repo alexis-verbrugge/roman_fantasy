@@ -78,7 +78,7 @@ Dans les trois cas, Oscar ne l’a jamais dit à Lorian. Celui-ci prend son sile
 **Propositions — trois marches, dans cet ordre**
 
 1. **Le village qu’il n’a pas inspecté.** Au [chapitre 22](../plan/chapitre22_oscar.md), il suit sa piste plutôt que d’inspecter des villages apparemment vides. Il apprend plus tard qu’il restait quelqu’un à sauver.
-2. **La mort de Tomas en cellule.** Oscar a refusé de l’exécuter et fait écrire une demande de réexamen, en sachant qu’il resterait enfermé ([chapitre 19](../plan/chapitre19_oscar.md)). Tomas meurt quand même. Oscar a respecté la règle, et elle n’a sauvé personne.
+2. **La mort de Tomas en cellule** (à décider)**.** Oscar a refusé de l’exécuter et fait écrire une demande de réexamen, en sachant qu’il resterait enfermé ([chapitre 19](../plan/chapitre19_oscar.md)). Tomas meurt quand même. Oscar a respecté la règle, et elle n’a sauvé personne.
 3. **La bête (décidé).** Prisonnier de Walder, il voit Draven battu presque à mort, perd le contrôle et tue tout le monde, sauf Walder. Il ne s’en souvient pas. Valarya le trouve au milieu des morts ([trame de l’enquête](enquete.md)).
 
 La troisième marche retourne le chapitre 1. Il s’accusait de laisser faire ; il découvre qu’il a agi, et que c’est pire. Il craint alors d’avoir aussi tué Aldren. La question de Sartre devient très concrète : **est-on responsable de ce qu’on ne se rappelle pas avoir fait ?**
@@ -118,7 +118,7 @@ La troisième marche retourne le chapitre 1. Il s’accusait de laisser faire ; 
 
 **Tranché**
 
-- La famille de Draven interrompt la scène, au chapitre 47. Le meurtre de l’aîné Margath vient après, au chapitre 56, et clôt toujours les chapitres de Lorian ([liste des chapitres](liste_chapitres.md)).
+- La famille de Draven interrompt la scène, au chapitre 47. Le meurtre de l’aîné Margath vient après, au chapitre 56, et clôt toujours les chapitres de Lorian ([liste des chapitres](liste_chapitre.md)).
 
 ## 4. Valarya : sortir de la caverne
 
@@ -153,7 +153,8 @@ La troisième marche retourne le chapitre 1. Il s’accusait de laisser faire ; 
 **Décidé**
 
 - Il est sincère et veut la protéger.
-- Il est complètement épris d’elle.
+- Il est complètement épris d’elle. Elle a à peu près l’âge d’Oscar, et ce sentiment date de sa vie d’adulte.
+- Il a abusé d’elle et lui a fait croire que c’était normal. Le récit ne le montre jamais ([idées, section 7](idees_pour_plus_tard.md)).
 - Il a des visions et des pouvoirs liés à son talisman, l’un des vingt et un. Pour le royaume, ce talisman est perdu ([talismans, n° 15](../worldbuilding/talismans.md)).
 
 **Propositions**
@@ -164,7 +165,6 @@ La troisième marche retourne le chapitre 1. Il s’accusait de laisser faire ; 
 
 **À décider**
 
-- L’âge de Valarya, qui n’apparaît pas dans les fiches relues. La fixer clairement adulte, et dater ce sentiment de sa vie d’adulte.
 - Ce qu’il a vu, et s’il l’avoue un jour.
 
 ## 6. Ceux qui les mettent à l’épreuve

@@ -17,19 +17,29 @@ Carrure et cicatrices de guerrier, fatigue visible. Il pleure vraiment Aldren ([
 ## Relations
 
 - **[Orethis](orethis.md) :** il accepte son départ pour le Sud, car il sait qu’il ne pourrait pas la retenir ([ch. 20](../../plan/chapitre20_lorian.md)). Une vieille complicité, sans illusion.
-- **[Oscar](../1_protagonistes/oscar.md) :** confiance affichée ; refuse le délai qu’il demande.
+- **[Oscar](../1_protagonistes/oscar.md) :** confiance affichée ; refuse le délai qu’il demande. Il ne lui dit pas qu’il a laissé enquêter sur lui.
+- **[Le Premier Sceau](../3_conseil_et_cour/premier_sceau.md) :** il suit son conseil en confiant l’enquête à Oscar.
 - **[Lorian](../1_protagonistes/lorian.md) :** l’écarte, lui impose un mariage, lui interdit les Xelaris.
 - **[Valorent](valorent.md) :** le juge faible depuis toujours.
 - **[Korenna](../3_conseil_et_cour/korenna.md) :** a fait exécuter Noa et gardé le secret de leur parenté.
 
 ## Suite prévue
 
-**Décidé :** il a approuvé en secret l’enquête du Premier Sceau sur Oscar (ch. 43). Oscar l’apprend pendant son jugement.
+**Décidé**
+
+- **Son calcul :** il confie l’enquête à Oscar sur le conseil du Premier Sceau, et approuve en secret l’enquête menée sur lui. Il croit gagner dans tous les cas : trouver le meurtrier, et confirmer l’innocence de son fils. Il n’a pas prévu que les preuves accuseraient Oscar.
+- **Ch. 31 :** seul avec Oscar, il passe tout près de lui avouer ses doutes.
+- **Ch. 43 :** Oscar l’apprend pendant son jugement. Il est déçu, puis le comprend.
+
+**Propositions**
+
+- Il sait que la lumière du palais vient des Xelaris. Il ignore ce que deviennent ceux qu’on y emmène, et n’a jamais posé la question.
+- **Ch. 43 :** il fait arrêter Nutson aussitôt, pour garder le secret. Ses deux fils comprennent qu’il savait.
 
 Question ouverte : connaît-il l’origine des malédictions ?
 
 ## À développer
 
-- **Dans les chapitres actuels (priorité haute) :** il n’a aucune scène privée avec un fils. Une réplique seul à seul avec Oscar au [ch. 19](../../plan/chapitre19_oscar.md), en lui remettant l’ordre d’entretien, donnerait un homme derrière la fonction.
+- **Réglé :** sa scène seul avec Oscar est prévue au ch. 31. Un regard avec le Premier Sceau au [ch. 4](../../plan/chapitre4_oscar.md) suffirait à la préparer (proposition).
 - **Dans la suite :** le confronter à ce que cache l’arche murée de son propre palais.
 - **À décider :** la vraie raison du choix d’Oscar.

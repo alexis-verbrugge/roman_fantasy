@@ -15,4 +15,4 @@ Rivale en apparence ; peut-être la seule à reconnaître ce que Valarya vient d
 ## À développer
 
 - **Dans les chapitres actuels (priorité basse) :** le contraste suffit.
-- **Dans la suite (priorité moyenne) :** en faire l’alliée inattendue au Refuge. Elle a le même secret, ou du moins la même peur.
+- **Dans la suite (priorité moyenne) :** en faire l’alliée inattendue au Refuge. **Proposition :** elle sait ce que le [Père](pere.md) fait à Valarya. Elle a vu son état au [ch. 24](../../plan/chapitre24_valarya.md) et a détourné les yeux. Le lecteur ne le comprend qu’après le ch. 48.

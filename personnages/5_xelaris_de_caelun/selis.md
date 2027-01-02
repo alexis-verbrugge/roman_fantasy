@@ -2,7 +2,7 @@
 
 **Rôle :** secondaire, moteur discret d’intrigue  
 **Statut :** servante xelari du palais, sans maître attitré  
-**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 7](../../plan/chapitre7_oscar.md), [ch. 12](../../plan/chapitre12_valarya.md) ; cherchée au [ch. 13](../../plan/chapitre13_oscar.md)
+**Présence :** [ch. 4](../../plan/chapitre4_oscar.md), [ch. 7](../../plan/chapitre7_oscar.md), [ch. 12](../../plan/chapitre12_valarya.md), [ch. 17](../../plan/chapitre17_lorian.md) ; cherchée au [ch. 13](../../plan/chapitre13_oscar.md)
 
 ## Portrait
 
@@ -21,9 +21,18 @@ Elle ouvre la porte de Lorian et y conduit Oscar ([ch. 7](../../plan/chapitre7_o
 
 ## Suite prévue
 
-Elle nourrit la jalousie de Naelys et lui glisse l’idée du poison.
+**Décidé**
+
+- **Ch. 27 :** Valarya la retrouve parmi les captives. Sélis et les autres lui reprochent d’être là à cause d’elle.
+- Plus tard, au palais, elle nourrit la jalousie de Naelys et lui glisse l’idée du poison.
+
+**Propositions**
+
+- La fausse Mylenne l’a fait rayer du tableau juste après la copie du billet ([ch. 23](../../plan/chapitre23_lorian.md)) : elle en savait trop. Sélis croit à un hasard.
+- **Ch. 28 :** libérée, elle choisit de rentrer au palais. Elle n’a nulle part où aller.
+- **Ch. 33 :** elle a dit à Naelys que Valarya avait vendu ses sorties. Naelys lui fait un peu confiance, et c’est ce qui rend la suite possible.
 
 ## À développer
 
-- **Dans les chapitres actuels (priorité moyenne) :** elle disparaît après le [ch. 13](../../plan/chapitre13_oscar.md). Le [ch. 17](../../plan/chapitre17_lorian.md) serait l’endroit : Lorian peut remarquer sa cicatrice dans une file de contrôle, sans savoir qui elle est.
+- **Fait :** au [ch. 17](../../plan/chapitre17_lorian.md), Lorian la remarque dans la file de contrôle, effrayée, sans savoir qui elle est.
 - **Dans la suite (priorité haute) :** elle est l’un des seuls témoins qui relient la fausse Mylenne à un acte précis. C’est donc aussi une cible.

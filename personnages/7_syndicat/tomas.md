@@ -26,9 +26,16 @@ Peau hâlée, manteau de laine fine, bottes toujours propres, baguette de cuivre
 
 ## Suite prévue
 
-Selon le [ch. 9](../../plan/chapitre9_valarya.md), il pourra prendre un risque réel pour sauver Valarya. Idée : du fond de sa cellule, il met Oscar ou Lorian sur la piste de l’énergie des cristaux.
+**Son vrai alibi (auteur seulement) :** le soir du meurtre, il livrait des Xelaris devant l’arche murée du palais. Il préfère passer pour un assassin plutôt que de l’avouer.
+
+**Propositions**
+
+- **Ch. 44 :** il l’avoue enfin à Lorian.
+- **Ch. 46 :** la fausse Mylenne l’empoisonne dans sa cellule. Il avait cru au faux poison de Valarya ; celui-ci est vrai.
+
+**À décider :** s’il en meurt. Conseil : il survit, sans pouvoir parler. Oscar perd son témoin, et Tomas peut encore prendre pour Valarya le risque annoncé au [ch. 9](../../plan/chapitre9_valarya.md). S’il meurt, ce geste doit venir avant.
 
 ## À développer
 
 - **Dans les chapitres actuels :** l’un des mieux construits. Rien à ajouter, sauf fixer le petit objet qu’il a dérobé à Valarya ([ch. 12](../../plan/chapitre12_valarya.md), [ch. 15](../../plan/chapitre15_valarya.md)).
-- **Dans la suite (priorité moyenne) :** il est prisonnier alors qu’on veut qu’il sauve Valarya. Prévoir sa sortie, et un geste qui lui coûte sans le blanchir.
+- **Dans la suite :** son aveu peut être ce geste qui lui coûte, sans le blanchir.

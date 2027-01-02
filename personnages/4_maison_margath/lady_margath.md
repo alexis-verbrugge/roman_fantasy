@@ -19,7 +19,9 @@ Elle se déplace avec une escorte de Xelaris « zombifiés » malgré l’interd
 
 ## Suite prévue
 
-Elle doit remplacer Korenna comme Maître d’armes ([ch. 10](../../plan/chapitre10_oscar.md)). Elle perdra ensuite l’aîné, puis Margaux.
+Elle doit remplacer Korenna comme Maître d’armes ([ch. 10](../../plan/chapitre10_oscar.md)). Elle perdra ensuite Garran, l’aîné (ch. 56), puis Margaux.
+
+**Proposition — ch. 35 :** elle réclame encore la mort de Tomas. Le Premier Sceau refuse sans la signature d’Oscar.
 
 ## À développer
 

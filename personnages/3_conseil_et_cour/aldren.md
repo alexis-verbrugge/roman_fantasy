@@ -16,10 +16,14 @@ Un humaniste qui parle aussi le langage de l’argent. Il défend l’émancipat
 
 Des frais de voyage payés à un même conseiller, vers des villages qui se vidaient ensuite. Il avait vu la coïncidence, pas l’explication.
 
+**Décidé :** il se savait menacé par un membre du Conseil, et l’avait dit au [Père](../6_refuge/pere.md). Celui-ci a envoyé [Thenros](../5_xelaris_de_caelun/thenros.md) au palais pour le protéger.
+
 ## Relations
 
 - **[Oscar](../1_protagonistes/oscar.md) :** repère affectif et moral.
 - **[Le roi](../2_famille_royale/roi.md) :** ami véritable.
+- **[Le Premier Sceau](premier_sceau.md) :** ami proche. On ne l’apprend qu’au jugement (ch. 43).
+- **[Le Père](../6_refuge/pere.md) :** il lui avait confié des Xelaris pour les sauver.
 - **[Rendel](../7_syndicat/rendel.md) :** source interrogée plusieurs fois sur le Syndicat.
 - **[Tomas](../7_syndicat/tomas.md) :** voulait le faire bannir des fournisseurs royaux.
 

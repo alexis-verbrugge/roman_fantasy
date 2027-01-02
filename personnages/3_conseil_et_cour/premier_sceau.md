@@ -48,10 +48,11 @@ Jeune greffier, il a tenu la plume pour le père d’Emeric. Un soir de colère,
 - **[Lorian](../1_protagonistes/lorian.md) :** il juge ses idées dangereuses, mais corrigibles. Il lui offre un vrai levier contre son soutien public à la règle ([ch. 20](../../plan/chapitre20_lorian.md)).
 - **[Emeric](../2_famille_royale/roi.md) :** loyauté entière, jamais de flatterie. Il lui dit non en privé, jamais en public.
 - **[La Voix de la Voie](voix_de_la_voie.md) :** deux autorités qui se surveillent. L’une invoque le texte sacré, l’autre le registre.
+- **[Ism Veyr](ism_veyr.md) :** il veut tout faire écrire, et Ism n’a pas de passé à montrer. C’est un danger pour lui ([ch. 11](../../plan/chapitre11_lorian.md)).
 
 ## Suite prévue
 
-**Décidé :** Aldren était aussi son ami proche. Il enquête sur Oscar avec l’accord secret du roi, puis le fait arrêter et juger au chapitre 43 ([le jugement](../../ideas/enquete.md)). C’est la première fois qu’on voit que cette mort l’a touché.
+**Décidé :** Aldren était aussi son ami proche. C’est lui qui a conseillé au roi de confier l’enquête à Oscar, pour confirmer ses soupçons. Il enquête sur lui avec l’accord secret du roi, puis le fait arrêter (ch. 39) et juger (ch. 43) ([le jugement](../../ideas/enquete.md)). C’est la première fois qu’on voit que cette mort l’a touché.
 
 **Proposition :** le jugement suspendu, il continue à chercher. Au chapitre 49, il apporte lui-même la preuve de l’innocence d’Oscar et devient son allié, avec la même froideur.
 

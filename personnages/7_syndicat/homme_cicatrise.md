@@ -10,4 +10,7 @@ Autorité calme. Il mène l’échange sans se nommer et connaît déjà la Flè
 
 ## À développer
 
-- **Dans la suite (priorité moyenne) :** il est le premier à pouvoir dire depuis quand il connaît Valorent. Lui donner un nom et une règle personnelle dès la scène suivante.
+- **Dans la suite (propositions) :**
+  - **Ch. 25 :** il échange une réponse contre un souvenir vrai. Oscar parle du Sud pour la première fois.
+  - **Ch. 28 :** [Valorent](../2_famille_royale/valorent.md) le tue « pour sauver Oscar ». Il était le seul à pouvoir dire depuis quand il connaît la Flèche.
+- **À décider :** son nom.

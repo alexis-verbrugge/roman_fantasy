@@ -9,7 +9,7 @@
 - **Conséquence :** deux villages entrent dans le périmètre de l’enquête, dont un premier lieu à vérifier. Valarya reste introuvable ; ni le nom civil du Chétif ni l’identité du meurtrier d’Aldren ne sont établis.
 - **Question laissée au lecteur :** que vient réellement régler le Chétif dans ces villages, et pourquoi Nutson s’efforce-t-il de soustraire sa dispense à l’examen ?
 
-**Cadre :** focalisation interne sur Oscar. Une seule journée, après les premiers contrôles du [chapitre 17](chapitre17_lorian.md) : Conseil bref, cellule de Hanno, geôles. C’est le Jour 15. La « Margath » des notes est traitée ici comme **Lady Margath**, présente au palais pour l’alliance ; retenir **Valorent**, graphie déjà employée.
+**Cadre :** focalisation interne sur Oscar. Une seule journée, après les premiers contrôles du [chapitre 17](chapitre17_lorian.md) : Conseil bref, passage par la salle des Encensoirs, cellule de Hanno, geôles. C’est le Jour 15. La « Margath » des notes est traitée ici comme **Lady Margath**, présente au palais pour l’alliance ; retenir **Valorent**, graphie déjà employée.
 
 ## 2. Colonne vertébrale
 
@@ -49,6 +49,24 @@
 6. Le roi ne vote pas un nouveau contrôle dans cette séance ; il laisse le régime existant en place, autorise l’entretien et fait transmettre l’ordre aux geôles. Valorent, qui a assisté au point, reçoit le pli à porter.
 
 **Vérification :** Oscar obtient des moyens d’agir en contestant une lecture des faits. Sans cette scène, ni la piste Nutson ni le mandat limité des geôles ne seraient posés. Couper après la décision, sans reprendre les débats du mariage.
+
+### Passage bref — Draven à genoux
+
+- **Fonction :** faire revenir Draven, absent depuis le [chapitre 16](chapitre16_oscar.md), et montrer sa faiblesse : son père l’humilie. Une page au plus.
+- **Lieu et moment :** ◇ salle des Encensoirs, en sortant du Conseil, avant la cellule de Hanno.
+- **Personnages présents :** Oscar, Draven, son père Anselme Orsival (la Voix de la Voie) et ◇ deux jeunes prêtres qui regardent.
+- **À ne pas révéler :** Oscar ne fait aucun lien avec Thenros.
+
+**Étapes observables**
+
+1. ◇ À travers la fumée, Oscar reconnaît Draven. Il est à genoux, la nuque inclinée sous la paume de son père. C’est le Signe de la Main gardienne, celui qu’on exige des Xelaris.
+2. La Voix parle bas, comme pendant un office. ◇ « Le prince t’avait donné une place. Il te l’a reprise. Montre-moi que toi, au moins, tu sais faire ce geste. »
+3. ◇ Elle lui fait réciter le verset de la Garde : « Il incline sa nuque devant la Main qui le garde. » Draven bute sur un mot. « Plus fort. »
+4. ◇ La Voix aperçoit Oscar et le salue, sans retirer sa main. Draven le voit aussi. Il finit le verset.
+5. ◇ Oscar sait que c’est sa propre décision que Draven paie. Une phrase de lui suffirait. Au Conseil, il l’avait défendu ([chapitre 10](chapitre10_oscar.md)). Cette fois, il s’en va.
+
+- **Sous-entendu :** c’est ce geste que Thenros a refusé au [chapitre 2](chapitre2_lorian.md). Le lecteur comprend d’où vient la violence de Draven, sans l’excuser.
+- **Préparé pour la suite :** la demande pressante de Draven au [chapitre 22](chapitre22_oscar.md), sa confidence sur son père au chapitre 31, la visite de sa famille au chapitre 47.
 
 ## 4. Scène 2 développée — Hanno
 
@@ -124,6 +142,8 @@
 | **Mylenne** | Fait avancer un véritable recoupement et choisit quel rapprochement Oscar voit en premier. La traiter comme Mylenne dans toutes les perceptions d’Oscar. |
 | **Tomas** | Veut sortir et ne plus dépendre d’une promesse. Son refus et son témoignage partiel obligent Oscar à distinguer information, engagement écrit et décision judiciaire. |
 | **Hanno** | Veut rentrer chez lui. Il donne la route sans marchander et croit devoir son silence au prince. |
+| **Draven** | Veut retrouver l’estime de son père et sa place auprès d’Oscar. On le voit une page, à genoux. Il ne demande rien. |
+| **La Voix de la Voie** | Veut un fils qui fasse honneur à sa maison. Il l’humilie sans hausser le ton, devant témoins. |
 | **Les gardes** | Fonction de transmission et de consignation. Les laisser anonymes. |
 
 ## 7. Descriptions et dialogues

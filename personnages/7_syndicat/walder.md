@@ -10,11 +10,12 @@ Il examine lui-même les pièces de valeur. Il n’a appris l’existence du Tal
 
 ## Suite prévue
 
-**Décidé :** il se cache sous l’apparence d’un client effrayé, capture Oscar et Draven dans une taverne, et survit au massacre. Il révèle sans le savoir à Oscar que le Syndicat n’a pas commandité le meurtre. L’Épée de l’Orage, prise à Oscar, part vers le [Jongleur](jongleur.md).
+**Décidé :** [Nutson](../3_conseil_et_cour/nutson.md) le prévient de l’arrivée d’Oscar à l’auberge (ch. 31). Il se cache sous l’apparence d’un client effrayé, avec sa compagne, capture Oscar et Draven (ch. 34), et survit au massacre (ch. 37). Il révèle sans le savoir à Oscar que le Syndicat n’a pas commandité le meurtre. L’Épée de l’Orage, prise à Oscar, part vers le [Jongleur](jongleur.md).
 
 **Proposition :** il la lui envoie pour payer une dette. Le Talisman promis par Rendel lui était destiné.
 
 ## À développer
 
 - **Dans les chapitres actuels :** rien ; l’attente est bonne.
-- **Dans la suite (priorité haute) :** quatre chapitres annoncent cet homme, son entrée doit surprendre. Le surnom invite à jouer du contraste. Décider aussi pourquoi il fait enlever Valarya.
+- **Dans la suite (priorité haute) :** quatre chapitres annoncent cet homme, son entrée doit surprendre. Le surnom invite à jouer du contraste.
+- **À décider :** pourquoi il fait enlever Valarya. **Proposition :** ses hommes disparaissent près des villages du Nord, et elle est revenue vivante de Volem.

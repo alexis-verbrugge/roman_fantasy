@@ -11,4 +11,4 @@ Il montre la limite morale d’Oscar au [ch. 1](../../plan/chapitre1_oscar.md), 
 ## À développer
 
 - **Fait :** Oscar lui demande son nom au [ch. 13](../../plan/chapitre13_oscar.md) et ne l’apprend qu’au [ch. 16](../../plan/chapitre16_oscar.md), après sa mort.
-- **Dans la suite :** le nom et la phrase reviennent quand Oscar comprend.
+- **Dans la suite (proposition) :** au ch. 46, le guérisseur rapporte sa phrase, « La demoiselle ne m’a pas reconnu ». Oscar l’excuse par le deuil, puis comprend au ch. 55.

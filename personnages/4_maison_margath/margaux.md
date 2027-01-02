@@ -20,15 +20,25 @@ Attentive et concrète. Elle tend un mouchoir au lieu d’attirer les regards. E
 
 ## Relations
 
-- **[Lorian](../1_protagonistes/lorian.md) :** estime naissante, question restée sans réponse.
-- **[Hadric Margath](seigneur_margath.md) :** son père. Une prise qui se durcit sur son bras ([ch. 17](../../plan/chapitre17_lorian.md)). Il l’aime et l’enferme.
+- **[Lorian](../1_protagonistes/lorian.md) :** estime naissante, question restée sans réponse. Puis une vraie amitié, née dans l’atelier (ch. 26).
+- **[Hadric Margath](seigneur_margath.md) :** son père. Une prise qui se durcit sur son bras ([ch. 17](../../plan/chapitre17_lorian.md)). Il l’aime et l’enferme. Elle est la seule à le faire plier.
+- **[Garran](garran.md) :** son frère. Il la protège une fois, sans un mot ([ch. 17](../../plan/chapitre17_lorian.md)).
 - **[Naelys](../5_xelaris_de_caelun/naelys.md) :** elles ne se connaissent pas, et l’une tuera l’autre.
 
 ## Suite prévue
 
-Amitié avec Lorian, mariage, puis empoisonnement par Naelys (sûrement volume 3). Elle meurt réellement.
+**Décidé**
+
+- **Ch. 26 :** Lorian l’emmène dans l’atelier du [ch. 2](../../plan/chapitre2_lorian.md) et lui raconte son traumatisme. Elle l’aide à le surmonter, et ils peignent ensemble.
+- **Ch. 35 :** elle fait plier son père, légèrement.
+- **Plus tard (sûrement volume 3) :** le mariage, puis son empoisonnement par Naelys. Elle meurt réellement. Après elle, Hadric n’a plus aucune raison de bien agir.
+
+**Propositions**
+
+- **Ch. 35 :** elle obtient qu’on cesse de châtier les fugitifs du Fort. Le jour de sa mort, Hadric déchire la feuille. Naelys a donc tué celle qui protégeait des Xelaris.
+- La toile peinte à deux reste inachevée. Lorian ne la finira pas, et ne la cachera pas non plus.
 
 ## À développer
 
-- **Dans les chapitres actuels (priorité moyenne) :** bien partie. Au [ch. 23](../../plan/chapitre23_lorian.md), lui faire tracer un trait, même maladroit : un dessin laissé derrière elle survivra à sa mort.
-- **Dans la suite (priorité haute) :** elle doit vouloir et réussir quelque chose à elle avant de mourir. Sinon elle n’aura existé que pour déclencher la révolution. Prévoir au moins une vraie rencontre avec Naelys.
+- **Réglé :** elle accomplit deux choses à elle avant de mourir, l’atelier et ce qu’elle obtient de son père.
+- **Dans la suite :** prévoir au moins une vraie rencontre avec Naelys.

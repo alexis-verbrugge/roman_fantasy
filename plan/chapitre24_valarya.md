@@ -4,7 +4,7 @@
 
 ## 1. Fonction du chapitre
 
-- **Intrigue :** reprendre l’audience promise au [chapitre 21](chapitre21_valarya.md). Valarya vient prévenir le Père que quelqu’un manipule peut-être les habitants de l’intérieur et lui demander un remède pour Liandro. Elle repart sans avoir prononcé le nom de Paul, convaincue que le Refuge est en danger.
+- **Intrigue :** reprendre l’audience promise au [chapitre 21](chapitre21_valarya.md). Valarya vient prévenir le Père que quelqu’un manipule peut-être les habitants de l’intérieur et lui demander un remède pour Liandro. Elle repart sans avoir prononcé le nom de Paul, convaincue que le Refuge est en danger. Elle apprend aussi du Père pourquoi Thenros était au palais : il devait protéger Aldren.
 - **Évolution de Valarya :** elle passe du doute sur elle-même à un soupçon précis : quelqu’un, à Melval, agit sur les souvenirs ou les paroles des autres. Elle ne soupçonne pas le Père et cherche à le protéger. Le lecteur, lui, remarque ce qu’elle excuse. Elle conserve sa note et distingue ce qu’elle a vu de ce qu’elle suppose.
 - **Conséquence :** le retour forcé à Caelun l’éloigne du Refuge au moment où elle le croit menacé. Elle envisage de reprendre la piste de Thenros auprès de Lorian, mais deux inconnus l’interceptent avant qu’elle puisse agir.
 - **Question laissée au lecteur :** qui vient de s’emparer de Valarya, et sa capture est-elle liée à l’alerte du palais ou à une autre affaire ?
@@ -64,7 +64,7 @@
 - **Information révélée, cachée ou mal interprétée :** le prisme paraît pulser, mais son rôle n’est pas établi. Quand Valarya parle de Volem et de Liandro, le Père se tait un instant de trop, puis lui demande si elle a fait ce rapprochement devant quelqu’un. Elle prend sa question pour de la prudence. Valarya ne voit pas qu’elle vient de perdre sa seule preuve. **Auteur seulement :** le Père ne sait pas vraiment d’où vient la corruption ; ce qu’il fera de l’objet reste à décider. Son silence traduit une inquiétude, pas un aveu. Un lien éventuel avec Valorent n’est pas décidé : ne rien écrire qui l’impose ou l’exclue.
 - **Évolution émotionnelle :** espoir d’être entendue, soulagement de ne plus porter seule cette crainte, culpabilité d’omettre Paul, peur à la perte de maîtrise, puis besoin de croire à l’explication du Père.
 - **Élément à décrire :** la tasse reprise comme si l’entretien n’avait pas changé, l’appui du fauteuil au moment où elle veut se lever, puis le silence bref du Père au nom de Volem. Faire porter le malaise sur la perte de choix et sur la facilité avec laquelle Valarya l’excuse, sans développer les gestes corporels.
-- **Conséquence qui lance la scène suivante :** Valarya sort avec une promesse pour Liandro, aucun renseignement sur Paul et la conviction que le Refuge abrite un ennemi.
+- **Conséquence qui lance la scène suivante :** Valarya sort avec une promesse pour Liandro, la vraie mission de Thenros, aucun renseignement sur Paul et la conviction que le Refuge abrite un ennemi.
 - **Dernière image de la scène :** sur le seuil, elle a dit au Père presque tout ce qu’elle craint ; la note est toujours dans sa botte.
 
 **Étapes observables**
@@ -73,9 +73,15 @@
 2. Valarya lui rapporte que deux habitants ont nié la même rencontre avec les mêmes mots. Elle craint que quelqu’un manipule les siens de l’intérieur et que le Refuge soit en danger. Avant qu’elle ne nomme Paul, le Père mentionne Elara ; elle garde le nom pour elle, afin de protéger Paul.
 3. Elle parle de Liandro et veut trouver un remède : ses veines sombres ressemblent aux traces de corruption relevées à Volem. Elle déplie le tissu et montre l’objet contaminé. Le Père marque un silence, demande à qui elle en a parlé, puis la prie de le lui laisser « pour l’étudier ». Elle le lui donne, soulagée que quelqu’un s’en charge. Il lui propose alors de l’apaiser et lui demande de lui faire confiance. Préciser ce qu’elle comprend de cette proposition plutôt que faire de son signe un accord à tout.
 4. Pendant le rituel, elle cherche à se lever et tente de faire entendre qu’elle veut que cela cesse. Elle n’arrive pas à déterminer si ce qui la retient relève d’un effet magique, de la peur ou des deux. Rester bref et dans ce qu’elle perçoit.
-5. Quand la pression retombe, Valarya lui demande ce qu’il vient de faire. Il appelle cela un soin et reprend sa tasse ; elle n’obtient pas de description du procédé.
+5. ◇ Il s’arrête de lui-même dès qu’il voit sa peur, et s’en excuse : il est allé trop vite. Quand la pression retombe, Valarya lui demande ce qu’il vient de faire. Il appelle cela un soin et reprend sa tasse ; elle n’obtient pas de description du procédé.
 6. Le Père promet de faire examiner Liandro et de rechercher lui-même le manipulateur. Il lui demande de n’en parler à personne, pour ne pas l’alerter. Il ne lui confie aucune mission.
-7. Valarya demande encore si elle peut se fier à ce qu’elle a perçu. Le Père lui offre sa parole plutôt qu’un fait à vérifier. Elle s’en contente et prend congé. Elle ne lui parle pas de la note, parce qu’elle y a écrit le nom de Paul ; ce n’est pas de la méfiance envers lui.
+7. **Ce que le Père dit de Thenros.** Valarya annonce qu’elle retournera à Caelun pour lui. ◇ Pour l’en dissuader, le Père lui dit la vérité, mais la moitié seulement. Thenros n’était pas au palais pour observer les princes. Il devait protéger un conseiller, Aldren.
+   - **Ce qu’elle apprend :** le Père connaissait Aldren, qui lui avait déjà confié des Xelaris à sauver. Aldren lui avait dit qu’un membre du Conseil en voulait à sa vie. Aldren est mort : Thenros a échoué.
+   - **Réplique :** ◇ « Pourquoi ne pas me l’avoir dit ? — Tu serais partie plus tôt. » Elle y entend de la tendresse.
+   - **Ce qu’il tait, auteur seulement :** les villages et les dates, que Thenros lui avait rapportés. Valarya ne s’en aperçoit pas. Elle l’apprendra de Thenros au chapitre 45.
+   - **L’effet inverse :** ◇ au lieu de renoncer, elle se dit que celui qui a fait tuer Aldren sait peut-être où est Thenros.
+8. Valarya demande encore si elle peut se fier à ce qu’elle a perçu. Le Père lui offre sa parole plutôt qu’un fait à vérifier. Elle s’en contente et prend congé. Elle ne lui parle pas de la note, parce qu’elle y a écrit le nom de Paul ; ce n’est pas de la méfiance envers lui.
+9. **Le signe, sans témoin.** ◇ Sur le palier, elle se retourne. La porte est restée entrouverte, et il se croit seul. Il se lave les mains. Il continue longtemps, alors que l’eau est claire. Puis il s’appuie au bassin, la tête basse. Valarya pense à l’objet de Volem qu’il vient de toucher. Elle s’en veut de lui laisser ce poids et descend sans bruit.
 
 **Vérification :** Valarya agit avant et après le moment où elle perd la maîtrise de ses mouvements. L’entretien crée un écart entre elle et le lecteur : elle cherche un ennemi dans le Refuge et vient de se confier au Père. Couper sur sa sortie, non sur une explication du rituel.
 
@@ -129,7 +135,7 @@
 1. Le fragment, qu’elle croyait mort, tiédit contre elle et s’allume. Valarya est arrachée au Refuge sans action de sa part. Après la rupture de repères, elle reconnaît Caelun et constate qu’il fait nuit.
 2. Trop bouleversée pour marcher tout de suite, elle s’adosse à un mur, s’assied et ramène la tête contre ses genoux. Elle pleure sans parvenir à se calmer ; l’impression d’avoir échoué auprès de Thenros, de Liandro et de Paul revient d’un bloc.
 3. Elle relève la tête et observe la rue. Elle se rappelle l’alerte du palais et renonce à partir au hasard ; retrouver une sortie ne sera pas aussi simple que de prendre la route.
-4. Elle se rappelle ce que Lorian lui a dit sur le transfert de Thenros. Elle reprend appui contre le mur pour se relever, avec l’intention de chercher à reprendre contact avec lui.
+4. Elle se rappelle ce que Lorian lui a dit sur le transfert de Thenros. Elle reprend appui contre le mur pour se relever, avec l’intention de chercher à reprendre contact avec lui. Elle a maintenant autre chose à lui apprendre : Thenros protégeait Aldren, et quelqu’un au Conseil voulait la mort de celui-ci.
 5. Un homme surgit, puis un autre. Ils la saisissent avant qu’elle ait pu quitter les lieux ; la scène ne donne ni uniforme reconnaissable ni explication.
 6. Les deux hommes l’assomment. Couper dès que Valarya perd connaissance, avant toute indication sur sa destination, leur affiliation ou ce qu’ils feront du pli.
 
@@ -147,7 +153,7 @@
 | **Les deux hommes de Caelun** | Interceptent Valarya avant qu’elle reprenne la piste de Lorian. Leur objectif au-delà de la capture et leur affiliation ne sont pas établis. |
 | **Élues et passants** | Matérialisent l’accès inégal et limitent ce qui peut se dire en public. Les garder anonymes. |
 
-**Absents :** Paul, Elara, Theron, Thenros et Liandro ne jouent pas de scène nouvelle. Le Père ne transmet pas de renseignement inédit sur eux par simple commodité.
+**Absents :** Paul, Elara, Theron, Thenros et Liandro ne jouent pas de scène nouvelle. Le Père ne transmet pas de renseignement inédit sur eux par simple commodité. Seule exception : la mission de Thenros, qu’il révèle à moitié, et pour la retenir.
 
 ## 8. Descriptions et dialogues
 
@@ -167,6 +173,9 @@
 - **CRITIQUE — durée du repli :** les fiches des [chapitres 15](chapitre15_valarya.md#L97-L101) et [18](chapitre18_valarya.md#L26-L39) établissent un aller simple. **Décidé :** Valarya ne peut pas commander de retour, mais le même fragment se réactive automatiquement et l’éjecte. En scène, la pierre éteinte tiédit contre elle, puis s’allume sans qu’elle l’ait touchée. Borner la durée depuis la fuite et raccorder l’audience de fin de journée au retour nocturne, sans supposer de décalage temporel entre les lieux. **Durée retenue :** quatre jours, du soir du Jour 13 à la nuit du Jour 17. **Proposition :** Valarya croit n’en avoir passé que deux. Si elle connaît la durée du repli, l’échéance arrive donc trop tôt pour elle. Elle l’attribue au fragment abîmé, sans penser aux jours que Theron comptait. Le lecteur peut faire le lien.
 - **CRITIQUE — point de retour :** le point initial est le lieu d’activation près de Tomas à la capitale, pas un point sûr choisi à volonté. Aucune mission dans le Nord n’est annoncée : cet élément est supprimé.
 - **CRITIQUE — qui Valarya soupçonne :** quelqu’un à l’intérieur du Refuge, sans nom. Elle ne soupçonne pas le Père. Ne pas lui prêter une colère ou une méfiance envers lui après le rituel ; placer les indices dans ce qu’elle excuse.
+- **CRITIQUE — ce que le Père a fait à Valarya, auteur seulement :** il a abusé d’elle plusieurs fois, et lui a appris que c’était normal. C’est pour cela qu’elle ne supporte pas qu’on la touche ([chapitre 9](chapitre9_valarya.md)). Ne rien en montrer ni en suggérer ici. Le lecteur ne le comprend qu’au chapitre 48. Il relira alors autrement le lavage des mains et le regard de Merine.
+- **CRITIQUE — doser le Père :** le lecteur doit croire qu’il reste quelqu’un de bon en lui. C’est un vrai gourou, mais un gourou doux, à l’image de Raël : il rassure, il soigne, il ne menace jamais, et les siens sont heureux. L’inquiétude vient de ce qu’il ne répond pas, pas de ce qu’il ordonne.
+- **CRITIQUE — la mission de Thenros :** au [chapitre 21](chapitre21_valarya.md), Valarya voulait déjà parler de Thenros au Père, qui a remis l’entretien. Elle obtient ici sa réponse. Elle sait qu’Aldren est mort et qu’il défendait les Xelaris ([chapitre 9](chapitre9_valarya.md)). ◇ Le Père ne sait pas quel conseiller menaçait Aldren. Elle dira tout cela à Oscar au chapitre 28.
 - **IMPORTANT — Liandro :** le sauver et lui trouver un remède est un objectif durable de Valarya. La ressemblance avec la corruption de Volem lui donne une première piste, sans prouver que la cause est la même.
 - **CRITIQUE — chronologie et premier avertissement :** la [fin du chapitre 21](chapitre21_valarya.md#L147-L162) ne montre ni avertissement ni fuite. Option de raccord : placer la première rencontre après la relecture de la note et avant le Jardin, en un rappel court mais situé. Autre possibilité : l’ajouter en amont et le signaler dans la fiche concernée. Ne pas présenter cette rencontre comme déjà racontée. Remplacer le « ce matin » du Père par un repère compatible avec le passage de la veille et l’audience promise après les cloches.
 - **IMPORTANT — ce qui est prouvé :** deux personnes ont contesté la présence de Paul au puits ; ni sa disparition effective ni un effacement ne sont vérifiés. Définir côté auteur ce que provoque le rituel, sans faire d’un malaise ou de la réaction de Merine une preuve de réécriture. Ne pas attribuer au prisme le pouvoir du rituel sans décision distincte.
